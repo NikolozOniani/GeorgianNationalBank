@@ -11,6 +11,7 @@
     "2025-01-01",
     "2026-09-30"
   ],
+  "manuscript": "manuscript/PAPER.md",
   "manuscript_structure": "manuscript/STRUCTURE.md",
   "data_requirements": "research/data_requirements.json",
   "baseline_commit": "46fdde7dd8cb673378154c099b72e8c40060b684",
@@ -20,7 +21,7 @@
     "2026-12-31"
   ],
   "episode_status": "Administrative evaluation window registered in R0; exact first execution/program boundaries remain an R1 gate. September 2026 is the last acquired intervention month, not a proven program end. Different accounting series have earlier cutoffs.",
-  "stage": "25 November 2026. R7 conditional synthesis complete for both clauses. The costs, marginal liquidity protection and five-year economic break-even thresholds are scenario dependent. Achieved crisis-risk reduction, net national welfare and a welfare-optimal reserve stock remain unidentified. R8 has not begun.",
+  "stage": "R7 conditional synthesis completed on 25 November 2026 for both clauses. The costs, marginal liquidity protection and five-year economic break-even thresholds are scenario dependent. Achieved crisis-risk reduction, net national welfare and a welfare-optimal reserve stock remain unidentified. R8 manuscript drafting began on 29 November 2026.",
   "r1_status": "research/R1_STATUS.md",
   "r1_results": "reports/r1_2026_11_10/README.md",
   "r2_results": "reports/r2_2026_11_11/README.md",
