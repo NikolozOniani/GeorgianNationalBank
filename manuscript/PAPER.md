@@ -2,13 +2,13 @@
 
 **Nikoloz Oniani**
 
-December 1, 2026
+December 2, 2026
 
 ### 1. Introduction
 
 #### 1.1 Purchases during an appreciation
 
-From January 2025 through September 2026, the National Bank of Georgia (NBG) bought a net 5.803 billion US dollars (USD) on the domestic foreign exchange market (National Bank of Georgia 2026c, table FEX). Over the same period, the official price of one US dollar fell from 2.8068 Georgian lari (GEL) on December 31, 2024, to 2.6051 on September 30, 2026 (National Bank of Georgia 2025, 2026a, table ExRD). At those rates, one lari bought 7.74 percent more dollars at the end of the period than at the start.
+From January 2025 through September 2026, the National Bank of Georgia (NBG) bought a net 5.803 billion US dollars (USD) on the domestic foreign exchange market (National Bank of Georgia 2026e, table FEX). Over the same period, the official price of one US dollar fell from 2.8068 Georgian lari (GEL) on December 31, 2024, to 2.6051 on September 30, 2026 (National Bank of Georgia 2025b, 2026c, table ExRD). At those rates, one lari bought 7.74 percent more dollars at the end of the period than at the start.
 
 An increase in private dollar inflows can both strengthen the lari and prompt the NBG to buy dollars. Would the lari have appreciated further had the bank suspended its purchases during those 21 months? Was the additional capacity to meet foreign-currency payments in a crisis worth the opportunity cost to Georgia of holding those reserves?
 
@@ -16,7 +16,7 @@ An increase in private dollar inflows can both strengthen the lari and prompt th
 
 The model implies that NBG purchases restrained further appreciation under all three principal calibrations. Each assumes that buying dollars initially weakens the lari. In the central simulation, suspending purchases yields a September 2026 rate of 2.3558 GEL per dollar, compared with the observed 2.6051. At that rate, one lari would buy 10.58 percent more dollars than it did that month. Setting the direct effect of purchases to zero reproduces the observed rate. Reversing its sign yields a weaker lari under suspension. The Georgian data leave the sign of the causal effect unresolved (Figure 1).
 
-The NBG held USD 8.167 billion in gross reserves at the end of September (National Bank of Georgia 2026b, table OIR). In a stress test that values deposits and securities at par and assumes no external financing, USD 4.841 billion would have sufficed to meet the next twelve months of scheduled net public payments and repeat pandemic-era dollar sales scaled to Georgia’s imports. A policy that retained the same fraction of each month’s purchases and ended with USD 5 billion would therefore cover the same September payments. At 11 earlier month-ends, the full purchase path yields a smaller shortfall than the USD 5 billion policy under the same test. The largest difference is USD 470 million for the stress beginning in June 2025 (Figure 2).
+The NBG held USD 8.167 billion in gross reserves at the end of September (National Bank of Georgia 2026d, table OIR). In a stress test that values deposits and securities at par and assumes no external financing, USD 4.841 billion would have sufficed to meet the next twelve months of scheduled net public payments and repeat pandemic-era dollar sales scaled to Georgia’s imports. A policy that retained the same fraction of each month’s purchases and ended with USD 5 billion would therefore cover the same September payments. At 11 earlier month-ends, the full purchase path yields a smaller shortfall than the USD 5 billion policy under the same test. The largest difference is USD 470 million for the stress beginning in June 2025 (Figure 2).
 
 To value the increment above USD 5 billion, suppose Georgia could instead have invested those dollars abroad at a risk-adjusted annual return one percentage point above the reserve yield. Assume a USD 3.81 billion loss at the first crisis and a 3 percent real discount rate. If annual crisis risk is 10 percent under the USD 5 billion policy, the additional holdings break even at an annual risk of 8.61 percent over the five years after September 2026, a reduction of 1.39 percentage points (Table 3). The effect of the purchases on Georgia’s crisis risk remains unidentified, leaving the welfare ranking of the two policies open.[^results]
 
@@ -30,16 +30,82 @@ Cangul and Abel (2026, paras. 2–3, 12–13) weigh the cost of holding reserves
 
 I use the same monthly dollar purchases to simulate the lari’s path, calculate the NBG’s implied net interest expense, and test which foreign-currency payments its liquid reserves could cover. Comparing purchase schedules that all reach USD 5 billion in September 2026 shows what it would cost the bank to acquire dollars earlier and which shortfalls those dollars could avert under stress (Table 2).
 
+### 2. The purchase episode and the policy comparison
+
+#### 2.1 What the transaction records measure
+
+An auction notice can identify the trading day, amount, and weighted average price. On October 8, 2024, for example, the NBG sold USD 48.5 million at 2.7194 GEL per dollar (National Bank of Georgia 2024). During the 2025–26 episode, the monthly records show zero auction purchases, auction sales, exercised options, and swaps. They give a single net amount for non-auction operations, recorded from the commercial banks’ perspective. I reverse its sign so that a positive value denotes an NBG purchase (National Bank of Georgia 2026e, table FEX). On August 25, 2025, the NBG reported that it had bought USD 101.7 million net in March on Bloomberg’s BMatch electronic trading platform. The release identifies the month of the trades. Their execution dates, prices, and settlement dates remain undisclosed (National Bank of Georgia 2025a).
+
+The daily exchange rate has a separate calendar. The NBG calculates a volume-weighted average of interbank dollar spot trades over the period from 16:30 on the previous business day to 16:30 on the calculation day. The rate takes effect the next day (National Bank of Georgia n.d.). I use the rate valid at each calendar month-end as the observed price of a dollar and as a proxy for the price paid on that month’s purchases.
+
+Table 1, panel A, gives the smallest gross purchases and sales consistent with the monthly disclosures. A month with positive net purchases contributes that amount to minimum purchases. A month with net sales contributes the absolute amount to minimum sales. March 2026 was the only net-sale month. Its USD 16.20 million of net sales accounts for the difference between minimum purchases of USD 5,819.35 million and cumulative net purchases of USD 5,803.15 million. An additional purchase and sale of equal size in the same month would leave both the disclosed net amount and these lower bounds unchanged. The disclosures therefore place no finite upper bound on gross trading.
+
+#### 2.2 From intervention to the reserve stock
+
+In 2025 the NBG bought USD 2.43 billion net in the market, while its gross reserves rose by USD 1.71 billion (Table 1). Government debt service and other foreign-currency spending absorbed about USD 1.6 billion. External loans and grants deposited by the government at the NBG supplied about USD 329 million. Combining these approximate government flows with net market purchases leaves about USD 46 million of reported reserve transactions unallocated. The expenditure figure is rounded, and the annual report does not match individual government payments to the balance of payments. The residual therefore cannot identify reserve income.
+
+**Table 1. Market purchases and the reserve accounts**
+
+*Panel A. NBG transactions in the domestic dollar market*
+
+| Period | Minimum purchases (USD million) | Minimum sales (USD million) | Net purchases (USD million) |
+|---|---:|---:|---:|
+| January–December 2025 | 2,432.50 | 0.00 | 2,432.50 |
+| January–September 2026 | 3,386.85 | 16.20 | 3,370.65 |
+| **Full episode** | **5,819.35** | **16.20** | **5,803.15** |
+
+*Panel B. Reconciliation of the change in gross reserves during 2025*
+
+| Component | USD million | Basis |
+|---|---:|---|
+| Net purchases in the domestic market | 2,432.50 | Monthly disclosures |
+| Government external loans and grants deposited at the NBG | ≈329.3 | Annual report |
+| Government debt service and other foreign-currency spending | ≈−1,600 | Annual report |
+| Remaining reserve transactions | ≈46 | Difference using the approximate government flows |
+| **Total reserve-asset transactions** | **1,207.77** | Balance of payments |
+| Stock change less reserve-asset transactions | 502.96 | Valuation, other volume changes, and revisions combined |
+| **Change in gross reserves** | **1,710.72** | December 2025 stock less December 2024 stock |
+
+*Notes.* Panel A sums monthly lower bounds and reports sales as positive amounts. In panel B, positive entries add to reserves. Differences use unrounded data.
+
+*Sources.* Market flows come from National Bank of Georgia (2026e, table FEX). Government flows come from its annual report (2026a, pp. 47–48), reserve transactions from the balance of payments (2026b, table BOP-6, row 39), and stocks from the official reserve assets series (2026d, table OIR).[^accounts]
+
+[^accounts]: The [monthly transaction records](../reports/r1_2026_11_10/episode_transaction_ledger.csv), [monthly lower bounds](../reports/r1_2026_11_10/gross_flow_accounting_bounds.csv), and [annual reserve reconciliation](../reports/r1_2026_11_10/annual_2025_refined_bridge.csv) give the underlying amounts.
+
+The NBG attributes USD 403.6 million of reserve growth in 2025 to the rise in the gold price (National Bank of Georgia 2026a, p. 27). The audited accounts report 229,478 troy ounces at both year-ends. At that quantity, the rise in the dollar price of gold adds USD 403.2 million to its value (National Bank of Georgia 2026a, financial statements, note 8). The statistical series values the opening gold stock USD 0.4 million below the audited accounts and agrees with them at the end of 2025 to rounding (National Bank of Georgia 2026d, table OIR). Subtracting the statistical gold increase from the USD 503 million gap in panel B leaves USD 99.4 million unallocated among other valuation effects, volume changes, and revisions. The balance of payments gives quarterly reserve transactions through June 2026 in this vintage. The monthly government flows and valuation changes remain unidentified.
+
+#### 2.3 Definition of the policy experiment
+
+Both paths start with the December 31, 2024 balance sheet, when the NBG held USD 4.449 billion in gross reserves (National Bank of Georgia 2026d, table OIR). The counterfactual suspends discretionary dollar purchases from January 2025 through September 2026. September is the last month in the intervention series retrieved on November 9, 2026. The reference simulation removes each month’s minimum gross purchases, retains the March 2026 sale, and assumes no additional emergency sales during the episode. Any undisclosed offsetting purchases and sales would increase the gross purchases removed by a complete suspension. The two paths share external shocks, government flows, and valuation changes on assets held in common. Private investors absorb the dollars the NBG forgoes at the exchange rate implied by the assumed response to purchases.
+
+I assume market participants learn each month’s purchases by month-end. They project the effects of purchases already known and set future purchase shocks to zero. At each scheduled meeting, the Monetary Policy Committee uses purchases through the previous month to update its twelve-month inflation forecast and set the policy rate. The NBG supplies lari liquidity at that rate. The reference simulation requires liquid foreign assets to cover sales at each month-end, valuing deposits and securities at par. Section 4 assesses what those balances could pay if additional calls arose.
+
+To construct intermediate policies, I retain a fixed share of each month’s minimum purchases and keep the March sale. Each retained purchase is valued at that policy’s month-end exchange rate. Interest accrues from the following month. I use the monthly mean US Secured Overnight Financing Rate as a proxy for the return on the purchased dollars (Federal Reserve Bank of New York 2026). Under the central financing assumption, half of the lari used for purchases bears interest at the policy rate and half bears none. Under these assumptions, a September 2026 stock of USD 5 billion requires about 46.8 percent of each month’s minimum purchases. Section 4 varies the timing of purchases while holding that September stock fixed (Table 2).[^policies]
+
+[^policies]: The [monthly policy paths](../reports/r7_frontier/monthly.csv) and [purchase shares and September balances](../reports/r7_frontier/policies.csv) give the amounts for each policy.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
 
 Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is Enough?” IMF Selected Issues Paper 2026/051. International Monetary Fund. [DOI](https://doi.org/10.5089/9798229051323.018).
 
-National Bank of Georgia. 2025. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2024 worksheet, December 31. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
+Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
 
-National Bank of Georgia. 2026a. “Official Daily Exchange Rates.” Table ExRD, US dollar series, September 30, 2026. Retrieved November 9, 2026. [Daily exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/official-daily-exchange-rateseng.xlsx).
+National Bank of Georgia. 2024. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
 
-National Bank of Georgia. 2026b. “Official Reserve Assets.” Table OIR, September 30, 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
+National Bank of Georgia. 2025a. “NBG Boosts International Reserves by USD 1.3 Billion Since Start of 2025.” August 25. Retrieved November 10, 2026. [Monthly BMatch disclosure](https://nbg.gov.ge/en/media/news/nbg-boosts-international-reserves-by-usd-1-3-billion-since-start-of-2025).
 
-National Bank of Georgia. 2026c. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, January 2025–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
+National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2024 worksheet, December 31. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
+
+National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, note 8, “Monetary Gold.” Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
+
+National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, row 39, reserve assets. Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
+
+National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD, US dollar series, September 30, 2026. Retrieved November 9, 2026. [Daily exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/official-daily-exchange-rateseng.xlsx).
+
+National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, December 31, 2024, December 31, 2025, and September 30, 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
+
+National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, January 2025–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
+
+National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
