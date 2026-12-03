@@ -98,9 +98,23 @@ An earlier model combined a calibrated exchange-rate response with interest-rate
 
 [^georgian-validation]: The [criterion specified before fitting](../research/R3_REOPEN_DESIGN_2026_11_16.md), [results for all 199 refits](../reports/r3_reopen_2026_11_16/bootstrap.csv), and [exchange rates from the rejected model](../reports/r3_reopen_2026_11_16/model_comparison.csv) document the decision.
 
+#### 3.2 Purchase impact, persistence, and monetary feedback
+
+Adler, Lisack, and Mano (2015, table A11, column 4) estimate that a foreign-currency purchase of 1 percent of trend GDP depreciates the domestic currency by 1.913 log percentage points on impact (standard error 0.534), with a half-life of 20 months. Their cross-country panel uses changes in central banks’ net foreign assets as a proxy for intervention. For Georgia, I divide each month’s minimum dollar purchases by 2024 GDP, USD 34.19 billion (World Bank 2026).
+
+The aggressive calibration applies the published impact and half-life to Georgia. The central calibration assumes half the impact, 0.9565 log percentage points per purchase of 1 percent of GDP, and a ten-month half-life. The conservative calibration assumes one-quarter of the impact and a three-month half-life. The smaller responses allow for the possibility that private investors in Georgia absorb the dollars forgone by the NBG with a smaller or shorter-lived price adjustment. Each purchase’s direct contribution to log GEL per dollar decays geometrically, and successive contributions add. The March 2025 purchase of USD 101.7 million, for example, equals 0.297 percent of 2024 GDP. Its central simulated impact is 0.285 log percentage points, with half that contribution remaining ten months later.
+
+Abel, Huang, Kolasa, and Linde (2025, para. 19 and figure 13) estimate that a 10 percent depreciation driven by a shift in risk sentiment raises Georgian inflation by about 0.5 percentage points after two years. For an appreciation following a suspension of purchases, I assume weaker pass-through. In the central calibration, an initial 10 percent rise in dollars per lari lowers annual inflation by 0.25 percentage points two years later, including the policy response. Lower forecast inflation twelve months ahead puts the policy rate below its observed path. The rule assumes a long-run response of 1.5 percentage points per percentage point of forecast inflation. The committee closes one-quarter of the gap to an unchanged target rate per quarter.
+
+With the foreign interest rate, terminal exchange rate, and additional risk premium held fixed, lower expected lari interest rates over the next twelve months weaken the lari today. Holding the policy rate on its observed path gives a simulated September 2026 rate of 2.3481 GEL per dollar without purchases. Allowing policy to respond raises that rate to 2.3558. The observed exchange rate was 2.6051 (Figure 1).[^monetary-feedback]
+
+[^monetary-feedback]: The [calibration parameters](../reports/r3_policy_feedback/calibration.csv), [monthly exchange-rate and interest-rate paths](../reports/r3_policy_feedback/monthly.csv), and [fixed- and responsive-rate comparisons](../reports/r3_policy_feedback/endpoints.csv) give the inputs and results for all three cases.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
+
+Adler, Gustavo, Noemie Lisack, and Rui C. Mano. 2015. “Unveiling the Effects of Foreign Exchange Intervention: A Panel Approach.” IMF Working Paper 15/130. International Monetary Fund. [DOI](https://doi.org/10.5089/9781513514864.001).
 
 Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is Enough?” IMF Selected Issues Paper 2026/051. International Monetary Fund. [DOI](https://doi.org/10.5089/9798229051323.018).
 
@@ -125,3 +139,5 @@ National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, Decem
 National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, November 2015–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
 
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
+
+World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2024 observation. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
