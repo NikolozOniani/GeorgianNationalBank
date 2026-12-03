@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 2, 2026
+December 3, 2026
 
 ### 1. Introduction
 
@@ -34,7 +34,7 @@ I use the same monthly dollar purchases to simulate the lari’s path, calculate
 
 #### 2.1 What the transaction records measure
 
-An auction notice can identify the trading day, amount, and weighted average price. On October 8, 2024, for example, the NBG sold USD 48.5 million at 2.7194 GEL per dollar (National Bank of Georgia 2024). During the 2025–26 episode, the monthly records show zero auction purchases, auction sales, exercised options, and swaps. They give a single net amount for non-auction operations, recorded from the commercial banks’ perspective. I reverse its sign so that a positive value denotes an NBG purchase (National Bank of Georgia 2026e, table FEX). On August 25, 2025, the NBG reported that it had bought USD 101.7 million net in March on Bloomberg’s BMatch electronic trading platform. The release identifies the month of the trades. Their execution dates, prices, and settlement dates remain undisclosed (National Bank of Georgia 2025a).
+An auction notice can identify the trading day, amount, and weighted average price. On October 8, 2024, for example, the NBG sold USD 48.5 million at 2.7194 GEL per dollar (National Bank of Georgia 2024a). During the 2025–26 episode, the monthly records show zero auction purchases, auction sales, exercised options, and swaps. They give a single net amount for non-auction operations, recorded from the commercial banks’ perspective. I reverse its sign so that a positive value denotes an NBG purchase (National Bank of Georgia 2026e, table FEX). On August 25, 2025, the NBG reported that it had bought USD 101.7 million net in March on Bloomberg’s BMatch electronic trading platform. The release identifies the month of the trades. Their execution dates, prices, and settlement dates remain undisclosed (National Bank of Georgia 2025a).
 
 The daily exchange rate has a separate calendar. The NBG calculates a volume-weighted average of interbank dollar spot trades over the period from 16:30 on the previous business day to 16:30 on the calculation day. The rate takes effect the next day (National Bank of Georgia n.d.). I use the rate valid at each calendar month-end as the observed price of a dollar and as a proxy for the price paid on that month’s purchases.
 
@@ -84,6 +84,20 @@ To construct intermediate policies, I retain a fixed share of each month’s min
 
 [^policies]: The [monthly policy paths](../reports/r7_frontier/monthly.csv) and [purchase shares and September balances](../reports/r7_frontier/policies.csv) give the amounts for each policy.
 
+### 3. The lari without purchases
+
+#### 3.1 What Georgian intervention data identify
+
+A private inflow of dollars can strengthen the lari and induce the NBG to buy dollars. Purchases can therefore coincide with appreciation even when they slow it. I compare historical purchase auctions with earlier non-auction dates in the same year, matched on weekday and on the preceding seven- and 28-day exchange-rate changes. Across 155 matched pairs, the official GEL-per-dollar rate had already fallen by an average of 0.59 log percentage points in the week before the purchase, compared with 0.28 before the comparison date. In the following week, the lari appreciated 0.16 log points less after purchases than after comparison dates. That difference reverses sign among the 26 pairs with no further auction in either week.
+
+In monthly regressions, I allow separate slopes for net buying and net selling and control for the previous month’s exchange-rate change and net intervention. Across 108 months from January 2016 through December 2024, an additional USD 100 million of net buying was associated with a fall of 0.59 log percentage points in GEL per dollar in the purchase month (standard error 0.52). For the cumulative change over the purchase month and the following twelve months, the coefficient is −1.43 (2.05) in the full sample and +1.97 (2.49) when the sample starts in January 2020. The standard errors allow for serial correlation. Both samples leave private order flow at the time of intervention unobserved. In eight of the 21 episode months, net purchases also exceeded the historical sample maximum of USD 322.4 million.[^georgian-estimates]
+
+An earlier model combined a calibrated exchange-rate response with interest-rate and intervention rules fitted to Georgian data. Before fitting those rules, I required at least 90 percent of six-month block resamples to yield stable dynamics and nonnegative reserves excluding gold and special drawing rights. Only 149 of 199 refits met both conditions (74.9 percent). Forty-two were unstable and eight others violated the reserve constraint. I therefore rejected the model’s simulated September 2026 rate of 1.8503 GEL per dollar under suspension.[^georgian-validation] I chose the calibrations in Section 3.2 after examining these results. The Georgian evidence leaves the sign, magnitude, and persistence of the causal response to the 2025–26 purchases unidentified.
+
+[^georgian-estimates]: The calculations use NBG auction dates and amounts (National Bank of Georgia 2024b, table FXA), daily official exchange rates (2025b, table ExRD), and monthly market transactions (2026e, table FEX). The [matched auction returns](../reports/r3_fx_response/auction_comparison.csv) and [monthly regression estimates](../reports/r3_fx_response/monthly_projections.csv) give the results by horizon and sample.
+
+[^georgian-validation]: The [criterion specified before fitting](../research/R3_REOPEN_DESIGN_2026_11_16.md), [results for all 199 refits](../reports/r3_reopen_2026_11_16/bootstrap.csv), and [exchange rates from the rejected model](../reports/r3_reopen_2026_11_16/model_comparison.csv) document the decision.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -92,11 +106,13 @@ Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is
 
 Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
 
-National Bank of Georgia. 2024. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
+National Bank of Georgia. 2024a. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
+
+National Bank of Georgia. 2024b. “Foreign Exchange Auctions.” Table FXA, dated auction results, March 2009–October 2024. Retrieved November 9, 2026. [Auction workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-auctionseng.xlsx).
 
 National Bank of Georgia. 2025a. “NBG Boosts International Reserves by USD 1.3 Billion Since Start of 2025.” August 25. Retrieved November 10, 2026. [Monthly BMatch disclosure](https://nbg.gov.ge/en/media/news/nbg-boosts-international-reserves-by-usd-1-3-billion-since-start-of-2025).
 
-National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2024 worksheet, December 31. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
+National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2001–2025 worksheet for historical comparisons and 2024 worksheet for December 31, 2024. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
 
 National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, note 8, “Monetary Gold.” Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
 
@@ -106,6 +122,6 @@ National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD
 
 National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, December 31, 2024, December 31, 2025, and September 30, 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
 
-National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, January 2025–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
+National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, November 2015–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
 
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
