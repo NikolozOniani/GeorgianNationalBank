@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 3, 2026
+December 4, 2026
 
 ### 1. Introduction
 
@@ -110,6 +110,20 @@ With the foreign interest rate, terminal exchange rate, and additional risk prem
 
 [^monetary-feedback]: The [calibration parameters](../reports/r3_policy_feedback/calibration.csv), [monthly exchange-rate and interest-rate paths](../reports/r3_policy_feedback/monthly.csv), and [fixed- and responsive-rate comparisons](../reports/r3_policy_feedback/endpoints.csv) give the inputs and results for all three cases.
 
+#### 3.3 Monthly paths, endpoint, and average effect
+
+The observed and simulated exchange rates coincide in January and February 2025, when minimum purchases were zero (Figure 1). By December 2025, one lari would have bought 5.18 percent more dollars under the central calibration than at the observed rate. In March 2026, when the NBG sold USD 16.2 million net, the suspension removes no purchases and the simulated gain narrows. It widens again from May through August, four months in which the NBG bought at least USD 2.29 billion.
+
+At the end of September 2026, a dollar cost 2.6051 lari at the official rate and would have cost 2.3558 under the central calibration. To measure the gain in dollars per lari, I divide the observed GEL-per-dollar rate by the simulated rate, subtract one, and multiply by 100. The central simulation gives a September gain of 10.58 percent. Giving each of the 21 month-ends equal weight yields a mean gain of 4.70 percent. The conservative and aggressive calibrations imply September gains of 2.69 and 26.97 percent, respectively. I assign no probability weights to the three paths.
+
+![Panel A shows the observed exchange rate and three simulated paths, which diverge after February 2025. Panel B shows minimum gross purchases by month, with the largest purchases in May and June 2026.](figures/figure_1_lari_paths.svg)
+
+**Figure 1. Dollar purchases and the monthly lari, January 2025–September 2026**
+
+*Notes.* Panel A shows the official month-end rate and three simulations that suspend purchases and allow the policy rate to respond. A lower quote means a stronger lari. Panel B shows the smallest gross purchases consistent with each month’s disclosed transactions. Holding the other central assumptions fixed, a zero direct purchase effect gives 2.6051 GEL per dollar in September, and reversing its sign gives 2.8808.
+
+*Sources.* Official rates come from the National Bank of Georgia (2025b, 2026c, table ExRD). Minimum purchases are derived from its monthly market transactions (National Bank of Georgia 2026e, table FEX). The simulations use the assumptions in Sections 2.3 and 3.2. [Monthly data for Figure 1](../reports/r7_synthesis/monthly_accounts.csv) · [September and period-average results](../reports/r3_policy_feedback/endpoints.csv) · [Sensitivity to the sign of the purchase effect](../reports/r7_synthesis/fx_reversals.csv)
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -126,13 +140,13 @@ National Bank of Georgia. 2024b. “Foreign Exchange Auctions.” Table FXA, dat
 
 National Bank of Georgia. 2025a. “NBG Boosts International Reserves by USD 1.3 Billion Since Start of 2025.” August 25. Retrieved November 10, 2026. [Monthly BMatch disclosure](https://nbg.gov.ge/en/media/news/nbg-boosts-international-reserves-by-usd-1-3-billion-since-start-of-2025).
 
-National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2001–2025 worksheet for historical comparisons and 2024 worksheet for December 31, 2024. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
+National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2001–2025 worksheet for historical comparisons and 2024 and 2025 worksheets for the December 2024 opening rate and 2025 month-ends. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
 
 National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, note 8, “Monetary Gold.” Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
 
 National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, row 39, reserve assets. Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
 
-National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD, US dollar series, September 30, 2026. Retrieved November 9, 2026. [Daily exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/official-daily-exchange-rateseng.xlsx).
+National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD, US dollar series, January–September 2026 month-end observations. Retrieved November 9, 2026. [Daily exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/official-daily-exchange-rateseng.xlsx).
 
 National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, December 31, 2024, December 31, 2025, and September 30, 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
 
