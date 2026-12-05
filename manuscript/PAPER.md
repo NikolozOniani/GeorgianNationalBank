@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 4, 2026
+December 5, 2026
 
 ### 1. Introduction
 
@@ -123,6 +123,18 @@ At the end of September 2026, a dollar cost 2.6051 lari at the official rate and
 *Notes.* Panel A shows the official month-end rate and three simulations that suspend purchases and allow the policy rate to respond. A lower quote means a stronger lari. Panel B shows the smallest gross purchases consistent with each month’s disclosed transactions. Holding the other central assumptions fixed, a zero direct purchase effect gives 2.6051 GEL per dollar in September, and reversing its sign gives 2.8808.
 
 *Sources.* Official rates come from the National Bank of Georgia (2025b, 2026c, table ExRD). Minimum purchases are derived from its monthly market transactions (National Bank of Georgia 2026e, table FEX). The simulations use the assumptions in Sections 2.3 and 3.2. [Monthly data for Figure 1](../reports/r7_synthesis/monthly_accounts.csv) · [September and period-average results](../reports/r3_policy_feedback/endpoints.csv) · [Sensitivity to the sign of the purchase effect](../reports/r7_synthesis/fx_reversals.csv)
+
+#### 3.4 What erases or reverses the currency result?
+
+All three simulations in Figure 1 assume that NBG dollar purchases initially weaken the lari. With zero direct impact, the model reproduces the observed September 2026 rate of 2.6051 GEL per dollar under suspension. Reversing the sign of each purchase’s impact while retaining its central magnitude and half-life gives 2.8808. At that rate one lari would buy 9.57 percent fewer dollars than it did that month.
+
+If investors value the NBG’s ability to supply dollars in a shortage, lower reserves could raise the premium they require to hold lari. Holding the rest of the central simulation fixed, an additional September depreciation of $100\ln(2.6051/2.3558) \simeq 10.06$ log percentage points would erase the gain under suspension. A larger depreciation would reverse it. The effect of reserve holdings on the currency risk premium remains unidentified.
+
+Shortening the half-life from ten months to three while holding the initial impact fixed reduces the September gain in dollars per lari from 10.58 to 5.32 percent because earlier purchases carry less weight. A separate calculation retains the ten-month half-life. The weighted sum of monthly net purchases, each expressed as a share of that year’s GDP, reached −4.66 percent in January 2021, its largest absolute value in 2020–24. If each additional dollar purchased moves the rate less once cumulative net buying exceeds that magnitude, the September gain is 8.29 percent.[^currency-sensitivity]
+
+A stronger lari under suspension could itself represent temporary overshooting. In their evaluation of Georgian intervention in 2020–24, Abel, Huang, Kolasa, and Linde (2025, paras. 23–29) simulate a deeper real depreciation in 2020–21 without intervention. When dealers have limited capacity to bear currency risk, dollar purchases can likewise dampen an appreciation driven by a temporary rise in demand for lari. If higher foreign earnings warrant a lasting appreciation, purchases could delay that adjustment. The lari’s fundamental value in 2025–26 and the extent of any overshooting remain unidentified.
+
+[^currency-sensitivity]: The [monthly net purchases and GDP series](../reports/r3_reopen_2026_11_16/model_panel.csv) give the inputs for the historical threshold. The [simulations with monetary feedback](../reports/r3_policy_feedback/sensitivities.csv) and [September exchange-rate comparisons](../reports/r7_synthesis/fx_reversals.csv) give the results for each change in assumptions.
 
 ### References
 
