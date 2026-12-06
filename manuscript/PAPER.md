@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 5, 2026
+December 6, 2026
 
 ### 1. Introduction
 
@@ -136,6 +136,16 @@ A stronger lari under suspension could itself represent temporary overshooting. 
 
 [^currency-sensitivity]: The [monthly net purchases and GDP series](../reports/r3_reopen_2026_11_16/model_panel.csv) give the inputs for the historical threshold. The [simulations with monetary feedback](../reports/r3_policy_feedback/sensitivities.csv) and [September exchange-rate comparisons](../reports/r7_synthesis/fx_reversals.csv) give the results for each change in assumptions.
 
+#### 3.5 Who gains or loses from a stronger lari?
+
+A USD 100 invoice would cost GEL 260.51 at the observed September 2026 month-end rate and GEL 235.58 under the central simulation without NBG purchases (Figure 1). A buyer with lari income would save GEL 24.93 before fees. A household converting a fixed USD 100 transfer would receive GEL 24.93 less. Using the transfer to settle the invoice would offset the two dollar exposures.
+
+I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched. The survey records transfers from abroad in lari. Their original currency and any adjustment by senders are unknown.
+
+The central simulation puts the September national price level 0.167 percent below its observed level. Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. It would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D).[^household-exposure]
+
+[^household-exposure]: The [expenditure categories and their price matches](../reports/r5_2026_11_13/crosswalk.csv), [weighted survey estimates](../reports/r5_2026_11_13/groups.csv), and [monthly results by household group](../reports/r7_synthesis/household_incidence.csv) give the basis for the comparison.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -165,5 +175,9 @@ National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, Decem
 National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, November 2015–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
 
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
+
+National Statistics Office of Georgia. 2025. “Household Incomes and Expenditures Survey, 2024.” Household schedule, purchase diary, expenditure and income files. Transfers from abroad are item 6 in the household income file. Retrieved December 6, 2026. [Survey microdata](https://www.geostat.ge/media/71164/2024.zip) · [Variable definitions, pp. 4–5](https://www.geostat.ge/media/62847/Description-of-IHS-database-variables---Eng.pdf).
+
+National Statistics Office of Georgia. 2026. “Consumer Price Indices in Georgia (Previous Month = 100).” Georgia worksheet, national all-items and category series, October 2026 vintage. Series page accessed December 6, 2026. [Consumer price series](https://www.geostat.ge/en/modules/categories/26/cpi-inflation) · [Monthly all-items observations used in the paper](../data/derived/r3_policy_feedback/episode_headline_relatives.csv).
 
 World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2024 observation. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
