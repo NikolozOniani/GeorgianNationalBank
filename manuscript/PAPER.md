@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 8, 2026
+December 9, 2026
 
 ### 1. Introduction
 
@@ -179,6 +179,18 @@ Across policies that retain the same fraction of each month’s minimum gross pu
 *Notes.* The lower axis gives gross reserves on September 30, 2026. The upper axis gives the share of each month’s minimum purchases retained, with the March 2026 sale common to all policies. A shortfall is the peak cumulative amount due in excess of usable funds. All cases assume no outside financing and a zero operating floor. The joint stress discounts foreign-currency securities by 5 percent and adds a distinct USD 100 million bank payment in the first month.
 
 *Sources.* National Bank of Georgia (2026e, table FEX) reports the monthly market transactions. Its liquidity template (2026f, sections I.A and II.1) gives reserve components and public payments. Its foreign trade table (2026g, table FTC) gives the imports used to scale sales. [September coverage calculations](../reports/r7_frontier/coverage_thresholds.csv) · [Purchase shares and gross stocks](../reports/r7_frontier/policies.csv) · [Joint stress calculation](../reports/study_audit_2026_11_25/checks.json)
+
+#### 4.3 Asset access and simultaneous claims
+
+The NBG valued its monetary gold at USD 1.052 billion on September 30, 2026 (National Bank of Georgia 2026d, table OIR). I hold that stock fixed across purchase policies. Converting it immediately into the payment currency at that value would lower the gross reserves needed for twelve months of public payments and import-scaled sales from USD 4.841 billion to USD 3.789 billion. If only currency and deposits were available throughout the year, the observed USD 8.167 billion portfolio would leave USD 1.975 billion uncovered.
+
+Suppose external financing available to public payers, including the Treasury, covered half of each scheduled net outflow in the required currency when due. The NBG would need to supply USD 436.69 million less over the year. With gold excluded and securities at reported values, the gross threshold for public payments and sales would fall to USD 4.404 billion. Either timely financing on these terms or full access to gold would allow the no-purchases portfolio to meet the public schedule alone.
+
+The USD 5 billion portfolio could cover public payments and scaled sales with either a 5 percent discount on securities or a separate USD 100 million bank claim. I allocate about four-fifths of each additional reserve dollar to securities and the rest to currency and deposits, using the observed September proportions (National Bank of Georgia 2026f, sec. I.A). With the discount, the portfolio would deliver USD 3,336.90 million, enough for the year’s public payments and sales plus USD 20.29 million of bank support.
+
+On the assumed calendar, paying the full bank claim in month one would leave all payments covered through month eleven and USD 79.71 million uncovered in month twelve. Each additional dollar of reserves would yield about 96 cents for settlement, so meeting all three uses would require USD 5.083 billion in gross reserves (Figure 2). The size of an eligible bank claim and the probability of this joint stress remain unidentified.[^joint-liquidity]
+
+[^joint-liquidity]: The [coverage thresholds](../reports/r7_frontier/coverage_thresholds.csv) vary asset access and external financing separately. The [joint calculation at USD 5 billion](../reports/study_audit_2026_11_25/checks.json) assumes a collateralized claim from a solvent bank beyond any dollars it obtains through market sales. The [public maturity schedule](../reports/reserve_buffer_policy/scheduled_calls.csv) and [monthly sales](../reports/minimum_reserve_buffer/scenario_events.csv) determine when the shortfall arises.
 
 ### References
 
