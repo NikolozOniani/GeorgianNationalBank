@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 6, 2026
+December 8, 2026
 
 ### 1. Introduction
 
@@ -146,6 +146,24 @@ The central simulation puts the September national price level 0.167 percent bel
 
 [^household-exposure]: The [expenditure categories and their price matches](../reports/r5_2026_11_13/crosswalk.csv), [weighted survey estimates](../reports/r5_2026_11_13/groups.csv), and [monthly results by household group](../reports/r7_synthesis/household_incidence.csv) give the basis for the comparison.
 
+### 4. How much protection did the reserves buy?
+
+#### 4.1 Payments due and assets deliverable
+
+Georgia’s Treasury owed USD 500 million in Eurobond principal on April 12, 2021. The final semiannual coupon at the 6.875 percent annual rate added USD 17.19 million (Ministry of Finance of Georgia 2011, conditions 4–5). Payment from a Treasury dollar account abroad would have used the government’s own external assets. Payment from a Treasury dollar deposit at the NBG would have drawn on official reserves. The settlement account is unknown.
+
+The NBG’s month-end schedules for December 2024 through September 2026 give net payments on foreign-currency loans, securities, and deposits by maturity interval (National Bank of Georgia 2026f, sec. II.1). Individual payers, currencies, and due dates are unreported. I assign each interval’s net payment to its end. The public-payment case covers binding NBG commitments and assumes the NBG meets any Treasury shortfall.
+
+The required opening balance is the largest cumulative excess of payments over usable receipts, floored at zero. With no outside financing, the September 2026 public schedule required USD 63.5 million for one month, USD 233.0 million for three, and USD 873.4 million for twelve. Currency, deposits, and securities could have supplied USD 6.643 billion if convertible at reported values into the payment currency by each due date (National Bank of Georgia 2026f, sec. I.A).[^reserve-payments]
+
+A discretionary intervention scenario repeats pandemic-era monthly net sales, scaled to goods imports. In a bank-support scenario, a solvent bank can draw up to the realizable value of eligible collateral to cover a shortfall after using its own liquid foreign currency and available replacement funding. Dollars bought at an NBG auction for the same payment reduce that claim dollar for dollar.
+
+At seven historical dates, reconstructed three-month IMF principal schedules matched subsequent repayments (International Monetary Fund n.d.). No approved receipt usable for repayment had a verified settlement date at any opening. Holding gross scheduled principal therefore gave the same opening balance in every case. The test verifies one creditor’s bills. Georgia’s national reserve requirement remains unidentified.[^payment-tests]
+
+[^reserve-payments]: The [maturity schedules](../reports/reserve_buffer_policy/scheduled_calls.csv) and [opening reserve components](../reports/reserve_buffer_policy/opening_assets.csv) give the amounts at each month-end. The September asset total includes the negative balance on other reserve assets and excludes gold, special drawing rights, and the IMF reserve position.
+
+[^payment-tests]: The [historical principal comparisons](../reports/buffer_validation/imf_scores.csv) pair each opening schedule with subsequent repayments. The dates when the IMF first published these versions of the schedules are unverified.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -155,6 +173,10 @@ Adler, Gustavo, Noemie Lisack, and Rui C. Mano. 2015. “Unveiling the Effects o
 Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is Enough?” IMF Selected Issues Paper 2026/051. International Monetary Fund. [DOI](https://doi.org/10.5089/9798229051323.018).
 
 Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
+
+International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
+
+Ministry of Finance of Georgia. 2011. *U.S.$500,000,000 6.875% Notes due 2021*. Prospectus, April 8, cover and conditions 4–5. [Issue prospectus](https://www.rns-pdf.londonstockexchange.com/rns/6239E_-2011-4-8.pdf).
 
 National Bank of Georgia. 2024a. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
 
@@ -173,6 +195,8 @@ National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD
 National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, December 31, 2024, December 31, 2025, and September 30, 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
 
 National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, November 2015–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
+
+National Bank of Georgia. 2026f. “International Reserves and Foreign Currency Liquidity Template.” Table RT, sections I.A and II.1, December 2024–September 2026. Retrieved November 9, 2026. [Reserve liquidity workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/reporting-form-r1.xlsx) · [Reported workbook cells](../data/derived/episode_2026_11_09/reserve_liquidity_cells.csv).
 
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
 
