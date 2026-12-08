@@ -164,6 +164,22 @@ At seven historical dates, reconstructed three-month IMF principal schedules mat
 
 [^payment-tests]: The [historical principal comparisons](../reports/buffer_validation/imf_scores.csv) pair each opening schedule with subsequent repayments. The dates when the IMF first published these versions of the schedules are unverified.
 
+#### 4.2 The September coverage threshold
+
+Suspending purchases would have left the NBG with USD 2.209 billion in gross reserves on September 30, 2026. Of that amount, USD 684.78 million would have been available to meet USD 873.38 million of scheduled net public payments over the next twelve months, assuming timely access to deposits and securities at their reported values. With no outside financing, the shortfall would have been USD 188.60 million. A September gross stock of USD 2.398 billion would have covered the public schedule alone (Figure 2).
+
+The NBG sold USD 980.47 million net from April 2020 through March 2021. Repeating those monthly sales at their original dollar amounts would have raised the gross stock needed to cover sales and public payments to USD 3.378 billion. To allow for growth in foreign trade, I multiply each month’s sales by 2.492, the ratio of average monthly merchandise imports in July–August 2026 to those in January–February 2020. The scaled sales total USD 2.443 billion. Together with scheduled public payments, they would have required USD 3.317 billion in liquid foreign currency and left USD 2.632 billion uncovered under suspension.
+
+Across policies that retain the same fraction of each month’s minimum gross purchases, an additional dollar of September reserves adds a dollar of usable foreign currency at the assumed valuations. At USD 4 billion in gross reserves, USD 841 million would still have been uncovered. The gap closes at USD 4.841 billion, comprising USD 3.317 billion available for settlement and USD 1.524 billion outside the liquid portfolio. Reaching that stock would have required USD 2.571 billion of purchases, or 44.18 percent of each month’s minimum. A USD 5 billion stock and the observed USD 8.167 billion stock would therefore both have covered this September stress in full.
+
+![Twelve-month shortfalls fall to zero at September gross reserves of USD 2.398 billion for public payments, USD 4.841 billion with scaled sales, and USD 5.083 billion with a further bank call and a discount on securities.](figures/figure_2_september_coverage.svg)
+
+**Figure 2. Twelve-month payment shortfalls by September 2026 reserve holdings**
+
+*Notes.* The lower axis gives gross reserves on September 30, 2026. The upper axis gives the share of each month’s minimum purchases retained, with the March 2026 sale common to all policies. A shortfall is the peak cumulative amount due in excess of usable funds. All cases assume no outside financing and a zero operating floor. The joint stress discounts foreign-currency securities by 5 percent and adds a distinct USD 100 million bank payment in the first month.
+
+*Sources.* National Bank of Georgia (2026e, table FEX) reports the monthly market transactions. Its liquidity template (2026f, sections I.A and II.1) gives reserve components and public payments. Its foreign trade table (2026g, table FTC) gives the imports used to scale sales. [September coverage calculations](../reports/r7_frontier/coverage_thresholds.csv) · [Purchase shares and gross stocks](../reports/r7_frontier/policies.csv) · [Joint stress calculation](../reports/study_audit_2026_11_25/checks.json)
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -197,6 +213,8 @@ National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, Decem
 National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, November 2015–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
 
 National Bank of Georgia. 2026f. “International Reserves and Foreign Currency Liquidity Template.” Table RT, sections I.A and II.1, December 2024–September 2026. Retrieved November 9, 2026. [Reserve liquidity workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/reporting-form-r1.xlsx) · [Reported workbook cells](../data/derived/episode_2026_11_09/reserve_liquidity_cells.csv).
+
+National Bank of Georgia. 2026g. “Foreign Trade by Countries.” Table FTC, total monthly merchandise imports, January–February 2020 and July–August 2026. Retrieved November 9, 2026. [Foreign trade workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/foreign-trade-by-country-eng.xlsx) · [Monthly trade observations](../data/derived/episode_2026_11_09/trade_monthly.csv).
 
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
 
