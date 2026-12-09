@@ -1,5 +1,6 @@
-"""Draw manuscript Figure 2 from the September policy and stress calculations."""
+"""Draw manuscript Figure 2 from the September and monthly reserve coverage tests."""
 import csv
+from datetime import date
 from pathlib import Path
 
 import matplotlib
@@ -9,6 +10,50 @@ import matplotlib.pyplot as plt
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def plot_monthly_shortfalls(ax, full_stock_bn):
+    with (ROOT / "reports/r7_frontier/rolling_protection.csv").open() as source:
+        rows = sorted(
+            (row for row in csv.DictReader(source)
+             if row["months"] == "12" and row["stress"] == "scaled_sales"
+             and float(row["from_september_gross_usdm"]) == 5000
+             and float(row["to_september_gross_usdm"]) / 1000 == full_stock_bn
+             and "2025-01" <= row["origin"] <= "2026-09"),
+            key=lambda row: row["origin"],
+        )
+    dates = [date.fromisoformat(row["origin"] + "-01") for row in rows]
+    proportional = [float(row["low_policy_shortfall_usdm"]) for row in rows]
+    full = [float(row["high_policy_shortfall_usdm"]) for row in rows]
+    x = range(len(dates))
+    ax.vlines(x, full, proportional, color="#87949a", linewidth=1.25)
+    # A small filled diamond inside an open circle shows when both policies give the same gap.
+    ax.scatter(x, proportional, s=34, marker="o", facecolors="white", edgecolors="#155779",
+               linewidths=1.3, zorder=3, label="USD 5 billion, proportional purchases")
+    ax.scatter(x, full, s=9, marker="D", color="#292929", zorder=4,
+               label=f"USD {full_stock_bn:.3f} billion, full purchases")
+
+    ax.spines["top"].set_visible(False)
+    ax.set_title("B. Shortfalls if the stress began at each month-end", loc="left",
+                 fontsize=10, fontweight="bold")
+    ax.set(xlim=(-.45, len(dates) - .55), ylim=(-26, 590),
+           xlabel="Month-end at start of twelve-month stress",
+           ylabel="Twelve-month shortfall (USD million)")
+    ax.set_yticks(range(0, 501, 100))
+    ticks = [i for i, d in enumerate(dates) if d.month in (1, 4, 7, 10) or i == len(dates) - 1]
+    labels = [dates[i].strftime("%b\n%Y" if dates[i].month == 1 else "%b") for i in ticks]
+    ax.set_xticks(ticks, labels)
+    ax.set_xticks(x, minor=True)
+    ax.tick_params(axis="x", length=3)
+    ax.tick_params(axis="x", which="minor", length=2)
+    largest = max(x, key=lambda i: proportional[i] - full[i])
+    reduction = proportional[largest] - full[largest]
+    ax.annotate(f"{dates[largest]:%B} gap falls by USD {reduction:.0f}m",
+                (largest, proportional[largest]),
+                xytext=(16, 4), textcoords="offset points", va="center", fontsize=8.4,
+                arrowprops={"arrowstyle": "-", "color": "#606060", "lw": .65})
+    ax.legend(loc="upper right", frameon=False, fontsize=8.5,
+              title="September 2026 gross reserves", title_fontsize=8.5)
 
 
 def main():
@@ -25,12 +70,15 @@ def main():
         "svg.hashsalt": "september-coverage", "axes.spines.right": False,
         "axes.linewidth": .6, "axes.edgecolor": "#858585",
     })
-    fig, ax = plt.subplots(figsize=(7.4, 3.7))
-    fig.subplots_adjust(left=.105, right=.97, bottom=.17, top=.82)
-    ax.set_axisbelow(True)
-    ax.grid(axis="y", color="#dedede", linewidth=.55)
-    ax.spines["left"].set_visible(False)
-    ax.tick_params(axis="y", length=0)
+    fig, (ax, monthly_ax) = plt.subplots(2, 1, figsize=(7.4, 6.3), height_ratios=(1.1, 1))
+    fig.subplots_adjust(left=.115, right=.975, bottom=.12, top=.86, hspace=.67)
+    for panel in (ax, monthly_ax):
+        panel.set_axisbelow(True)
+        panel.grid(axis="y", color="#dedede", linewidth=.55)
+        panel.spines["left"].set_visible(False)
+        panel.tick_params(axis="y", length=0)
+    ax.set_title("A. September 2026 coverage thresholds", loc="left", y=1.32,
+                 fontsize=10, fontweight="bold")
     ax.set(xlim=(low - .08, high + .08), ylim=(-.13, 3.04),
            xlabel="September gross reserves (USD billion)",
            ylabel="Twelve-month shortfall (USD billion)")
@@ -67,8 +115,10 @@ def main():
                     textcoords="offset points", color=color, fontsize=8.8,
                     arrowprops={"arrowstyle": "-", "color": color, "lw": .65})
     ax.legend(loc="upper right", frameon=False, handlelength=3)
+    plot_monthly_shortfalls(monthly_ax, high)
     target = ROOT / "manuscript/figures/figure_2_september_coverage.svg"
-    fig.savefig(target, metadata={"Title": "September 2026 reserve coverage", "Date": None})
+    fig.savefig(target, metadata={"Title": "Reserve holdings and twelve-month payment shortfalls",
+                                  "Date": None})
     plt.close(fig)
     lines = target.read_text().splitlines()
     target.write_text("\n".join(line.rstrip() for line in lines) + "\n")
