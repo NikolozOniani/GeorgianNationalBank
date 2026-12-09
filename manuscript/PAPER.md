@@ -224,6 +224,22 @@ All three portfolios would have covered the September stress with USD 3.476 bill
 
 Financing purchases for longer raises the NBG’s net interest expense. Buying at the earliest eligible dates would have cost about GEL 19 million more than buying at the latest and reduced the number of month-ends with a shortfall from eighteen to four. Valuing that protection requires the probability of a disruption at each date and the losses from uncovered payments.
 
+#### 4.6 Comparison with the IMF reserve-adequacy benchmark
+
+At end-2025, the NBG held USD 6.159 billion in gross reserves (National Bank of Georgia 2026d, table OIR). I reconstruct the IMF’s Assessing Reserve Adequacy (ARA) metric using floating-rate weights of 5 percent each on annual exports and broad money, 30 percent on external debt due within a year, and 15 percent on remaining portfolio and other investment liabilities (International Monetary Fund 2016, para. 19). With lari broad money (M2), reserves cover 96.70 percent of the metric. Including foreign-currency deposits (M3) raises the denominator from USD 6.370 billion to USD 6.792 billion and lowers coverage to 90.68 percent.[^ara-components]
+
+Both ratios fall below the IMF’s indicative precautionary range of 100–150 percent (International Monetary Fund 2016, Annex I). At the same date, USD 4.680 billion in liquid reserves at reported values would have covered USD 3.575 billion of scheduled public payments and import-scaled dollar sales over twelve months without outside financing (Section 4.4). The quarterly export and external liability series in this vintage end in June 2026, leaving September’s USD 8.167 billion in gross reserves without a matching ARA denominator.[^ara-cash]
+
+At an assumed 10 percent probability of a sudden stop in foreign financing, Cangul and Abel (2026, paras. 3–4, 12–13) obtain an optimum near 130 percent of ARA by weighing consumption insurance against the cost of reserves. Their extended model gives 145–150 percent after allowing for lower sovereign borrowing costs, smaller crisis losses through lower private dollarization, and liquidity for intervention. The authors treat the intervention allowance of up to 10 percent of ARA as an upper bound because the same shocks can also trigger reserve use in a crisis.
+
+I checked the spread, dollarization, and crisis-loss equations in Annex I. The available information on the Georgian calibration, the bounds on reserve holdings, and the adjustment for overlapping shocks is insufficient to reproduce the combined welfare optimum.[^ara-model]
+
+[^ara-components]: The export and money series come from National Bank of Georgia (2026b, table BOP-6, row 8, and 2026h, table M2.1). I measure short-term debt by scheduled external principal excluding intercompany debt (World Bank and International Monetary Fund 2026, table 4) and subtract that amount from portfolio and other investment liabilities to avoid double counting (National Bank of Georgia 2026i, table IIP-6). Cangul and Abel (2026, para. 1) report 100 percent coverage at end-2025. Exact reconciliation requires their component vintages and adjustments. [Reconstructed components](../reports/r2_2026_11_11/ara_components.csv) · [Published ratios by source and vintage](../reports/r2_2026_11_11/ara_vintage_concordance.csv)
+
+[^ara-cash]: The [month-end stress calculations](../reports/r7_synthesis/reserve_stresses.csv) give the assets and payment requirements. The [date-matched reserve ratios](../reports/r7_synthesis/ara_comparison.csv) identify the quarter-ends with a reconstructed denominator.
+
+[^ara-model]: With the spread measured in percentage points, the authors’ calibration implies a decline of about 50 basis points as reserves rise from 10 to 20 percent of GDP (Cangul and Abel 2026, Annex I, p. 11, n. 1). [Calculations from the published equations](../reports/r2_2026_11_11/model_equation_checks.csv) · [Inputs needed to reproduce the optimum](../reports/r2_2026_11_11/model_target_status.csv)
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -233,6 +249,8 @@ Adler, Gustavo, Noemie Lisack, and Rui C. Mano. 2015. “Unveiling the Effects o
 Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is Enough?” IMF Selected Issues Paper 2026/051. International Monetary Fund. [DOI](https://doi.org/10.5089/9798229051323.018).
 
 Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
+
+International Monetary Fund. 2016. *Guidance Note on the Assessment of Reserve Adequacy and Related Considerations*. IMF Policy Paper, para. 19 and Annex I. Accessed December 9, 2026. [Guidance note](https://www.imf.org/external/np/pp/eng/2016/060316.pdf#page=14).
 
 International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
 
@@ -248,7 +266,7 @@ National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).
 
 National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, note 8, “Monetary Gold.” Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
 
-National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, row 39, reserve assets. Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
+National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, rows 8 (exports of goods and services) and 39 (reserve assets). Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
 
 National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD, US dollar series, January–September 2026 month-end observations. Retrieved November 9, 2026. [Daily exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/official-daily-exchange-rateseng.xlsx).
 
@@ -260,6 +278,10 @@ National Bank of Georgia. 2026f. “International Reserves and Foreign Currency 
 
 National Bank of Georgia. 2026g. “Foreign Trade by Countries.” Table FTC, total monthly merchandise imports, January–February 2020 and November 2024–August 2026. Retrieved November 9, 2026. [Foreign trade workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/foreign-trade-by-country-eng.xlsx) · [Monthly trade observations](../data/derived/episode_2026_11_09/trade_monthly.csv).
 
+National Bank of Georgia. 2026h. “Money Aggregates and Monetary Ratios.” Table M2.1, Monetary Ratios worksheet, row 366, December 31, 2025. Retrieved November 9, 2026. [Monetary aggregates workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/monetary_statistics/eng/money-aggregates-and-monetary-ratioseng.xlsx).
+
+National Bank of Georgia. 2026i. “International Investment Position (BPM-6).” Table IIP-6, portfolio and other investment liabilities, rows 211 and 254, December 31, 2025. Retrieved November 9, 2026. [Investment position workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/iip-bpm6-eng.xlsx).
+
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
 
 National Statistics Office of Georgia. 2025. “Household Incomes and Expenditures Survey, 2024.” Household schedule, purchase diary, expenditure and income files. Transfers from abroad are item 6 in the household income file. Retrieved December 6, 2026. [Survey microdata](https://www.geostat.ge/media/71164/2024.zip) · [Variable definitions, pp. 4–5](https://www.geostat.ge/media/62847/Description-of-IHS-database-variables---Eng.pdf).
@@ -267,3 +289,5 @@ National Statistics Office of Georgia. 2025. “Household Incomes and Expenditur
 National Statistics Office of Georgia. 2026. “Consumer Price Indices in Georgia (Previous Month = 100).” Georgia worksheet, national all-items and category series, October 2026 vintage. Series page accessed December 6, 2026. [Consumer price series](https://www.geostat.ge/en/modules/categories/26/cpi-inflation) · [Monthly all-items observations used in the paper](../data/derived/r3_policy_feedback/episode_headline_relatives.csv).
 
 World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2024 observation. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
+
+World Bank and International Monetary Fund. 2026. *Quarterly External Debt Statistics*. Special Data Dissemination Standard, table 4, Georgia, principal due within one year by sector, 2025Q4. Retrieved November 11, 2026. [Database and table definitions](https://www.worldbank.org/en/programs/debt-statistics/qeds).
