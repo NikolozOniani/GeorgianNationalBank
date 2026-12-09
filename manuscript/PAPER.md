@@ -204,6 +204,26 @@ The full purchase path, which ends at the observed USD 8.167 billion, would have
 
 [^earlier-coverage]: The calculations use the [payment requirements at each month-end](../reports/r7_synthesis/reserve_stresses.csv) and the [liquid reserve balances under each purchase policy](../reports/r7_frontier/monthly.csv).
 
+#### 4.5 Acquisition timing at a common terminal stock
+
+I compare three purchase schedules that reach USD 5 billion in gross reserves on September 30, 2026. Each preserves the March 2026 sale and uses the minimum gross purchases inferred in Section 2.1 as an upper limit for each month. The earliest schedule fills these amounts from the first eligible month forward, the latest from September backward. I take a partial amount when that suffices to reach the target with reinvested dollar interest. The proportional schedule retains 46.84 percent of each month’s minimum. I construct the schedules retrospectively using realized purchase opportunities and dollar yields. In each simulation, market participants learn of each month’s purchases by month-end.
+
+**Table 2. Purchase timing at USD 5 billion of gross reserves in September 2026**
+
+| Purchase schedule | Gross purchases (USD billion) | September exchange rate (GEL per USD) | Net interest expense (GEL million) | Month-ends with a shortfall (of 21) |
+|---|---:|---:|---:|---:|
+| Earliest | 2.681 | 2.4287 | 24.41 | 4 |
+| Proportional | 2.726 | 2.4694 | 14.01 | 12 |
+| Latest | 2.769 | 2.5108 | 5.46 | 18 |
+
+*Notes.* All entries use the central calibration. Net interest expense is cumulative lari funding interest less dollar interest income valued at each simulated month-end exchange rate. Half the outstanding lari financing bears the simulated policy rate. Each month-end from January 2025 through September 2026 starts a separate twelve-month test of scheduled public payments and import-scaled dollar sales with no outside financing.
+
+*Sources.* Monthly purchase limits use National Bank of Georgia (2026e, table FEX). Dollar interest uses the monthly mean Secured Overnight Financing Rate (Federal Reserve Bank of New York 2026). Payment schedules and imports are as in Figure 2. [Results by purchase schedule](../reports/study_audit_2026_11_25/checks.json) · [Schedule construction and interest calculations](../replication/audit_study_2026_11_25.py)
+
+All three portfolios would have covered the September stress with USD 3.476 billion available for settlement. The earliest schedule finishes buying in February 2026, two months before the latest begins. The additional months of dollar interest let it reach the target with about USD 88 million less in purchases. Under the assumed ten-month half-life, more of the depreciation from early purchases has dissipated by September, leaving the lari strongest under that schedule.
+
+Financing purchases for longer raises the NBG’s net interest expense. Buying at the earliest eligible dates would have cost about GEL 19 million more than buying at the latest and reduced the number of month-ends with a shortfall from eighteen to four. Valuing that protection requires the probability of a disruption at each date and the losses from uncovered payments.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
