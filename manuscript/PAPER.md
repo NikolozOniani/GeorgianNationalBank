@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 9, 2026
+December 10, 2026
 
 ### 1. Introduction
 
@@ -240,6 +240,37 @@ I checked the spread, dollarization, and crisis-loss equations in Annex I. The a
 
 [^ara-model]: With the spread measured in percentage points, the authors’ calibration implies a decline of about 50 basis points as reserves rise from 10 to 20 percent of GDP (Cangul and Abel 2026, Annex I, p. 11, n. 1). [Calculations from the published equations](../reports/r2_2026_11_11/model_equation_checks.csv) · [Inputs needed to reproduce the optimum](../reports/r2_2026_11_11/model_target_status.csv)
 
+### 5. What would justify the cost of additional reserves?
+
+#### 5.1 The NBG’s incremental interest account
+
+The NBG’s audited 2025 accounts report GEL 401.87 million in interest on its entire reserve portfolio and GEL 129.33 million in interest expense on monetary policy operations (National Bank of Georgia 2026a, financial statements, p. 6). The contribution of the new purchases to either total is unknown.
+
+I value each month’s minimum gross purchases at the observed month-end exchange rate and retain the March 2026 sale under both policies. The monthly mean US Secured Overnight Financing Rate serves as the assumed dollar yield from the month after purchase. I reinvest the interest in dollars and value each accrual in lari at that month’s closing rate.
+
+Paying the policy rate on half the outstanding lari principal and zero on the rest would have cost the NBG GEL 28.68 million in net interest over the episode (Table 3, panel A). Net interest expense turns positive above a remunerated share of 46.39 percent, the ratio of reserve interest to lari interest at full remuneration.
+
+**Table 3. Financing costs and required insurance benefits**
+
+*Panel A. Incremental NBG interest, full purchases relative to suspension, January 2025–September 2026*
+
+| Assumed lari financing | Lari interest paid or forgone (GEL million) | Interest on dollar assets (GEL million) | Net interest cost (GEL million) |
+|---|---:|---:|---:|
+| Unremunerated balances | 0.00 | 368.49 | −368.49 |
+| Half remunerated at the policy rate | 397.17 | 368.49 | 28.68 |
+| All remunerated at the policy rate | 794.33 | 368.49 | 425.85 |
+| Half displaces NBG refinancing loans | 389.63 | 368.49 | 21.14 |
+
+*Notes.* Amounts are nominal and undiscounted. Paid interest uses the observed month-end policy rate on the remunerated share of the opening lari principal. Forgone loan interest uses the central simulated policy rate under suspension (Section 3.2). In both half-share cases the remaining lari bear zero interest. Net cost equals interest paid or forgone less reserve interest income, calculated before rounding.
+
+*Sources.* The National Bank of Georgia reports market transactions (2026e, table FEX), exchange rates (2025b and 2026c, table ExRD), and policy rates (2026j). The Federal Reserve Bank of New York (2026) supplies the dollar reference rate. [Monthly balances and interest](../reports/r7_synthesis/monthly_accounts.csv) · [Funding and revaluation calculations](../reports/r7_synthesis/funding_accounts.csv)
+
+Auction terms imply GEL 11.52 million in accrued interest on all listed NBG certificates of deposit over the episode (National Bank of Georgia 2026k, table CDA). Banks could also hold the lari in settlement balances or borrow less from the NBG, reducing its refinancing income. The marginal funding mix remains unknown.
+
+At the September closing rate of 2.6051 GEL per dollar, the acquired dollars and reinvested earnings would have been worth GEL 424.58 million less than at their acquisition and accrual rates. Including this revaluation brings the modeled loss under half remuneration to GEL 453.26 million.
+
+On consolidation, the NBG’s 2025 interest income of GEL 137.5 million from the government cancels against the corresponding Treasury expense (National Bank of Georgia 2026a, financial statements, note 26). Interest paid to resident banks remains a public expense and can be a transfer within Georgia.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -264,7 +295,7 @@ National Bank of Georgia. 2025a. “NBG Boosts International Reserves by USD 1.3
 
 National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2001–2025 worksheet for historical comparisons and 2024 and 2025 worksheets for the December 2024 opening rate and 2025 month-ends. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
 
-National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, note 8, “Monetary Gold.” Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
+National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, p. 6, note 8 (“Monetary Gold”), and note 26 (“Related Party Transactions”). Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
 
 National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, rows 8 (exports of goods and services) and 39 (reserve assets). Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
 
@@ -281,6 +312,10 @@ National Bank of Georgia. 2026g. “Foreign Trade by Countries.” Table FTC, to
 National Bank of Georgia. 2026h. “Money Aggregates and Monetary Ratios.” Table M2.1, Monetary Ratios worksheet, row 366, December 31, 2025. Retrieved November 9, 2026. [Monetary aggregates workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/monetary_statistics/eng/money-aggregates-and-monetary-ratioseng.xlsx).
 
 National Bank of Georgia. 2026i. “International Investment Position (BPM-6).” Table IIP-6, portfolio and other investment liabilities, rows 211 and 254, December 31, 2025. Retrieved November 9, 2026. [Investment position workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/iip-bpm6-eng.xlsx).
+
+National Bank of Georgia. 2026j. “Monetary Policy Rate and Committee Decisions.” Rate in force at each month-end, January 2025–September 2026. November 2026 data vintage. Committee decisions accessed December 10, 2026. [Committee decisions](https://nbg.gov.ge/en/monetary-policy/committee-decisions) · [Dated policy-rate observations](../archive/legacy/reports/nbg_policy_decisions_2008_onward.csv).
+
+National Bank of Georgia. 2026k. “Auctions of Certificates of Deposit.” Table CDA, issue and maturity dates, settlement amounts, and face values for issues outstanding during January 2025–September 2026. Retrieved November 9, 2026. [Auction workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/financial_markets/eng/cd-auctionseng.xlsx) · [Monthly interest on listed certificates](../reports/r4_2026_11_12/monthly_exposures.csv).
 
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
 
