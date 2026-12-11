@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 10, 2026
+December 11, 2026
 
 ### 1. Introduction
 
@@ -271,6 +271,18 @@ At the September closing rate of 2.6051 GEL per dollar, the acquired dollars and
 
 On consolidation, the NBG’s 2025 interest income of GEL 137.5 million from the government cancels against the corresponding Treasury expense (National Bank of Georgia 2026a, financial statements, note 26). Interest paid to resident banks remains a public expense and can be a transfer within Georgia.
 
+#### 5.2 The national opportunity cost and the first crisis loss
+
+Suppose Georgia could have invested the dollars abroad as the NBG acquired them, earning a net annual return one percentage point above the reserve yield after adjustment for risk and maturity. The return available at the scale of the purchases is unknown. To compare full purchases with suspension, I apply one-twelfth of the assumed spread to the additional dollars held at the start of each month, including reinvested interest. The difference reaches USD 5.958 billion in the September 2026 simulation. I assume the same subsequent net purchases under both policies and hold this difference fixed through September 2031, implying a forgone return of USD 59.6 million a year.
+
+I convert dollar flows to lari at the simulated exchange rate under suspension and deflate them by the consumer price index under that policy. I use the September 2026 exchange rate and price level for subsequent flows. At an assumed annual real discount rate of 3 percent, the central calibration gives a total opportunity cost of GEL 644.2 million in December 2024 purchasing power. Of that amount, GEL 82.4 million accrues from January 2025 through September 2026 and GEL 561.8 million over the following five years.[^national-cost]
+
+I assume the first crisis would cost Georgia USD 3.81 billion in September 2026 dollars. This amount equals 10 percent of the USD 38.1 billion reported for Georgia’s 2025 nominal GDP (International Monetary Fund 2026, table 1). If $p$ is a policy’s constant annual crisis probability conditional on no earlier crisis, the first crisis occurs in year $j$ with probability $p(1-p)^{j-1}$. I count the loss once, at the end of that year. The insurance benefit of higher reserves is the reduction in expected discounted loss over the five years.
+
+Section 4 identifies payments that additional reserves could cover during acquisition. The reference case assigns zero additional crisis benefit to that period and zero residual resource gain to higher holdings after September 2031.
+
+[^national-cost]: The [present values of forgone returns and insurance benefits](../reports/r7_synthesis/resource_frontier.csv) use the [monthly reserve balances, exchange rates, and consumer prices](../reports/r7_synthesis/monthly_accounts.csv). The model maintains the difference in holdings even after a crisis. The stipulated loss includes any net cost of drawing down and replenishing reserves.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -282,6 +294,8 @@ Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is
 Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
 
 International Monetary Fund. 2016. *Guidance Note on the Assessment of Reserve Adequacy and Related Considerations*. IMF Policy Paper, para. 19 and Annex I. Accessed December 9, 2026. [Guidance note](https://www.imf.org/external/np/pp/eng/2016/060316.pdf#page=14).
+
+International Monetary Fund. 2026. *Georgia: 2026 Article IV Consultation—Press Release; Staff Report; and Statement by the Executive Director for Georgia*. IMF Country Report 26/133, table 1, p. 24. [DOI](https://doi.org/10.5089/9798229048385.002) · [Staff report, table 1](https://www.imf.org/-/media/files/publications/cr/2026/english/1geoea2026001.pdf#page=28).
 
 International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
 
