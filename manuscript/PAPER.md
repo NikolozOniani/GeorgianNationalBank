@@ -327,6 +327,14 @@ Reserves can cover a payment that would otherwise require emergency borrowing or
 
 [^sovereign-issue]: With 2025 GDP and the two December reserve stocks in USD billions, the full yield increase is $575\ln[(38.1+6.159)/(38.1+3.691)]\simeq32.99$ basis points (Sections 4.6 and 5.2). The bond pays a 5.125 percent annual coupon in ten semiannual installments and returns principal on January 28, 2031 (Ministry of Finance of Georgia 2026b, cover). [Monthly reserve paths](../reports/r7_synthesis/monthly_accounts.csv) · [Issue proceeds by scenario](../reports/r7_synthesis/bond_channel.csv)
 
+### 6. Conclusion
+
+#### 6.1 Did purchases restrain further appreciation?
+
+At the end of September 2026, one lari bought 7.74 percent more dollars than at the end of 2024 (Section 1.1). All three principal simulations imply that NBG purchases restrained further appreciation (Figure 1). Each assumes that buying dollars initially weakens the lari. With zero direct impact, the simulated and observed rates coincide. Reversing the assumed impact yields a weaker lari under suspension.
+
+The Georgian evidence leaves the sign of the causal effect unresolved. A study matching time-stamped NBG trades to market quotes would need to isolate variation in purchases independent of private inflows and other shocks to the exchange rate.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
