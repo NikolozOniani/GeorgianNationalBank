@@ -2,7 +2,7 @@
 
 **Nikoloz Oniani**
 
-December 11, 2026
+December 12, 2026
 
 ### 1. Introduction
 
@@ -261,9 +261,19 @@ Paying the policy rate on half the outstanding lari principal and zero on the re
 | All remunerated at the policy rate | 794.33 | 368.49 | 425.85 |
 | Half displaces NBG refinancing loans | 389.63 | 368.49 | 21.14 |
 
-*Notes.* Amounts are nominal and undiscounted. Paid interest uses the observed month-end policy rate on the remunerated share of the opening lari principal. Forgone loan interest uses the central simulated policy rate under suspension (Section 3.2). In both half-share cases the remaining lari bear zero interest. Net cost equals interest paid or forgone less reserve interest income, calculated before rounding.
+*Panel B. National insurance benefit of full purchases relative to suspension*
 
-*Sources.* The National Bank of Georgia reports market transactions (2026e, table FEX), exchange rates (2025b and 2026c, table ExRD), and policy rates (2026j). The Federal Reserve Bank of New York (2026) supplies the dollar reference rate. [Monthly balances and interest](../reports/r7_synthesis/monthly_accounts.csv) · [Funding and revaluation calculations](../reports/r7_synthesis/funding_accounts.csv)
+| Reduction in annual crisis risk (percentage points) | Annual risk with full purchases (percent) | Expected loss averted (GEL million) | Benefit less opportunity cost (GEL million) |
+|---:|---:|---:|---:|
+| 1.00 | 9.00 | 244.24 | −399.94 |
+| **2.55** | **7.45** | **644.18** | **0.00** |
+| 3.00 | 7.00 | 764.74 | 120.56 |
+
+*Notes.* Panel A reports nominal, undiscounted amounts. Paid interest uses the observed month-end policy rate on the remunerated share of the opening lari principal. Forgone loan interest uses the central simulated policy rate under suspension (Section 3.2). In both half-share cases the remaining lari bear zero interest. Net cost equals interest paid or forgone less reserve interest income, calculated before rounding.
+
+Panel B assumes a 10 percent annual crisis probability under suspension, conditional on no earlier crisis. If a crisis occurs between October 2026 and September 2031, the model assigns a loss of USD 3.81 billion to the first event. The benefit equals the reduction in expected discounted loss. An alternative annual return one percentage point above the reserve yield implies a cost of GEL 644.18 million from acquisition through September 2031. The central simulation discounts both flows at 3 percent in real terms and expresses them in December 2024 lari. The break-even row uses unrounded probabilities.
+
+*Sources.* The National Bank of Georgia reports market transactions (2026e, table FEX), exchange rates (2025b and 2026c, table ExRD), and policy rates (2026j). The Federal Reserve Bank of New York (2026) supplies the dollar reference rate. Panel B uses the consumer price series of the National Statistics Office of Georgia (2026) and the 2025 GDP benchmark from the International Monetary Fund (2026, table 1). [Monthly balances and interest](../reports/r7_synthesis/monthly_accounts.csv) · [Funding and revaluation calculations](../reports/r7_synthesis/funding_accounts.csv) · [Insurance benefits and break-even calculations](../reports/r7_synthesis/resource_frontier.csv)
 
 Auction terms imply GEL 11.52 million in accrued interest on all listed NBG certificates of deposit over the episode (National Bank of Georgia 2026k, table CDA). Banks could also hold the lari in settlement balances or borrow less from the NBG, reducing its refinancing income. The marginal funding mix remains unknown.
 
@@ -282,6 +292,14 @@ I assume the first crisis would cost Georgia USD 3.81 billion in September 2026 
 Section 4 identifies payments that additional reserves could cover during acquisition. The reference case assigns zero additional crisis benefit to that period and zero residual resource gain to higher holdings after September 2031.
 
 [^national-cost]: The [present values of forgone returns and insurance benefits](../reports/r7_synthesis/resource_frontier.csv) use the [monthly reserve balances, exchange rates, and consumer prices](../reports/r7_synthesis/monthly_accounts.csv). The model maintains the difference in holdings even after a crisis. The stipulated loss includes any net cost of drawing down and replenishing reserves.
+
+#### 5.3 Break-even for the full purchase policy
+
+Suppose the annual probability of a crisis under suspension is 10 percent, conditional on no earlier crisis. Using the first-crisis probabilities in Section 5.2, I obtain an expected discounted loss of GEL 2,960.6 million over the five years through September 2031, in December 2024 purchasing power. To cover the GEL 644.2 million forgone return, full purchases would have to lower that loss to GEL 2,316.4 million. The annual probability that yields this present value is 7.45 percent, a reduction of 2.55 percentage points (Table 3, panel B).
+
+If full purchases reduced annual risk by one percentage point, the insurance benefit would fall GEL 399.9 million short of the opportunity cost. A three-point reduction would yield a surplus of GEL 120.6 million. Halving the assumed loss at the first crisis raises the break-even reduction to 4.86 percentage points, so even a three-point decline would leave a shortfall.
+
+The payment tests in Section 4 quantify the shortfalls that additional reserves could cover under stress. The effect of the purchases on the probability of a crisis remains unidentified.
 
 ### References
 
