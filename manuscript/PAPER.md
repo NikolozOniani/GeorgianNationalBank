@@ -317,6 +317,16 @@ Suppose annual crisis risk is 10 percent under the USD 5 billion policy. To cove
 
 Section 5.3 assumes 10 percent risk under suspension and requires a reduction of 2.55 percentage points for all purchases combined. Adding the two thresholds would count the increment above USD 5 billion twice. Whether the additional reserves lowered annual risk by at least 1.39 percentage points remains unknown.
 
+#### 5.5 Sovereign financing and overlapping benefits
+
+On January 22, 2026, Georgia priced a five-year USD 500 million Eurobond at a yield of 5.375 percent (Ministry of Finance of Georgia 2026a, p. 4). Only reserves accumulated before pricing enter the comparison. January trade dates are undisclosed, so I use the end-December 2025 gap of USD 2.468 billion between observed gross reserves and simulated holdings under suspension.
+
+With the benchmark yield fixed, the spread calibration of Cangul and Abel (2026, Annex I, pp. 10–11) implies a yield 32.99 basis points higher under suspension. Repricing the same coupons and principal at that yield lowers gross issue proceeds by USD 7.04 million. The difference falls to USD 3.54 million at half the assumed sensitivity of sovereign spreads to reserves and to zero if spreads are unresponsive. The issue alone cannot identify that sensitivity.[^sovereign-issue]
+
+Reserves can cover a payment that would otherwise require emergency borrowing or go unpaid. The cost of replacement financing and the crisis loss averted offer two ways to value the same liquidity. Investors may already price that protection into the bond. Adding these valuations risks double counting. Section 3.5 covers only selected household expenditures and receipts. The net effect on national welfare remains unidentified.
+
+[^sovereign-issue]: With 2025 GDP and the two December reserve stocks in USD billions, the full yield increase is $575\ln[(38.1+6.159)/(38.1+3.691)]\simeq32.99$ basis points (Sections 4.6 and 5.2). The bond pays a 5.125 percent annual coupon in ten semiannual installments and returns principal on January 28, 2031 (Ministry of Finance of Georgia 2026b, cover). [Monthly reserve paths](../reports/r7_synthesis/monthly_accounts.csv) · [Issue proceeds by scenario](../reports/r7_synthesis/bond_channel.csv)
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
@@ -334,6 +344,10 @@ International Monetary Fund. 2026. *Georgia: 2026 Article IV Consultation—Pres
 International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
 
 Ministry of Finance of Georgia. 2011. *U.S.$500,000,000 6.875% Notes due 2021*. Prospectus, April 8, cover and conditions 4–5. [Issue prospectus](https://www.rns-pdf.londonstockexchange.com/rns/6239E_-2011-4-8.pdf).
+
+Ministry of Finance of Georgia. 2026a. *Monthly Debt Report*. February, p. 4, “Eurobond 2031.” Retrieved November 15, 2026. [Issue terms](https://mof.ge/files/download/%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%A7%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%97%E1%83%95%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98%20%20%E1%83%97%E1%83%94%E1%83%91%E1%83%94%E1%83%A0%E1%83%95%E1%83%90%E1%83%9A%E1%83%98.pdf/5fa2c4d8-f0de-4e3e-ae50-4f1845f47124#page=6).
+
+Ministry of Finance of Georgia. 2026b. *U.S.$500,000,000 5.125% Notes due 2031*. Offering circular, January 26, cover. Retrieved November 15, 2026. [Offering circular](https://mof.ge/files/download/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%20%E1%83%94%E1%83%95%E1%83%A0%E1%83%9D%E1%83%9D%E1%83%91%E1%83%9A%E1%83%98%E1%83%92%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%20%20%20%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%95%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%9E%E1%83%98%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98.pdf/484a187c-7dd5-4b50-b8fe-f33940dc7ca1#page=2).
 
 National Bank of Georgia. 2024a. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
 
