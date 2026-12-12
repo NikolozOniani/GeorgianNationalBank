@@ -2,3 +2,7 @@
 *.png binary
 # Keep source-generated CSV bytes and their pinned hashes unchanged.
 *.csv -text -whitespace
+# Keep package checksums stable on platforms with automatic newline conversion.
+replication/package/**/*.py text eol=lf
+replication/package/**/*.md text eol=lf
+replication/package/requirements.txt text eol=lf

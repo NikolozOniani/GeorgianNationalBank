@@ -1,0 +1,47 @@
+# Calculations in the working paper
+
+[Manuscript revision 8050e98](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/manuscript/PAPER.md) · [Package coverage](package/output/exhibits.csv) · [Work plan](PACKAGE_PLAN.md)
+
+This is a developer index. Only the Table 1 calculations run in the current package. The other rows identify existing research routines and the tests to port. Paths below are relative to `src/` unless specified. Use only the fields and dates needed for the listed checks. A result reused in the introduction or conclusion has one calculation.
+
+## Transactions and the exchange rate
+
+| Location | Inputs and routine | Output and check |
+|---|---|---|
+| 1.1, 6.1 | Official valid-date GEL per USD at December 2024 and September 2026, `replication/audit_study_2026_11_25.py` | Divide the opening quote by the closing quote. Check the 7.74% observed gain in dollars per lari. |
+| 1.1, 2.1–2.3, Table 1A | [Monthly disclosures](package/data/intervention.csv), [accounting code](package/code/table1.py) | Monthly lower bounds and net flows. Check zero auctions, options and swaps, the sole net sale in March 2026 and the three period totals. |
+| 2.2–2.3, Table 1B | Panel A, [stocks and transactions](package/data/reserve_accounts.csv), same code | Check the 2025 reserve change, balance-of-payments flows and both residuals against [R1](../reports/r1_2026_11_10/annual_2025_refined_bridge.csv). The government flows are approximate. |
+| 2.2 | Annual report note 8, gold quantity and prices, two OIR gold stocks, `r1_accounts.py annual` | Check constant-quantity valuation, audited versus statistical levels and the residual after statistical gold. |
+| 3.1 | [Historical auctions and quotes](../data/derived/r3_fx_response/), `r3_fx_response.py events` | Compare seven-day pretrends and subsequent returns for 155 pairs and the 26 without further auctions. |
+| 3.1 | Historical intervention and quotes with lags, `r3_fx_response.py projections` | Refit separate buy and sell slopes for both samples. Check coefficients, serial-correlation robust errors, sample counts and eight months above the historical maximum. |
+| 3.1 | Monthly policy, reserve, exchange-rate, GDP and global series, [original design](R3_REOPEN.md), `r3_reopen.py main_outputs` | With seed 20261116 check 149 admissible, 42 unstable and eight reserve failures in 199 draws. Retain the rejection and exclude its path from Figure 1. |
+| 1.2, 3.2–3.3, 6.1, Figure 1 | Panel A, 2024 GDP, observed quotes, CPI, policy decisions and calibrated responses, `r3_policy_feedback.py`, `r7_synthesis.py accounts`, [plot](plot_lari_paths.py) | Check March impact and decay, fixed versus responsive rates, 21 observed and simulated quotes, December gain, May–August purchases, three endpoints and mean of monthly gains. |
+| 3.4, 6.1 | Same paths plus historical net flows and GDP, `r3_fixed_rate.py historical_exposure`, `r3_policy_feedback.py`, `r7_synthesis.py` | Check zero and reversed signs, premium needed to erase the gain, shorter persistence and diminishing response at the historical threshold. |
+| 3.5 | September quotes and price ratio, [corrected 2024 group and category aggregates](../reports/r5_2026_11_13/README.md), `r7_synthesis.py household` | Check the USD 100 example, national unmatched share, recipients’ basket gain, transfer loss and offsetting dollar share. Survey estimation is separate from the simulation. |
+
+## Reserve protection
+
+| Location | Inputs and routine | Output and check |
+|---|---|---|
+| 2.3, 4.2, 4.5, 5.4 | Monthly bounds, yields and gross stocks, `r7_synthesis.py accounts`, `r7_frontier.py path` | Roll forward purchased dollars with next-month interest. Check suspension, full holdings and 46.84% retention for USD 5 billion. |
+| 4.1 | 2011 bond conditions 4–5 and [historical IMF schedules](../reports/buffer_validation/README.md), `validate_historical_buffer.py imf_scores` | Check final semiannual coupon as principal × annual rate / 2. Match seven three-month schedules to subsequent repayments without assuming a settlement account. |
+| 4.1–4.2, Figure 2A | Opening assets, scheduled calls, April 2020–March 2021 sales and lagged imports, `r7_liquidity.py run`, `r7_frontier.py build` | Check 1-, 3- and 12-month peak drains, import scaling, gross thresholds, purchase fractions and uncovered balances under public, unscaled and scaled sales cases. |
+| 4.3, 6.2, Figure 2A | Same schedules, portfolio composition and conditional claims, `r7_liquidity.py`, [joint calculation](audit_study_2026_11_25.py) | Check gold access, deposits alone, half financing, securities haircut, bank claim and combined month-12 shortfall. |
+| 1.2, 4.4, 6.2, Figure 2B | Monthly policy balances and 21 rolling schedules, `r7_frontier.py build`, [plot](plot_september_coverage.py) | Check February onset, June maximum difference, eight gaps closed and three narrowed. Never sum overlapping windows. |
+| 1.3, 4.5, 6.2, Table 2 | Monthly limits, dollar yields, policy feedback and payment tests, [timing calculations](audit_study_2026_11_25.py) | Hold September stock fixed. Compare purchase dates, principal, quotes, interest and uncovered months for early, proportional and late schedules. |
+| 4.6 | Exports, M2/M3, debt, other liabilities and date-matched assets, `r2_reserves.py adequacy`, `r7_synthesis.py` | Check both 2025 denominators and coverage ratios alongside the December cash test. Preserve the missing September denominator. |
+| 4.6 | Cangul and Abel (2026), Annex I, `r2_model.py`, `r2_reserves.py model_audit` | Check published spread, dollarization and crisis-loss equations. The combined optimum cannot be reconstructed. |
+
+## Financing and value
+
+| Location | Inputs and routine | Output and check |
+|---|---|---|
+| 5.1, Table 3A | Purchases, observed quotes, monthly SOFR and observed or simulated policy rates, `r7_synthesis.py accounts, financial` | Check four interest accounts, break-even remuneration share, closing revaluation and marked loss. |
+| 5.1 | Certificate auction terms, `r4_carry.py contracts, monthly` | Recompute effective interest over the episode. Keep portfolio-wide and marginal costs separate. |
+| 5.2–5.3, 6.2, Table 3B | Opening lots, simulated quotes and CPI, assumed spread, discount, GDP loss and hazard, `r7_synthesis.py resource_frontier, first_loss_pv, required_reduction` | Check acquisition and continuation costs, first-loss present values, full and half loss thresholds and one- and three-point scenarios. |
+| 1.2, 5.4, 6.2, Table 3C | Proportional balances and same valuation inputs, `r7_frontier.py build` | Check incremental holdings, cost shares and three break-even hazards above USD 5 billion. Achieved risk reductions remain unknown. |
+| 5.5 | December stock gap, GDP, [issue terms](../research/r6_bond_terms.json), `r7_synthesis.py bond_test`, `r6_benefits.py bond_price` | Reprice fixed cash flows at full, half and zero assumed spread sensitivity. Keep issue proceeds separate from insurance. |
+
+## Direct source comparisons
+
+Use the paper’s references for quoted facts. The October sale and March BMatch disclosure come from NBG (2024a, 2025a). The gold attribution and audited interest totals use NBG (2026a, p. 27, financial statements p. 6 and notes 8 and 26). The transferred response uses Adler, Lisack and Mano (2015, table A11, column 4) and the 2024 GDP series from World Bank (2026). Abel et al. (2025, para. 19, figure 13 and paras. 23–29) supply the inflation benchmark and historical interpretation. The adequacy weights and range use IMF (2016, para. 19 and Annex I). The reported optima and spread calibration use Cangul and Abel (2026, paras. 1–4, 12–13 and Annex I). The loss scale uses IMF (2026, table 1) and bond pricing uses Ministry of Finance (2026a, p. 4 and 2026b, cover).

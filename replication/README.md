@@ -4,9 +4,11 @@ The study title, author and question are fixed in [study.json](../study.json) an
 
 ## Working paper package
 
-The [development package](package/README.md) has its own setup check. The [temporary work plan](PACKAGE_PLAN.md) tracks the remaining calculations and release checks. The repository checks below cover the wider research project.
+The [development package](package/README.md) reproduces Table 1 offline. The [result map](RESULT_MAP.md) traces the paper’s calculations and the [temporary plan](PACKAGE_PLAN.md) tracks remaining work.
 
-From the repository root, build a local preview with `python replication/build_package.py`. The builder writes `replication/local-results/replication-package-<version>.zip` using the [manifest](package/manifest.json) and only the files listed there. It does not create a Git tag or publish a release.
+From the repository root, `python replication/prepare_table1.py` compares the four package CSVs with the pinned inputs and independent accounting benchmarks. Use `--write` only to regenerate those extracts. The package [manifest](package/manifest.json) records SHA-256 digests separately from the original provider hashes. Review any difference before changing a digest.
+
+From the repository root, build a local preview with `python replication/build_package.py`. The builder writes `replication/local-results/replication-package-<version>.zip` using only the manifest and its listed files. It does not create a Git tag or publish a release.
 
 ## Current checks
 

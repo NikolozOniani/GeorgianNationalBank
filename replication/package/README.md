@@ -4,26 +4,25 @@
 
 Nikoloz Oniani
 
-**Development version.** This package checks the local environment. The processed data, analysis routines and reference results are pending. The [manifest](manifest.json) records the version and file list.
+**Development preview 1.0.0-dev.2** · [Paper](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/manuscript/PAPER.md) · [Exhibit coverage](output/exhibits.csv)
 
-## Set up the environment
+This preview reproduces both panels of Table 1 from 26 processed observations. The remaining tables, figures and text results are pending.
 
-Use Python 3.12. From this directory, run the following commands on macOS or Linux.
+## Run offline
+
+Use Python 3.12. This preview needs no third-party packages. From the unpacked directory run
 
 ```sh
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python replicate.py --check
+python replicate.py --check
+python replicate.py --table 1
 ```
 
-On Windows, create the environment with `py -3.12 -m venv .venv` and use `.venv\Scripts\python.exe` for the last two commands.
+The first command checks the environment and file hashes. The second repeats those checks, recomputes Table 1 and checks the unrounded amounts against the [accounting benchmarks](output/table1.csv). The 2025 net flow appears in both panels, so 15 distinct comparisons cover 16 entries.
 
-The check verifies the package layout, Python version and [initial dependencies](requirements.txt). It performs no numerical replication.
+Each successful run creates a separate directory under `results/` with `table1.md` and unrounded `table1.csv`. A failed comparison returns a nonzero exit status. The command without arguments is reserved for full replication. Each of two offline tests took under one second on Python 3.12.16.
 
-## Package contents
+## Data and scope
 
-| Component | Purpose |
-|---|---|
-| [Data](data/sources.csv) | Register of processed inputs, source vintages and access instructions |
-| [Code](code/README.md) | Calculation and comparison procedures |
-| [Output](output/exhibits.csv) | Inventory of the three tables and two figures in the paper |
+The [calculation notes](code/README.md) define the inputs and accounting conventions. The [source register](data/sources.csv) gives National Bank of Georgia source locations, retrieval times and SHA-256 hashes of the original files. Retrieval times identify the versions used in the paper. They need not coincide with the first publication dates.
+
+This run uses processed observations. To check the original workbooks and annual report separately, obtain the versions matching the source hashes and follow the [source instructions](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/replication/R1.md). The ZIP excludes the original files. A provider may have revised a file since retrieval.

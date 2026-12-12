@@ -1,11 +1,16 @@
 {
-  "version": "1.0.0-dev.1",
-  "files": [
-    "README.md",
-    "requirements.txt",
-    "replicate.py",
-    "data/sources.csv",
-    "code/README.md",
-    "output/exhibits.csv"
-  ]
+  "version": "1.0.0-dev.2",
+  "manuscript_commit": "8050e98692cc615292c9120b056d9c662badd1cc",
+  "files": {
+    "README.md": "fe2f375d9d1d1b3677afea3d5ba28a983d5c1a9aca42ed579a3b53999c10dae9",
+    "requirements.txt": "cf281cd70e0dc6cb5eb6c18fe75463e455173edf2c62106328a8365021f20e48",
+    "replicate.py": "e324fc00c1f9be3d59cd4a5bab5743729f7d95d488f6878f4801db1b486365fe",
+    "data/intervention.csv": "5824b68fdc8d485e2923195fdd32fa30809b21ba7a47972b1509b9046308f347",
+    "data/reserve_accounts.csv": "1cbc90838dc3cadff449143f493d31f6aac591242a03b5083cbe94b30f3ac626",
+    "data/sources.csv": "b82fe94400a70a91fdce9d3c6efa3b55f78cdefaa0e910d5cfebeb92470d71fd",
+    "code/README.md": "a6c1969edcce6f9bdf3f6f37199e3f38cb8d26d9e8e7323a1003bbadcfac3949",
+    "code/table1.py": "0ba4b5256ca486dbd2d4220485e7f09ac2ca36c45d16a8604f114965e5fff2bc",
+    "output/exhibits.csv": "7f068bf4f76e4b88840ce7c9da0e865c2fcde4b0bf7c3c18b35c0bacc35fb1ab",
+    "output/table1.csv": "860571ef0a8c7d644e9e4a19906c7b9fa654198f2ad6c770d909c5617f5aea8b"
+  }
 }

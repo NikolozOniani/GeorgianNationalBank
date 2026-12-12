@@ -1,0 +1,16 @@
+calculation,value_usdm
+2025.purchases_lower_bound_usdm,2432.50
+2025.sales_lower_bound_usdm,0
+2025.net_purchases_usdm,2432.50
+2026_Jan_Sep.purchases_lower_bound_usdm,3386.85
+2026_Jan_Sep.sales_lower_bound_usdm,16.2
+2026_Jan_Sep.net_purchases_usdm,3370.65
+registered_episode.purchases_lower_bound_usdm,5819.35
+registered_episode.sales_lower_bound_usdm,16.2
+registered_episode.net_purchases_usdm,5803.15
+government_inflows_approx,329.3
+government_outflows_approx,-1600
+remaining_transaction_residual_approx,45.9669507700002
+bop_transactions,1207.7669507700002
+all_nontransaction_residual,502.9570901415788
+reserve_change,1710.724040911579

@@ -1,0 +1,6 @@
+period,series,value_usdm,source_id
+2024-12-31,gross_reserves,4448.552586352676,reserve_assets
+2025-12-31,gross_reserves,6159.276627264255,reserve_assets
+2025,reserve_transactions,1207.7669507700002,bop_bpm6
+2025,government_fx_expenditure,1600,annual2025
+2025,government_fx_loans_grants,329.3,annual2025

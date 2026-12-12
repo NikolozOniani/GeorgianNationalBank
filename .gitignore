@@ -6,3 +6,4 @@ reports/nbg_structure.json
 .deps/
 .venv/
 replication/local-results/
+replication/package/results/

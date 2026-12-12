@@ -1,6 +1,1 @@
-# Initial environment for the paper's exhibits, Python 3.12
-numpy==2.3.5
-scipy==1.17.0
-matplotlib==3.10.8
-lxml==6.1.1
-openpyxl==3.1.5
+# Python 3.12. The Table 1 preview uses only the standard library.
