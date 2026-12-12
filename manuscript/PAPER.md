@@ -343,6 +343,16 @@ Suppose the risk-adjusted return abroad exceeds the reserve yield by one percent
 
 The September threshold measures a specific liquidity need. The welfare-maximizing stock remains unidentified. Ranking the policies requires evidence on the return Georgia forgoes by holding another dollar in reserves and on how that dollar changes the probability and severity of a crisis.
 
+### Acknowledgments and declarations
+
+*Authorship.* I am the sole author of this paper and conducted the research independently.
+
+*Funding.* This research was self-funded.
+
+*Competing interests.* I have no competing interests to declare.
+
+*Use of artificial intelligence.* I used OpenAI’s Codex to help draft the manuscript, write the code for the analysis, verify sources, and replicate the numerical results. I personally reviewed all aspects of the research and independently verified the key calculations. I take full academic responsibility for the research and the manuscript.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
