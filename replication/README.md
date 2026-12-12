@@ -4,7 +4,7 @@ The study title, author and question are fixed in [study.json](../study.json) an
 
 ## Working paper package
 
-The [development package](package/README.md) has its own setup check. The repository checks below cover the wider research project.
+The [development package](package/README.md) has its own setup check. The [temporary work plan](PACKAGE_PLAN.md) tracks the remaining calculations and release checks. The repository checks below cover the wider research project.
 
 From the repository root, build a local preview with `python replication/build_package.py`. The builder writes `replication/local-results/replication-package-<version>.zip` using the [manifest](package/manifest.json) and only the files listed there. It does not create a Git tag or publish a release.
 
