@@ -1,52 +1,39 @@
-# Temporary work plan for the paper replication package
+# Temporary plan for the paper replication package
 
-**Target for v1.0.0.** A reader can unpack the ZIP, install the documented environment and run `python replicate.py` offline to reproduce the paper’s calculations from processed inputs. Reconstructing those inputs from original sources is a separate, documented exercise.
+**Goal for v1.0.0.** After setup, `python replicate.py` reproduces the paper’s calculations offline from processed inputs. [Version 1.0.0-dev.1](package/manifest.json) checks setup only. Keep this plan outside the ZIP. Remove it and its README link once the release is documented.
 
-**Current state.** [Version 1.0.0-dev.1](package/manifest.json) checks setup only. The [source register](package/data/sources.csv) has headers only and all five [exhibits](package/output/exhibits.csv) are pending. Keep this checklist outside the ZIP. Remove it and its link from the replication README when the release instructions and verification record cover the completed work.
+## What to include
 
-## Working setup
-
-Work in [replication/package](package/README.md). Follow its Python 3.12 setup instructions, activate the virtual environment and run these commands from the repository root.
-
-```sh
-python replication/package/replicate.py --check
-python replication/build_package.py
-```
-
-Add each required file to `manifest.json` as it is introduced. Inspect the resulting preview in `replication/local-results/`. Increment the development version when sharing a new preview.
-
-## What belongs in the ZIP
-
-| Component | Required contents |
+| Component | Contents |
 |---|---|
-| `README.md` | Paper version, setup and run commands, expected runtime, output locations, source access and any limits on reproduction |
-| `manifest.json` | Package version, manuscript commit and explicit file list with SHA-256 hashes of the payload |
-| `requirements.txt` | Tested Python 3.12 dependencies for the offline run |
-| `data/` | Minimum processed inputs, variable definitions, units, observation dates, source vintages, hashes and retrieval instructions |
-| `code/` | Routines for accounting, estimation, simulation, tables, figures and comparisons, with calibration sources and random seeds |
-| `replicate.py` | Setup check and one command to run the calculations and report discrepancies |
-| `output/` | Exhibit index, reference tables, plotted series, figures and reference values for results reported only in the text |
+| `README.md` | Setup, run command, runtime, output locations and limits on reproduction |
+| `manifest.json` | Package version, manuscript commit, file list and file hashes |
+| `requirements.txt` | Dependencies used by the offline run |
+| `data/` | Shared input extracts, definitions, units and [source register](package/data/sources.csv) |
+| `code/` | Calculations, plots and tests, including calibration sources and random seeds |
+| `replicate.py` | Setup check and single command to regenerate and compare results |
+| `output/` | [Exhibit index](package/output/exhibits.csv) and compact numerical benchmarks for tables, plotted series and text |
 
-Keep the archive, development notes, raw downloads, local environments and previous runs outside the ZIP. Include a file only when a calculation, verification or reader instruction requires it.
+Include a file only if a reported result, verification step or setup instruction requires it. Store each input and benchmark once. Generate formatted tables, figures and intermediate files during the run. Exclude raw downloads, extraction tools, unrelated analyses, archived reports and past runs.
 
 ## Build sequence
 
-- [ ] **1. Map each result to its inputs.** Pin the [manuscript](../manuscript/PAPER.md) revision. For each panel and quantitative claim, record its section, source or input IDs, routine, output, units, rounding and test. Distinguish observations, accounting identities, estimates, calibrated assumptions and conditional simulations. Give source locators for published comparisons. Flag unidentified quantities explicitly. Extend the map as [Appendices A–D](../manuscript/STRUCTURE.md#exhibits-and-supporting-material) are written.
-- [ ] **2. Prepare the inputs.** Trace each calculation back to the smallest usable extracts. Check redistribution terms and record provenance in `data/sources.csv`. Preserve original hashes separately from extract hashes. Document [provider files](ACQUISITION.md), [annual accounts](R1.md) and [Geostat survey and CPI inputs](../reports/r5_2026_11_13/README.md#reproduction). Keep the survey extraction environment separate. Record any historical version that cannot be recovered.
-- [ ] **3. Start with Table 1.** Use `intervention_monthly.csv`, `reserve_stocks_monthly.csv` and `bop_bpm6.csv` from the [episode extracts](../data/derived/episode_2026_11_09/) with the [annual report observations](../reports/r1_2026_11_10/annual_report_observations.csv). Adapt the [accounting routines](../src/r1_accounts.py) to recompute the monthly gross flow bounds and the 2025 stock–flow reconciliation. Preserve approximate government flows. Connect both panels to `replicate.py` and verify all 16 displayed values in an unpacked preview. Report the other exhibits as pending.
-- [ ] **4. Add the remaining exhibits in dependency order.** Adapt the existing routines below to package-relative paths. Pass freshly computed intermediate results to later calculations. Use reference outputs only for comparison.
+- [ ] **1. Map results.** Pin the [paper](../manuscript/PAPER.md) revision. Map each distinct calculation to its inputs, routine, output and test. Reuse results cited in several sections. For numbers quoted from other studies, give the source locator. Add appendix calculations as they enter the paper.
+- [ ] **2. Select inputs.** Keep only rows and fields used by a mapped calculation or check, including required lags, estimation samples and validation periods. Check redistribution rights. Record source IDs, dates, vintages, source hashes and access limits. Document [original files](ACQUISITION.md), [annual accounts](R1.md) and [survey extraction](../reports/r5_2026_11_13/README.md#reproduction) separately. Limit survey inputs for Section 3.5 to the relevant 2024 household aggregates.
+- [ ] **3. Reproduce Table 1.** Select 21 intervention months (January 2025–September 2026), the December 2024 and December 2025 reserve stocks and the 2025 reserve transaction total (row 39 of `bop_bpm6.csv`) from the [episode extracts](../data/derived/episode_2026_11_09/). Add the two [approximate government flows](../reports/r1_2026_11_10/annual_report_observations.csv). Adapt the [accounting routines](../src/r1_accounts.py) to use these 26 records and check all 16 displayed values.
+- [ ] **4. Generate the remaining exhibits.** Adapt the routines below to use package files and freshly calculated results. Use benchmarks only for comparison.
 
-| Exhibit | Existing routines | What to verify |
-|---|---|---|
-| Figure 1 | [Policy feedback](../src/r3_policy_feedback.py), [monthly accounts](../src/r7_synthesis.py), [plot](plot_lari_paths.py) | Observed exchange rates, three simulated paths and monthly purchase bounds |
-| Figure 2 | [Liquidity](../src/r7_liquidity.py), [policy comparisons](../src/r7_frontier.py), [joint stress](audit_study_2026_11_25.py), [plot](plot_september_coverage.py) | September thresholds and shortfalls at each earlier month-end |
-| Table 2 | [Timing calculations](audit_study_2026_11_25.py) | Three purchase schedules ending at the same USD 5 billion stock, with interest, exchange rates and shortfall counts |
-| Table 3 | [Funding and insurance](../src/r7_synthesis.py), [marginal costs](../src/r7_frontier.py) | Financing alternatives and separate break-even risks relative to suspension and to the USD 5 billion policy |
+| Exhibit | Calculations to retain |
+|---|---|
+| Figure 1 | [Observed and simulated rates](../src/r3_policy_feedback.py), [monthly purchase bounds](../src/r7_synthesis.py) and [plot](plot_lari_paths.py) |
+| Figure 2 | [Liquidity](../src/r7_liquidity.py), [monthly shortfalls](../src/r7_frontier.py), [joint stress](audit_study_2026_11_25.py) and [plot](plot_september_coverage.py) |
+| Table 2 | [Three purchase schedules](audit_study_2026_11_25.py) ending at USD 5 billion |
+| Table 3 | [Financing and insurance](../src/r7_synthesis.py) and [marginal break-even risks](../src/r7_frontier.py) |
 
-- [ ] **5. Check results reported in the text.** Cover auction matching, regression estimates and standard errors, the [rejected model](R3_REOPEN.md) with 199 refits and seed `20261116`, exchange-rate sensitivities, household incidence, historical payment tests, the IMF comparison and bond pricing. Reconcile headline numbers in the introduction and conclusion with the same outputs.
-- [ ] **6. Finish the runner.** Retain `--check` for setup. Write each run to a clean working directory. Fail on missing or changed inputs, skipped calculations or results outside documented tolerances. Compare unrounded results before applying the paper’s display conventions.
+- [ ] **5. Verify additional text results.** Cover gold valuation, auction matching, regressions and standard errors, the [rejected model](R3_REOPEN.md) (199 refits, seed `20261116`), sensitivity tests, household incidence, historical payments, the IMF comparison and bond pricing. Distinguish observations, accounting identities, estimates, calibrated assumptions and simulations. Flag unidentified quantities.
+- [ ] **6. Finish the runner.** List required files in `manifest.json`. Retain `--check` for setup. Fail on missing or altered inputs, skipped results or discrepancies beyond documented tolerances. Compare before rounding. Write generated files to a clean directory.
 
 ## Test and release
 
-- [ ] **7. Test the ZIP independently.** Run `python replication/check_repository.py` and `python replication/build_package.py` from the repository root. Unpack the ZIP outside the checkout. Follow the [setup instructions](package/README.md) in a fresh environment, then run `python replicate.py` twice without network access or local source caches. Check all 64 current table entries, both figures and underlying series, and every mapped text result. Confirm that a changed input triggers failure. Record versions, runtime, discrepancies and any unverified source reconstruction.
-- [ ] **8. Prepare the release.** Resolve discrepancies, update the reader instructions and rebuild with version `1.0.0`. Repeat the clean test on the exact ZIP. Attach that file and its SHA-256 checksum to the matching GitHub release. Cite the permanent version in the manuscript’s availability statement and describe any separate access requirements.
+- [ ] **7. Test the ZIP.** From the repository root run `python replication/check_repository.py` and `python replication/build_package.py`. Unpack the preview outside the checkout. Follow the [setup instructions](package/README.md) in a fresh environment. Run `python replicate.py` offline without source caches. Verify all 64 table entries, both figures and their data, and the mapped text results. Confirm that changing an input causes failure.
+- [ ] **8. Release.** Record the tested environment, runtime and source access limits. Test the final `1.0.0` ZIP, attach it and its SHA-256 checksum to the GitHub release and cite the version in the paper.
