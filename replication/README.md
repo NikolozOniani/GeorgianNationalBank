@@ -2,6 +2,12 @@
 
 The study title, author and question are fixed in [study.json](../study.json) and [the research protocol](../research/PROTOCOL.md). This technical supplement is separate from the eventual main paper.
 
+## Working paper package
+
+The [development package](package/README.md) has its own setup check. The repository checks below cover the wider research project.
+
+From the repository root, build a local preview with `python replication/build_package.py`. The builder writes `replication/local-results/replication-package-<version>.zip` using the [manifest](package/manifest.json) and only the files listed there. It does not create a Git tag or publish a release.
+
 ## Current checks
 
 From the repository root, use Python 3.12 for the tested R3 environment:

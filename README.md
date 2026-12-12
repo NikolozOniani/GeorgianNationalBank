@@ -22,6 +22,7 @@ This study evaluates the NBG's January 2025–September 2026 purchases under thr
 | [NBG request specification](research/NBG_REQUEST_SPECIFICATION.md) | Precisely defined missing records and confidentiality-preserving alternatives; not sent |
 | [Existing evidence catalogue](evidence/README.md) | Reusable historical measurements and their limitations |
 | [Working paper](manuscript/PAPER.md) | Current manuscript draft |
+| [Paper replication package](replication/package/README.md) | Development version with environment checks and a list of planned exhibits |
 | [Manuscript structure](manuscript/STRUCTURE.md) | Economic argument and evidence required for each section |
 | [Manuscript style and citation standard](manuscript/STYLE.md) | Editorial rules for the review copy, with primary-source examples and a pre-typesetting check |
 | [Replication instructions](replication/README.md) | Separate technical documentation and integrity checks |

@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0-dev.1",
+  "files": [
+    "README.md",
+    "requirements.txt",
+    "replicate.py",
+    "data/sources.csv",
+    "code/README.md",
+    "output/exhibits.csv"
+  ]
+}
