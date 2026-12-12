@@ -335,6 +335,14 @@ At the end of September 2026, one lari bought 7.74 percent more dollars than at 
 
 The Georgian evidence leaves the sign of the causal effect unresolved. A study matching time-stamped NBG trades to market quotes would need to isolate variation in purchases independent of private inflows and other shocks to the exchange rate.
 
+#### 6.2 When were additional reserves worth their cost?
+
+With deposits and securities available at par and no outside financing, USD 4.841 billion in gross reserves at end-September 2026 would have covered twelve months of scheduled net public payments and a repeat of pandemic-era dollar sales scaled to imports (Figure 2). If only currency and deposits were available, even the observed USD 8.167 billion would have fallen short. For a September stock of USD 5 billion, the earliest purchase schedule leaves shortfalls in four of 21 monthly tests and the latest in 18 (Table 2).
+
+Suppose the risk-adjusted return abroad exceeds the reserve yield by one percentage point a year. Assume a USD 3.81 billion loss at the first crisis and a 3 percent real discount rate. For full purchases to break even, annual crisis risk over the five years through September 2031 must fall by 2.55 percentage points relative to suspension or 1.39 points relative to the proportional USD 5 billion policy. Each calculation assumes 10 percent annual risk under its starting policy (Table 3).
+
+The September threshold measures a specific liquidity need. The welfare-maximizing stock remains unidentified. Ranking the policies requires evidence on the return Georgia forgoes by holding another dollar in reserves and on how that dollar changes the probability and severity of a crisis.
+
 ### References
 
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
