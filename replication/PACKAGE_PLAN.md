@@ -2,7 +2,7 @@
 
 **Goal for v1.0.0.** After setup, `python replicate.py` reproduces the paper’s calculations offline from processed inputs. Keep this plan outside the ZIP. Remove it and its README link once the release is documented.
 
-**Current preview [1.0.0-dev.2](package/manifest.json).** The [result map](RESULT_MAP.md) covers the current manuscript. Only Table 1 has been packaged. Run `python replicate.py --table 1` from the unpacked ZIP. The next calculation is Figure 1, beginning with its remaining inputs in step 2.
+**Current preview [1.0.0-dev.3](package/manifest.json).** Six of eight steps are complete (75 percent, equal weight per step). All [23 calculation groups](RESULT_MAP.md) in the pinned paper run with `python replicate.py` after [setup](package/README.md). This count excludes quoted source facts and future appendix additions. The two open steps are the source review and formal publication.
 
 ## What to include
 
@@ -21,9 +21,9 @@ Include a file only if a reported result, verification step or setup instruction
 ## Build sequence
 
 - [x] **1. Map results.** Pin the [paper](../manuscript/PAPER.md) revision. Map each distinct calculation to its inputs, routine, output and test. Reuse results cited in several sections. For numbers quoted from other studies, give the source locator. Add appendix calculations as they enter the paper.
-- [ ] **2. Select inputs.** [Table 1 inputs](package/data/sources.csv) are complete for the processed-data run. Other inputs remain open. Keep only rows and fields used by a mapped calculation or check, including required lags, estimation samples and validation periods. Check redistribution rights. Record source IDs, dates, vintages, source hashes and access limits. Document [original files](ACQUISITION.md), [annual accounts](R1.md) and [survey extraction](../reports/r5_2026_11_13/README.md#reproduction) separately. Limit survey inputs for Section 3.5 to the relevant 2024 household aggregates.
+- [ ] **2. Select inputs.** The [source register](package/data/sources.csv) covers the processed inputs for all five exhibits and supporting calculations. Before release, check redistribution terms for each third-party extract and document any access restrictions or required substitutions. Original retrieval timestamps are missing for the IMF payment records and certain publications, historical policy decisions, CPI and survey files. Retain the source hashes and distinguish unknown dates from publication dates. Document [original files](ACQUISITION.md), [annual accounts](R1.md) and [survey extraction](../reports/r5_2026_11_13/README.md#reproduction) separately. Limit survey inputs for Section 3.5 to the relevant 2024 household aggregates.
 - [x] **3. Reproduce Table 1.** Select 21 intervention months (January 2025–September 2026), the December 2024 and December 2025 reserve stocks and the 2025 reserve transaction total (row 39 of `bop_bpm6.csv`) from the [episode extracts](../data/derived/episode_2026_11_09/). Add the two [approximate government flows](../reports/r1_2026_11_10/annual_report_observations.csv). Adapt the [accounting routines](../src/r1_accounts.py) to use these 26 records and check all 16 displayed values.
-- [ ] **4. Generate the remaining exhibits.** Adapt the routines below to use package files and freshly calculated results. Use benchmarks only for comparison.
+- [x] **4. Generate the remaining exhibits.** The standalone routines use package inputs and freshly calculated results. Benchmarks enter only after calculation.
 
 | Exhibit | Calculations to retain |
 |---|---|
@@ -32,10 +32,10 @@ Include a file only if a reported result, verification step or setup instruction
 | Table 2 | [Three purchase schedules](audit_study_2026_11_25.py) ending at USD 5 billion |
 | Table 3 | [Financing and insurance](../src/r7_synthesis.py) and [marginal break-even risks](../src/r7_frontier.py) |
 
-- [ ] **5. Verify additional text results.** Cover gold valuation, auction matching, regressions and standard errors, the [rejected model](R3_REOPEN.md) (199 refits, seed `20261116`), sensitivity tests, household incidence, historical payments, the IMF comparison and bond pricing. Distinguish observations, accounting identities, estimates, calibrated assumptions and simulations. Flag unidentified quantities.
-- [ ] **6. Finish the runner.** File integrity checks and exact comparisons are active for Table 1. List required files in `manifest.json`. Retain `--check` for setup. Fail on missing or altered inputs, skipped results or discrepancies beyond documented tolerances. Compare before rounding. Write generated files to a clean directory.
+- [x] **5. Verify additional text results.** Cover gold valuation, auction matching, regressions and standard errors, the [rejected model](R3_REOPEN.md) (199 refits, seed `20261116`), sensitivity tests, household incidence, historical payments, the IMF comparison and bond pricing. Distinguish observations, accounting identities, estimates, calibrated assumptions and simulations. Flag unidentified quantities.
+- [x] **6. Finish the runner.** The default command checks file integrity and dependencies, recalculates results, compares them before manuscript rounding and writes to a new directory. `--check` verifies setup and `--table 1` retains the standard-library accounting run.
 
 ## Test and release
 
-- [ ] **7. Test the ZIP.** From the repository root run `python replication/check_repository.py` and `python replication/build_package.py`. Unpack the preview outside the checkout. Follow the [setup instructions](package/README.md) in a fresh environment. Run `python replicate.py` offline without source caches. Verify all 64 table entries, both figures and their data, and the mapped text results. Confirm that changing an input causes failure.
+- [x] **7. Test the ZIP.** The [archive tests](../tests/test_paper_package.py) exercise the build, all 64 displayed table entries, both figures, the 21 monthly rows, missing benchmarks and changed inputs. Two runs outside the checkout with socket access blocked produced identical copies of all eight output files. The fresh Python 3.12 environment used locally repackaged dependencies. Test installation from the intended distribution channel again at release.
 - [ ] **8. Release.** Record the tested environment, runtime and source access limits. Test the final `1.0.0` ZIP, attach it and its SHA-256 checksum to the GitHub release and cite the version in the paper.

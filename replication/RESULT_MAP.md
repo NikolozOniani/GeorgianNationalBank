@@ -2,7 +2,9 @@
 
 [Manuscript revision 8050e98](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/manuscript/PAPER.md) · [Package coverage](package/output/exhibits.csv) · [Work plan](PACKAGE_PLAN.md)
 
-This is a developer index. Only the Table 1 calculations run in the current package. The other rows identify existing research routines and the tests to port. Paths below are relative to `src/` unless specified. Use only the fields and dates needed for the listed checks. A result reused in the introduction or conclusion has one calculation.
+All 23 calculation groups below run in preview 1.0.0-dev.3. The tables identify the underlying research routines, relative to `src/` unless specified. The [package notes](package/code/README.md) map them to the standalone modules and inputs. Repeated results count once. Direct source quotations are outside the calculation count.
+
+The [extractor](prepare_package.py) prepares comparison values from existing research records. The [runner](package/replicate.py) checks [Table 1](package/output/table1.csv), [monthly series](package/output/paths.csv) and [text and table calculations](package/output/checks.json). The [archive tests](../tests/test_paper_package.py) compare all displayed table entries and both SVGs with the manuscript.
 
 ## Transactions and the exchange rate
 

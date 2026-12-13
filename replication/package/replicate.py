@@ -1,4 +1,4 @@
-"""Entry point for the working paper package. This preview supports Table 1."""
+"""Entry point for the working paper package."""
 import argparse
 import csv
 from decimal import InvalidOperation
@@ -23,8 +23,14 @@ def package_files():
     required = {"README.md", "replicate.py", "requirements.txt", "code/table1.py",
                 "data/intervention.csv", "data/reserve_accounts.csv", "data/sources.csv",
                 "output/table1.csv", "output/exhibits.csv"}
-    if not isinstance(files, dict) or not required.issubset(files) or "manifest.json" in files:
-        raise ValueError("Incomplete or invalid Table 1 manifest")
+    required.update("data/" + name for name in (
+        "cpi.csv", "gdp.csv", "history.csv", "imports.csv", "liquidity.csv", "market.csv",
+        "observations.json", "auctions.csv", "quotes.csv", "global.csv", "payments.csv", "certificates.csv"))
+    required.update("code/" + name for name in (
+        "exhibits.py", "figures.py", "policy.py", "value.py", "reserves.py", "evidence.py", "rejected.py"))
+    required.update(("output/checks.json", "output/paths.csv", "code/README.md"))
+    if not isinstance(files, dict) or set(files) != required:
+        raise ValueError("Incomplete or invalid package manifest")
     for name, digest in files.items():
         path = (ROOT / name).resolve()
         if not path.is_relative_to(ROOT) or path.relative_to(ROOT).as_posix() != name:
@@ -36,10 +42,12 @@ def package_files():
     return version, ["manifest.json", *files]
 
 
-def check_environment():
+def check_environment(table_only):
     problems = []
     if sys.version_info[:2] != (3, 12):
         problems.append("Use Python 3.12")
+    if table_only and not problems:
+        return
     for line in (ROOT / "requirements.txt").read_text(encoding="utf-8").splitlines():
         pin = line.partition("#")[0].strip()
         if not pin:
@@ -55,23 +63,30 @@ def check_environment():
         raise SystemExit("\n".join(problems))
 
 
-def run_table1():
+def run(table_only):
     # Load the calculation only after checking the package and its inputs.
     sys.path.insert(0, str(ROOT / "code"))
     import table1
 
     values = table1.calculate(ROOT / "data")
     table1.verify(values, ROOT / "output/table1.csv")
+    if not table_only:
+        import exhibits
+        rows, stats = exhibits.calculate(ROOT / "data", values)
+        exhibits.verify(rows, stats, ROOT / "output")
     results = ROOT / "results"
     results.mkdir(exist_ok=True)
-    directory = Path(tempfile.mkdtemp(prefix="table1-", dir=results))
+    directory = Path(tempfile.mkdtemp(prefix="table1-" if table_only else "paper-", dir=results))
     with (directory / "table1.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(("calculation", "value_usdm"))
         writer.writerows(values.items())
     (directory / "table1.md").write_text(table1.render(values), encoding="utf-8")
-    print(f"Table 1 verified before rounding. Results in {directory}")
-    print("Pending: Figures 1–2, Tables 2–3 and remaining text results.")
+    if table_only:
+        print(f"Table 1 verified before rounding. Results in {directory}")
+    else:
+        exhibits.write(rows, stats, directory)
+        print(f"Verified Tables 1–3, both figure series and text calculations. Results in {directory}")
 
 
 if __name__ == "__main__":
@@ -80,14 +95,12 @@ if __name__ == "__main__":
     mode.add_argument("--check", action="store_true", help="check files and dependencies")
     mode.add_argument("--table", choices=["1"], help="reproduce Table 1 only")
     args = parser.parse_args()
-    if not args.check and not args.table:
-        parser.error("Full replication is pending. Use --check for setup or --table 1 for Table 1.")
     try:
         version, _ = package_files()
-        check_environment()
+        check_environment(args.table)
         if args.check:
             print(f"Package {version} setup verified. No analysis was run.")
         else:
-            run_table1()
+            run(args.table)
     except (OSError, ValueError, KeyError, InvalidOperation) as error:
         parser.error(str(error))

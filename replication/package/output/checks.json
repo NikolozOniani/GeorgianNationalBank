@@ -1,0 +1,259 @@
+{
+  "fx": {
+    "march_purchase_pct": 0.297460412963931,
+    "march_impact_log_points": 0.284520885,
+    "ten_month_effect": 0.1422604425,
+    "may_august_2026_usdm": 2289.2000000000003,
+    "september_gain_pct": 10.583534138,
+    "fixed_policy": 2.348066847,
+    "mean_gain_pct": 4.704412155,
+    "december_gain_pct": 5.175228299,
+    "premium_log_points": 10.060101443,
+    "historical_limit_pct": 4.661096153146114,
+    "observed_gain_pct": 7.7425051,
+    "zero_purchase_impact": 2.6051,
+    "reversed_direct_fx_sign": 2.880811648,
+    "three_month_fx_half_life": 2.473417563,
+    "diminishing_direct_impact": 2.405756206
+  },
+  "coverage": {
+    "public_peaks": [
+      63.50114447,
+      233.047794895
+    ],
+    "scaled_fraction": 0.441750876,
+    "scaled_sales": 2443.229535108,
+    "gap_at_4000": 841.020977159,
+    "illiquid": 1524.4091427410003,
+    "joint_first_breach": 12,
+    "discounted_target": 3336.8982898,
+    "financing_relief": 436.6911496539997,
+    "first_gap": "2025-02",
+    "largest_improvement": "2025-06",
+    "improvement_usdm": 469.559426675,
+    "closed": 8,
+    "narrowed": 3,
+    "stock_low": 2209.187124187,
+    "stock_full": 8166.920303011,
+    "target_share": 0.468435358,
+    "public_threshold": 2397.791442051,
+    "scaled_threshold": 4841.020977159,
+    "joint_threshold": 5083.0266813,
+    "public_gap": 188.604317864,
+    "scaled_gap": 2631.833852972,
+    "joint_gap": 2759.1604808909997,
+    "target_joint_gap": 79.7135447,
+    "haircut_headroom": 20.2864553,
+    "nominal_threshold": 3378.263442051,
+    "gold_threshold": 3789.180627582,
+    "outside_threshold": 4404.329827505,
+    "deposits_only_gap": 1975.438250282,
+    "scale": 2.491891186,
+    "sales": 980.472,
+    "scaled_purchases": 2570.70296245
+  },
+  "timing": {
+    "Earliest": [
+      2681.3951573,
+      2.4287369,
+      24.4059842,
+      4
+    ],
+    "Proportional": [
+      2725.9893019,
+      2.4694492,
+      14.0126958,
+      12
+    ],
+    "Latest": [
+      2769.1327673,
+      2.5108323,
+      5.4621881,
+      18
+    ]
+  },
+  "financing": {
+    "A": [
+      [
+        0.0,
+        368.485592435,
+        -368.485592435
+      ],
+      [
+        397.167226401,
+        368.485592435,
+        28.681633966
+      ],
+      [
+        794.334452802,
+        368.485592435,
+        425.848860367
+      ],
+      [
+        389.630265031,
+        368.485592435,
+        21.144672596
+      ]
+    ],
+    "B": [
+      [
+        1,
+        9,
+        244.239566539,
+        -399.941456977
+      ],
+      [
+        2.551428304,
+        7.448571696,
+        644.181023516,
+        0
+      ],
+      [
+        3,
+        7,
+        764.737841133,
+        120.556817617
+      ]
+    ],
+    "C": [
+      [
+        0.5,
+        171.211927503,
+        0.705428608,
+        9.294571392
+      ],
+      [
+        1.0,
+        342.423855005,
+        1.390347149,
+        8.609652851
+      ],
+      [
+        2.0,
+        684.847710011,
+        2.703679555,
+        7.296320445
+      ]
+    ]
+  },
+  "evidence": {
+    "all_pairs": [
+      155.0,
+      -0.5920477979976714,
+      -0.27797050743063145,
+      0.15953788869695631
+    ],
+    "no_other_auction": [
+      26.0,
+      -0.8720552206639325,
+      -0.06959680254690527,
+      -0.12845616454680162
+    ],
+    "full_0": [
+      108.0,
+      -0.5935009477784943,
+      0.5193975330619122,
+      0.9317127807997193,
+      0.7032519952850212
+    ],
+    "full_12": [
+      96.0,
+      -1.4253925914958985,
+      2.0514017476525073,
+      0.07670219650223478,
+      2.9565827759410923
+    ],
+    "2020_onward_12": [
+      48.0,
+      1.9739018807523365,
+      2.489018347596117,
+      7.153538175299559,
+      3.2893713665208004
+    ],
+    "support": [
+      322.4,
+      8
+    ],
+    "rejected": {
+      "endpoint": 1.850311969,
+      "accepted": 149,
+      "unstable": 42,
+      "reserve_failures": 8,
+      "classifications": "AAAAAAAAAAAAAUAAAAAARAAUAUUAAAAAAAAAAUAAARUAAAUAUUAAAAAAAAAAAUUUAUAAAAAAUUUAAAUAUUAAAAAAAAUAAUAUURUAAAAAUAAAAAAAAAAAUAARAAAARAUAUAAAAUAAAAURAAAAAAAAAUAUARAUAAAUUAAAUAUAAAAAUUUUAARAAAAAAAAAAAAUAAAAAAA"
+    },
+    "principal_sdrm": {
+      "2009-12-31": [
+        4.05,
+        4.05
+      ],
+      "2011-12-31": [
+        25.2625,
+        25.2625
+      ],
+      "2012-12-31": [
+        53.4125,
+        53.4125
+      ],
+      "2013-12-31": [
+        57.525,
+        57.525
+      ],
+      "2018-06-30": [
+        10.0,
+        10.0
+      ],
+      "2021-03-31": [
+        0.0,
+        0.0
+      ],
+      "2021-12-31": [
+        0.0,
+        0.0
+      ]
+    },
+    "coupon_usdm": 17.1875,
+    "certificates_gelm": 11.520354988,
+    "ara": {
+      "M2": [
+        6369.798048689,
+        96.695006344
+      ],
+      "M3": [
+        6792.38388606,
+        90.679159638
+      ]
+    },
+    "annex": [
+      50.031541769,
+      58.501492914,
+      12.925074646
+    ]
+  },
+  "valuation": {
+    "remuneration_pct": 46.3892245,
+    "revaluation_gelm": -424.57604728,
+    "marked_cost_gelm": 453.257681246,
+    "window_gelm": 82.41984771943,
+    "continuation_gelm": 561.76117579657,
+    "first_loss_pv_gelm": 2960.573778181055,
+    "marginal_lot_usdm": 3166.920303011,
+    "marginal_cost_pct": 53.156464177727365,
+    "marginal_loss_pv_gelm": 2618.149923176055,
+    "half_loss_hurdle_pp": 4.857286205
+  },
+  "other": {
+    "gold_price_effect_usdm": 403.1813721,
+    "residual_after_gold_usdm": 99.3741315415787,
+    "opening_gold_difference_usdm": -0.4019502000001,
+    "closing_gold_difference_usdm": 8.4e-06,
+    "invoice_saving_gel": 24.932432300000016,
+    "unmatched_pct": 24.66690503,
+    "recipient_saving_gel": 1.97493892,
+    "transfer_loss_gel": 89.096355137,
+    "break_even_receipts_share": 0.022166327,
+    "spread_bps": 32.991106146,
+    "proceeds_full_usdm": 7.043120769,
+    "proceeds_half_usdm": 3.536509558,
+    "proceeds_zero_usdm": 0.0
+  }
+}

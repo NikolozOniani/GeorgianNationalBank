@@ -1,4 +1,5 @@
 """Exercise the distributed files in isolation, without installing any packages."""
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -41,17 +42,19 @@ class PaperPackage(unittest.TestCase):
         self.assertNotIn("unlisted.txt", actual)
 
     def invoke(self, *flags, success=True):
-        run = subprocess.run([sys.executable, "-I", "-S", "-B", "replicate.py", *flags],
+        # Disable site packages for the accounting-only mode.
+        options = ["-S"] if "--table" in flags else []
+        run = subprocess.run([sys.executable, "-I", *options, "-B", "replicate.py", *flags],
                              cwd=self.package, capture_output=True, text=True)
         self.assertEqual(run.returncode == 0, success, run.stdout + run.stderr)
         return run.stdout + run.stderr
 
     def test_extracts_and_displayed_table(self):
-        subprocess.run([sys.executable, str(REPLICATION / "prepare_table1.py")], check=True,
+        subprocess.run([sys.executable, str(REPLICATION / "prepare_package.py")], check=True,
                        capture_output=True, text=True)
         self.invoke("--check")
         self.assertFalse((self.package / "results").exists())
-        self.assertIn("Pending", self.invoke("--table", "1"))
+        self.assertIn("Table 1 verified", self.invoke("--table", "1"))
         self.invoke("--table", "1")
         first, second = (self.package / "results").iterdir()
         for filename in ("table1.csv", "table1.md"):
@@ -61,8 +64,52 @@ class PaperPackage(unittest.TestCase):
         start = paper.index("**Table 1.")
         self.assertEqual(table, paper[start:paper.index("\n*Sources.*", start)])
 
-    def test_incomplete_release_does_not_claim_full_replication(self):
-        self.assertIn("Full replication is pending", self.invoke(success=False))
+    def test_full_run_from_extracted_archive(self):
+        self.assertIn("Verified Tables", self.invoke())
+        folder, = (self.package / "results").iterdir()
+        self.assertEqual({p.name for p in folder.iterdir()},
+                         {"table1.csv", "table1.md", "table2.md", "table3.md", "monthly.csv",
+                          "calculations.json", "figure_1_lari_paths.svg", "figure_2_september_coverage.svg"})
+        paper = (ROOT / "manuscript/PAPER.md").read_text(encoding="utf-8")
+        for i in (1, 2, 3):
+            body = (folder / f"table{i}.md").read_text(encoding="utf-8").split("\n*Source.*")[0]
+            self.assertIn(body, paper)
+        for plot in folder.glob("*.svg"):
+            self.assertEqual(plot.read_bytes(), (ROOT / "manuscript/figures" / plot.name).read_bytes())
+        with (folder / "monthly.csv").open() as f:
+            months = list(csv.DictReader(f))
+        self.assertEqual(len(months), 21)
+        report = json.loads((folder / "calculations.json").read_text())
+        with (folder / "table1.csv").open() as f:
+            count = len(list(csv.DictReader(f))) + 1  # 2025 net flow repeats in panel B
+        count += sum(map(len, report["timing"].values()))
+        count += sum(len(row) for panel in report["financing"].values() for row in panel)
+        self.assertEqual(count, 64)
+        self.assertEqual(len(report["evidence"]["rejected"]["classifications"]), 199)
+        self.assertEqual(report["coverage"]["closed"], 8)
+        self.assertEqual(report["coverage"]["narrowed"], 3)
+
+    def change_and_rehash(self, name, payload):
+        (self.package / name).write_bytes(payload)
+        manifest = json.loads(self.manifest.read_text())
+        manifest["files"][name] = hashlib.sha256(payload).hexdigest()
+        self.manifest.write_text(json.dumps(manifest))
+
+    def test_changed_quote_survives_hash_check_but_fails_calculation(self):
+        name = "data/market.csv"
+        original = (self.package / name).read_bytes()
+        self.change_and_rehash(name, original.replace(b"2.6051,", b"2.605101,"))
+        self.invoke("--check")
+        self.assertIn("2026-09.observed differs", self.invoke(success=False))
+        self.assertFalse((self.package / "results").exists())
+
+    def test_omitted_text_benchmark_is_detected(self):
+        name = "output/checks.json"
+        checks = json.loads((self.package / name).read_bytes())
+        del checks["evidence"]["rejected"]
+        self.change_and_rehash(name, json.dumps(checks).encode())
+        self.assertIn("results.evidence fields differ", self.invoke(success=False))
+        self.assertFalse((self.package / "results").exists())
 
     def test_missing_or_changed_input(self):
         path = self.package / "data/intervention.csv"
@@ -77,10 +124,7 @@ class PaperPackage(unittest.TestCase):
         path = self.package / name
         # A one-dollar change leaves the printed USD million values unchanged.
         payload = path.read_bytes().replace(b"6159.276627", b"6159.276628")
-        path.write_bytes(payload)
-        manifest = json.loads(self.manifest.read_text())
-        manifest["files"][name] = hashlib.sha256(payload).hexdigest()
-        self.manifest.write_text(json.dumps(manifest))
+        self.change_and_rehash(name, payload)
         self.invoke("--check")
         self.assertIn("Table 1 mismatch", self.invoke("--table", "1", success=False))
         self.assertFalse((self.package / "results").exists())

@@ -1,5 +1,4 @@
 """Select the paper's Table 1 inputs and independent R1 benchmarks. Repository only."""
-import argparse
 import csv
 import hashlib
 import io
@@ -90,13 +89,6 @@ def extract():
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="update only the four package extracts")
-    args = parser.parse_args()
-    for filename, payload in extract().items():
-        target = PACKAGE / filename
-        if args.write:
-            target.write_bytes(payload)
-        elif target.read_bytes() != payload:
-            raise SystemExit(f"Package differs from pinned extract: {filename}")
-    print("Wrote Table 1 extracts." if args.write else "Table 1 extracts match the pinned research files.")
+    # The source register is now shared by all calculations.
+    from prepare_package import main
+    main()

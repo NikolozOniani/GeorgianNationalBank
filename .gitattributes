@@ -6,3 +6,4 @@
 replication/package/**/*.py text eol=lf
 replication/package/**/*.md text eol=lf
 replication/package/requirements.txt text eol=lf
+replication/package/**/*.json text eol=lf
