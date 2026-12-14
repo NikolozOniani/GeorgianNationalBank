@@ -4,13 +4,13 @@
 
 Nikoloz Oniani
 
-**Release candidate 1.0.0-rc.1** · [Paper](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/manuscript/PAPER.md) · [Exhibit coverage](output/exhibits.csv)
+**Release candidate 1.0.0-rc.2** · [Paper](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/manuscript/PAPER.md) · [Exhibit coverage](output/exhibits.csv)
 
-This package reproduces the three tables, two figures and supporting calculations for the linked revision. The formal release is pending.
+This candidate covers the three tables, two figures and supporting calculations in Sections 1–6 of the 12 December 2026 working paper. Appendices A–D are pending and outside this version’s coverage.
 
 ## Setup and run
 
-Verify the ZIP against the accompanying SHA-256 file before extraction. From the extracted folder, use a clean Python 3.12 virtual environment. Review the [source terms](#source-access-and-attribution) below before requesting data.
+Verify the ZIP against its accompanying SHA-256 file before extraction. On Linux, run `sha256sum -c replication-package-1.0.0-rc.2.zip.sha256` in the download folder. Use a clean Python 3.12 virtual environment in the extracted package directory. Review the [source terms](#source-access-and-attribution) below before requesting data.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -35,7 +35,7 @@ Each successful full run creates a new `results/paper-*/` directory. It contains
 
 The runner compares results with [accounting amounts](output/table1.csv), [monthly benchmarks](output/paths.csv) and [other numerical checks](output/checks.json) before display rounding. Table 1 uses exact decimals. The absolute tolerances are 1e−7 per monthly series and 1e−6 for other floating-point values, in the reported units. Dates and the sequence of 199 model classifications must match exactly. Missing files, altered inputs and failed comparisons return a nonzero exit status. The benchmarks never enter the calculations.
 
-The Linux x86-64 test used Python 3.12.16 and the [pinned dependencies](requirements.txt) installed from PyPI. A full offline run took about 3–4 seconds with one OpenBLAS thread. The repository tests compare all 64 table entries and both rendered figures to the paper. SVG bytes can vary with font or rendering libraries.
+The Linux x86-64 test used Python 3.12.16 and the [pinned dependencies](requirements.txt) installed from PyPI. A full offline run took about 3–5 seconds with one OpenBLAS thread. The repository tests compare all 64 table entries and both rendered figures to the paper. SVG bytes can vary with font or rendering libraries.
 
 ## Source access and attribution
 
@@ -52,4 +52,4 @@ The [source register](data/sources.csv) lists provider URLs, observation periods
 | Federal Reserve Board | The author calculated log changes in monthly averages of the H.10 broad dollar index. Cite the Board under its [website policy](https://www.federalreserve.gov/disclaimer.htm). |
 | Ministry of Finance of Georgia and cited studies | The [notes](code/README.md) and paper identify bond terms, GDP figures and calibration parameters. The package includes numerical facts and the author’s calculations. No prospectus, publication or provider workbook is included. |
 
-The run starts with processed observations and weighted survey aggregates. Repeating source acquisition, workbook extraction or household weighting requires separate access to the original vintages. See [acquisition](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/replication/ACQUISITION.md), [annual accounts](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/replication/R1.md) and [survey extraction](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/reports/r5_2026_11_13/README.md#reproduction). This preview excludes raw files and household microdata. Third-party terms apply. The reproducibility checks do not establish redistribution rights or causal identification.
+The run starts with processed observations and weighted survey aggregates. Repeating source acquisition, workbook extraction or household weighting requires separate access to the original vintages. See [acquisition](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/replication/ACQUISITION.md), [annual accounts](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/replication/R1.md) and [survey extraction](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/reports/r5_2026_11_13/README.md#reproduction). The package excludes raw files and household microdata. Third-party terms apply. The reproducibility checks do not establish redistribution rights or causal identification.

@@ -2,7 +2,7 @@
 
 **Goal for v1.0.0.** After setup, `python replicate.py` reproduces the paper’s calculations offline from processed inputs. Keep this plan outside the ZIP. Remove it and its README link once the release is documented.
 
-**[Release candidate 1.0.0-rc.1](package/manifest.json)** · 14 December 2026. Seven of eight steps are complete (87.5 percent, equal weight per step). After [setup](package/README.md), the offline run covers all [23 calculation groups](RESULT_MAP.md) in the pinned paper. This count excludes quoted source facts and future appendix additions. Formal publication remains open.
+**[Release candidate 1.0.0-rc.2](package/manifest.json)** · 14 December 2026. Seven of eight steps are complete (87.5 percent, equal weight per step). The [23 calculation groups](RESULT_MAP.md) cover Sections 1–6 of the pinned paper. **Hold publication until Appendices A–D are complete.** The candidate covers no appendix results.
 
 ## What to include
 
@@ -38,4 +38,8 @@ Include a file only if a reported result, verification step or setup instruction
 ## Test and release
 
 - [x] **7. Test the ZIP.** A fresh Python 3.12.16 environment installed the pinned dependencies from PyPI. Both provider downloads and saved-file setup matched the original 1,728 closes and 436 rates. Two offline runs from the extracted ZIP reproduced all eight outputs byte for byte. The [archive tests](../tests/test_paper_package.py) cover all 64 table entries, both figures, 21 monthly rows, changed inputs and missing benchmarks.
-- [ ] **8. Release.** For 1.0.0, confirm the manuscript revision and any new appendix results, update the version, and repeat the [build and checks](README.md#working-paper-package) on the final ZIP. Attach that ZIP and its SHA-256 file to the GitHub release, verify both downloads and cite the release in the paper. Remove the temporary plan and its links after publication.
+- [ ] **8. Release.** Publication and the manuscript citation are on hold by the author’s instruction. The [archive verifier](verify_package.py) checks the candidate against the pinned paper.
+
+  1. Complete Appendices A–D. Use the [appendix coverage map](RESULT_MAP.md#planned-appendix-coverage) to identify additional results, inputs and tests. Recheck source terms for additions.
+  2. Pin the completed manuscript revision, update the version and rebuild. Repeat [repository and archive checks](README.md#working-paper-package) on the exact 1.0.0 files.
+  3. Attach the ZIP and its SHA-256 file to the GitHub release. Verify the downloaded files against the release checkout. Cite the public version in the paper, then remove this temporary plan and its links.

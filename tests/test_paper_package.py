@@ -40,6 +40,10 @@ class PaperPackage(unittest.TestCase):
         with ZipFile(archive) as z:
             self.assertIsNone(z.testzip())
             z.extractall(self.base)
+        self.archive = self.base / archive.name
+        self.checksum = self.archive.with_suffix(".zip.sha256")
+        shutil.move(archive, self.archive)
+        shutil.move(archive.with_suffix(".zip.sha256"), self.checksum)
         shutil.rmtree(source)
         self.manifest = self.package / "manifest.json"
         files = json.loads(self.manifest.read_text())["files"]
@@ -76,6 +80,43 @@ class PaperPackage(unittest.TestCase):
 
     def prepare(self):
         self.assertIn("Local inputs verified", self.invoke("--prepare", *self.provider_files()))
+
+    def verify_failure(self, message):
+        result = subprocess.run([sys.executable, "-B", str(REPLICATION / "verify_package.py"),
+                                 self.archive, "--inputs", self.base / "unused.csv", self.base / "unused.json"],
+                                capture_output=True, text=True, cwd=self.base)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(message, result.stderr)
+        self.assertNotIn("Checking manuscript", result.stdout)
+
+    def rehash_archive(self):
+        digest = hashlib.sha256(self.archive.read_bytes()).hexdigest()
+        self.checksum.write_text(f"{digest}  {self.archive.name}\n")
+
+    def test_release_rejects_bad_checksum_or_unlisted_file(self):
+        with ZipFile(self.archive, "a") as z:
+            z.writestr(f"{self.archive.stem}/local-inputs/monthly.json", b"private")
+        self.verify_failure("ZIP checksum or filename mismatch")
+        self.rehash_archive()
+        self.verify_failure("Unexpected, duplicate or missing ZIP entry")
+
+    def test_release_rejects_replaced_file_even_with_new_hashes(self):
+        # A consistent ZIP and sidecar can still differ from the reviewed checkout.
+        name = "code/policy.py"
+        original = (self.package / name).read_bytes()
+        changed = original.replace(b"1.913", b"1.914")
+        self.assertNotEqual(original, changed)
+        (self.package / name).write_bytes(changed)
+        for update_manifest, expected in ((False, name), (True, "manifest.json")):
+            with self.subTest(update_manifest=update_manifest):
+                if update_manifest:
+                    self.change_and_rehash(name, changed)
+                with ZipFile(self.archive, "w") as z:
+                    for path in self.package.rglob("*"):
+                        if path.is_file():
+                            z.write(path, path.relative_to(self.base))
+                self.rehash_archive()
+                self.verify_failure(f"ZIP differs from the checkout at {expected}")
 
     def test_register_and_local_input_checks(self):
         with (self.package / "data/sources.csv").open(encoding="utf-8") as f:
@@ -162,7 +203,7 @@ class PaperPackage(unittest.TestCase):
         (self.package / name).write_bytes(payload)
         manifest = json.loads(self.manifest.read_text())
         manifest["files"][name] = hashlib.sha256(payload).hexdigest()
-        self.manifest.write_text(json.dumps(manifest))
+        self.manifest.write_text(json.dumps(manifest, indent=2) + "\n")
 
     def test_changed_quote_survives_hash_check_but_fails_calculation(self):
         self.prepare()

@@ -107,6 +107,6 @@ def render(values):
         f"| **Change in gross reserves** | **{fmt('reserve_change')}** | December 2025 stock less December 2024 stock |",
         "", "*Notes.* Panel A sums monthly lower bounds and reports sales as positive amounts. "
         "In panel B, positive entries add to reserves. Differences use unrounded data.", "",
-        "*Source.* National Bank of Georgia. See data/sources.csv for the four source records.", "",
+        "*Source.* National Bank of Georgia. See the entries for intervention.csv and reserve_accounts.csv in data/sources.csv.", "",
     ])
     return "\n".join(lines)

@@ -2,7 +2,7 @@
 
 [Manuscript revision 8050e98](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/manuscript/PAPER.md) · [Package coverage](package/output/exhibits.csv) · [Work plan](PACKAGE_PLAN.md)
 
-All 23 calculation groups below run in release candidate 1.0.0-rc.1 after [local preparation of VIX and SOFR](package/README.md#setup-and-run). The tables identify the underlying research routines, relative to `src/` unless specified. The [package notes](package/code/README.md) map them to the standalone modules and inputs. Repeated results count once. Direct source quotations are outside the calculation count.
+All 23 calculation groups below run in release candidate 1.0.0-rc.2 after [local preparation of VIX and SOFR](package/README.md#setup-and-run). The tables identify the underlying research routines, relative to `src/` unless specified. The [package notes](package/code/README.md) map them to the standalone modules and inputs. Repeated results count once. Direct source quotations are outside the calculation count.
 
 The [extractor](prepare_package.py) prepares comparison values from existing research records. The [runner](package/replicate.py) checks [Table 1](package/output/table1.csv), [monthly series](package/output/paths.csv) and [text and table calculations](package/output/checks.json). The [archive tests](../tests/test_paper_package.py) compare all displayed table entries and both SVGs with the manuscript.
 
@@ -43,6 +43,17 @@ The [extractor](prepare_package.py) prepares comparison values from existing res
 | 5.2–5.3, 6.2, Table 3B | Opening lots, simulated quotes and CPI, assumed spread, discount, GDP loss and hazard, `r7_synthesis.py resource_frontier, first_loss_pv, required_reduction` | Check acquisition and continuation costs, first-loss present values, full and half loss thresholds and one- and three-point scenarios. |
 | 1.2, 5.4, 6.2, Table 3C | Proportional balances and same valuation inputs, `r7_frontier.py build` | Check incremental holdings, cost shares and three break-even hazards above USD 5 billion. Achieved risk reductions remain unknown. |
 | 5.5 | December stock gap, GDP, [issue terms](../research/r6_bond_terms.json), `r7_synthesis.py bond_test`, `r6_benefits.py bond_price` | Reprice fixed cash flows at full, half and zero assumed spread sensitivity. Keep issue proceeds separate from insurance. |
+
+## Planned appendix coverage
+
+The [outline](../manuscript/STRUCTURE.md) assigns the following material to Appendices A–D. The pinned paper contains no appendix exhibits. These rows identify reusable calculations and remaining checks. They add nothing to the count of 23. Add inputs only for results that enter the manuscript.
+
+| Appendix | Reuse from Sections 1–6 | Check when written |
+|---|---|---|
+| A. Measurement and IMF comparison | Table 1 bridge, gold reconciliation, M2 and M3 denominators and the three published-equation checks | If reporting [debt components or vintage comparisons](../reports/r2_2026_11_11/README.md), reconcile the source dates, GDP and exchange-rate units. The joint IMF optimum remains unidentified. |
+| B. Exchange-rate and monetary transmission | Auction pairs, projections, 199 refits of the rejected specification, calibrated paths and sensitivities | The [56-meeting predictive test](../reports/r3_rate_rule/README.md) is separate from the rejected exchange-rate model. Its meeting-level forecasts and 16 holdout errors are outside this candidate. If reported, reproduce them separately from the calibrated policy response. |
+| C. Reserve liquidity and financing | Seven three-month IMF principal comparisons, coupon, liquidity thresholds, timing, funding, first-loss discounting and bond pricing | Check any additional [payment horizons or receipt timing](../reports/buffer_validation/README.md) against their own information sets. A principal match leaves the settlement account unknown. |
+| D. Household exposure | Corrected 2024 national and transfer-recipient aggregates, basket saving, conversion loss and offsetting currency share | Trace the [corrected category mapping](../reports/r5_2026_11_13/AUDIT.md) and [survey weights](../reports/r5_2026_11_13/README.md#reproduction). The package starts with weighted means. Any new subgroup estimates or sampling errors need separate checks. |
 
 ## Direct source comparisons
 

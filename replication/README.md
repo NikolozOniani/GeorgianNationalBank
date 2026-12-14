@@ -4,15 +4,22 @@ The study title, author and question are fixed in [study.json](../study.json) an
 
 ## Working paper package
 
-The [release candidate](package/README.md) reproduces Tables 1–3, Figures 1–2 and supporting calculations offline after setup. The [result map](RESULT_MAP.md) traces the paper’s calculations and the [temporary plan](PACKAGE_PLAN.md) tracks remaining work.
+The [release candidate](package/README.md) reproduces Tables 1–3, Figures 1–2 and supporting calculations offline after setup. Publication is on hold until Appendices A–D are complete. The [result map](RESULT_MAP.md#planned-appendix-coverage) identifies which calculations can be reused. The [temporary plan](PACKAGE_PLAN.md) tracks remaining work.
 
 From the repository root, `python replication/prepare_package.py` checks the processed extracts and comparison values against the research records. Use `--write` only to regenerate those extracts. The package [manifest](package/manifest.json) records SHA-256 digests separately from the original provider hashes. Review any difference before changing a digest.
 
-Build with `python replication/build_package.py`. The builder writes `replication/local-results/replication-package-<version>.zip` and a matching `.zip.sha256` file. Only listed package files enter the ZIP. Verify with `sha256sum -c replication-package-<version>.zip.sha256` from the output directory, substituting the version. Unpack outside the repository, install the [dependencies](package/requirements.txt), run `python replicate.py --prepare` once and then `python replicate.py --check` and `python replicate.py` offline.
+Build and verify from a Git checkout that contains the pinned manuscript commit. Install the [dependencies](package/requirements.txt) first.
+
+```sh
+python replication/build_package.py
+python replication/verify_package.py replication/local-results/replication-package-1.0.0-rc.2.zip --online
+```
+
+The [verifier](verify_package.py) checks the adjacent `.zip.sha256` file, the exact list of archive entries and every file against the checkout before execution. It reads the paper and figures from the commit in the manifest. It then runs the extracted package twice with Python socket access blocked and checks both runs against one another and the exhibits against the paper. With `--online`, only input preparation contacts providers. Replace it with `--inputs VIX_History.csv sofr.json` to use saved files. To check a downloaded release, supply its ZIP path from the corresponding checkout.
 
 The [source terms](package/README.md#source-access-and-attribution) apply to the replication ZIP. Only the two explicit setup requests contact providers. The ZIP excludes VIX, SOFR, earlier research files and local inputs. Existing records in the research repository and prior commits remain outside this review. Distribute only the tested package and checksum as replication assets. A GitHub source archive contains the wider research repository.
 
-The 14 December 2026 test of `1.0.0-rc.1` used Linux x86-64, Python 3.12.16, one OpenBLAS thread and a fresh PyPI installation. Online preparation and preparation from saved provider files produced identical monthly means. Two runs with Python socket access blocked took 3.0 and 3.3 seconds. The ZIP SHA-256 was `cd03f082db6c9d4f51d871b9857319f0535a36719fd2bebea13093383ecffc89`.
+On 14 December 2026 the exact `1.0.0-rc.2` archive passed both setup modes on Linux x86-64 with Python 3.12.16, one OpenBLAS thread and a fresh PyPI installation. Each pair of offline runs produced eight identical files. Runtime was 3.1–4.2 seconds per run. The ZIP SHA-256 was `b957fe7c477888d65b721613c2d2407b4d6508bbaa5a749aff45482405101b0a`.
 
 ## Current checks
 
