@@ -4,11 +4,15 @@ The study title, author and question are fixed in [study.json](../study.json) an
 
 ## Working paper package
 
-The [development package](package/README.md) reproduces Tables 1–3, Figures 1–2 and supporting calculations offline from processed data. The [result map](RESULT_MAP.md) traces the paper’s calculations and the [temporary plan](PACKAGE_PLAN.md) tracks remaining work.
+The [release candidate](package/README.md) reproduces Tables 1–3, Figures 1–2 and supporting calculations offline after setup. The [result map](RESULT_MAP.md) traces the paper’s calculations and the [temporary plan](PACKAGE_PLAN.md) tracks remaining work.
 
 From the repository root, `python replication/prepare_package.py` checks the processed extracts and comparison values against the research records. Use `--write` only to regenerate those extracts. The package [manifest](package/manifest.json) records SHA-256 digests separately from the original provider hashes. Review any difference before changing a digest.
 
-From the repository root, build a local preview with `python replication/build_package.py`. The builder writes `replication/local-results/replication-package-<version>.zip` using only the manifest and its listed files. Unpack it outside the checkout, install the [dependencies](package/requirements.txt) and run `python replicate.py` from the extracted folder. The builder leaves publication and tagging to the release step.
+Build with `python replication/build_package.py`. The builder writes `replication/local-results/replication-package-<version>.zip` and a matching `.zip.sha256` file. Only listed package files enter the ZIP. Verify with `sha256sum -c replication-package-<version>.zip.sha256` from the output directory, substituting the version. Unpack outside the repository, install the [dependencies](package/requirements.txt), run `python replicate.py --prepare` once and then `python replicate.py --check` and `python replicate.py` offline.
+
+The [source terms](package/README.md#source-access-and-attribution) apply to the replication ZIP. Only the two explicit setup requests contact providers. The ZIP excludes VIX, SOFR, earlier research files and local inputs. Existing records in the research repository and prior commits remain outside this review. Distribute only the tested package and checksum as replication assets. A GitHub source archive contains the wider research repository.
+
+The 14 December 2026 test of `1.0.0-rc.1` used Linux x86-64, Python 3.12.16, one OpenBLAS thread and a fresh PyPI installation. Online preparation and preparation from saved provider files produced identical monthly means. Two runs with Python socket access blocked took 3.0 and 3.3 seconds. The ZIP SHA-256 was `cd03f082db6c9d4f51d871b9857319f0535a36719fd2bebea13093383ecffc89`.
 
 ## Current checks
 

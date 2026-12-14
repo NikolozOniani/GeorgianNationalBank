@@ -2,7 +2,7 @@
 
 [Manuscript revision 8050e98](https://github.com/NikolozOniani/GeorgianNationalBank/blob/8050e98692cc615292c9120b056d9c662badd1cc/manuscript/PAPER.md) · [Package coverage](package/output/exhibits.csv) · [Work plan](PACKAGE_PLAN.md)
 
-All 23 calculation groups below run in preview 1.0.0-dev.3. The tables identify the underlying research routines, relative to `src/` unless specified. The [package notes](package/code/README.md) map them to the standalone modules and inputs. Repeated results count once. Direct source quotations are outside the calculation count.
+All 23 calculation groups below run in release candidate 1.0.0-rc.1 after [local preparation of VIX and SOFR](package/README.md#setup-and-run). The tables identify the underlying research routines, relative to `src/` unless specified. The [package notes](package/code/README.md) map them to the standalone modules and inputs. Repeated results count once. Direct source quotations are outside the calculation count.
 
 The [extractor](prepare_package.py) prepares comparison values from existing research records. The [runner](package/replicate.py) checks [Table 1](package/output/table1.csv), [monthly series](package/output/paths.csv) and [text and table calculations](package/output/checks.json). The [archive tests](../tests/test_paper_package.py) compare all displayed table entries and both SVGs with the manuscript.
 

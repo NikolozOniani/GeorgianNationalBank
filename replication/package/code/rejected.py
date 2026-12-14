@@ -110,7 +110,7 @@ def suspension(model, y, z, episode, available, gdp):
     return math.exp(state[0]/100), feasible
 
 
-def refit(data, log_quotes, flows, episode, opening, gdp, sales):
+def refit(data, log_quotes, flows, episode, opening, gdp, sales, vix):
     macro = read(data/"global.csv")
     if [r["month"] for r in macro] != [f"{2020+i//12}-{1+i%12:02d}" for i in range(81)]:
         raise ValueError("Incomplete model panel")
@@ -124,7 +124,7 @@ def refit(data, log_quotes, flows, episode, opening, gdp, sales):
             r = episode[t-60]
             y.append([100*math.log(r["observed"]), r["policy"], 100*(r["purchases"]-sales[t-60])/scale])
     y = np.array(y)
-    z = np.array([[float(r["dollar_log_pct"] or 0), float(r["vix"])] for r in macro])
+    z = np.array([[float(r["dollar_log_pct"] or 0), vix[r["month"]]] for r in macro])
     available = [float(m["ex_gold_sdr_usdm"]) for m in macro[60:]]
     model = fit(y, z, list(range(3, 60)), CALIBRATION)
     endpoint, _ = suspension(model, y, z, episode, available, gdp["2024"])

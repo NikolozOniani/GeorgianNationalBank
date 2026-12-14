@@ -2,7 +2,7 @@
 
 **Goal for v1.0.0.** After setup, `python replicate.py` reproduces the paper’s calculations offline from processed inputs. Keep this plan outside the ZIP. Remove it and its README link once the release is documented.
 
-**Current preview [1.0.0-dev.3](package/manifest.json).** Six of eight steps are complete (75 percent, equal weight per step). All [23 calculation groups](RESULT_MAP.md) in the pinned paper run with `python replicate.py` after [setup](package/README.md). This count excludes quoted source facts and future appendix additions. The two open steps are the source review and formal publication.
+**[Release candidate 1.0.0-rc.1](package/manifest.json)** · 14 December 2026. Seven of eight steps are complete (87.5 percent, equal weight per step). After [setup](package/README.md), the offline run covers all [23 calculation groups](RESULT_MAP.md) in the pinned paper. This count excludes quoted source facts and future appendix additions. Formal publication remains open.
 
 ## What to include
 
@@ -21,7 +21,7 @@ Include a file only if a reported result, verification step or setup instruction
 ## Build sequence
 
 - [x] **1. Map results.** Pin the [paper](../manuscript/PAPER.md) revision. Map each distinct calculation to its inputs, routine, output and test. Reuse results cited in several sections. For numbers quoted from other studies, give the source locator. Add appendix calculations as they enter the paper.
-- [ ] **2. Select inputs.** The [source register](package/data/sources.csv) covers the processed inputs for all five exhibits and supporting calculations. Before release, check redistribution terms for each third-party extract and document any access restrictions or required substitutions. Original retrieval timestamps are missing for the IMF payment records and certain publications, historical policy decisions, CPI and survey files. Retain the source hashes and distinguish unknown dates from publication dates. Document [original files](ACQUISITION.md), [annual accounts](R1.md) and [survey extraction](../reports/r5_2026_11_13/README.md#reproduction) separately. Limit survey inputs for Section 3.5 to the relevant 2024 household aggregates.
+- [x] **2. Select inputs.** The [register](package/data/sources.csv) maps 40 source IDs to 48 uses. The [source review](package/README.md#source-access-and-attribution) distinguishes processed extracts, cited parameters and two locally prepared series. The ZIP excludes VIX, SOFR and household records. Section 3.5 uses corrected 2024 group means. Nineteen source IDs lack original retrieval timestamps. Keep their hashes and leave the dates blank. See [acquisition](ACQUISITION.md), [annual accounts](R1.md) and [survey extraction](../reports/r5_2026_11_13/README.md#reproduction).
 - [x] **3. Reproduce Table 1.** Select 21 intervention months (January 2025–September 2026), the December 2024 and December 2025 reserve stocks and the 2025 reserve transaction total (row 39 of `bop_bpm6.csv`) from the [episode extracts](../data/derived/episode_2026_11_09/). Add the two [approximate government flows](../reports/r1_2026_11_10/annual_report_observations.csv). Adapt the [accounting routines](../src/r1_accounts.py) to use these 26 records and check all 16 displayed values.
 - [x] **4. Generate the remaining exhibits.** The standalone routines use package inputs and freshly calculated results. Benchmarks enter only after calculation.
 
@@ -37,5 +37,5 @@ Include a file only if a reported result, verification step or setup instruction
 
 ## Test and release
 
-- [x] **7. Test the ZIP.** The [archive tests](../tests/test_paper_package.py) exercise the build, all 64 displayed table entries, both figures, the 21 monthly rows, missing benchmarks and changed inputs. Two runs outside the checkout with socket access blocked produced identical copies of all eight output files. The fresh Python 3.12 environment used locally repackaged dependencies. Test installation from the intended distribution channel again at release.
-- [ ] **8. Release.** Record the tested environment, runtime and source access limits. Test the final `1.0.0` ZIP, attach it and its SHA-256 checksum to the GitHub release and cite the version in the paper.
+- [x] **7. Test the ZIP.** A fresh Python 3.12.16 environment installed the pinned dependencies from PyPI. Both provider downloads and saved-file setup matched the original 1,728 closes and 436 rates. Two offline runs from the extracted ZIP reproduced all eight outputs byte for byte. The [archive tests](../tests/test_paper_package.py) cover all 64 table entries, both figures, 21 monthly rows, changed inputs and missing benchmarks.
+- [ ] **8. Release.** For 1.0.0, confirm the manuscript revision and any new appendix results, update the version, and repeat the [build and checks](README.md#working-paper-package) on the final ZIP. Attach that ZIP and its SHA-256 file to the GitHub release, verify both downloads and cite the release in the paper. Remove the temporary plan and its links after publication.

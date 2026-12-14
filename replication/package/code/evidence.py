@@ -90,7 +90,7 @@ def accrued(data):
     return total/1e6
 
 
-def evidence(data, rows, opening, history, gdp, obs, sales):
+def evidence(data, rows, opening, history, gdp, obs, sales, vix):
     quotes = {date.fromisoformat(r["date"]): float(r["gel_per_usd"]) for r in read(data/"quotes.csv")}
     out = matches(data, quotes)
     quotes[date(2024, 12, 31)] = float(opening["gel_per_usd"])
@@ -104,7 +104,7 @@ def evidence(data, rows, opening, history, gdp, obs, sales):
     out["2020_onward_12"] = projection(logs, flows, len(flows)-60, 12)
     limit = max(flows[2:])
     out["support"] = [limit, sum(r["purchases"]-s > limit for r, s in zip(rows, sales, strict=True))]
-    out["rejected"] = refit(data, logs, flows, rows, opening, gdp, sales)
+    out["rejected"] = refit(data, logs, flows, rows, opening, gdp, sales, vix)
     out["principal_sdrm"] = payments(data)
     out["coupon_usdm"] = 500*.06875/2  # Ministry of Finance (2011), conditions 4–5
     out["certificates_gelm"] = accrued(data)

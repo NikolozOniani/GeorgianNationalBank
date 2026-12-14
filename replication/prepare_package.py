@@ -2,6 +2,7 @@
 import argparse
 from calendar import monthrange
 from datetime import date, timedelta
+from decimal import Decimal
 import csv
 import hashlib
 import io
@@ -46,7 +47,9 @@ def sources(original):
         if key in ("policy_rate.xlsx", "group_cpi.xlsx"):
             catalog[key] = dict(url=r["source_url"], sha256=r["sha256"])
     survey = one(load(old / "release_assets.json")["assets"], name="2024.zip")
-    catalog["hies2024"] = dict(url=survey["browser_download_url"], sha256=survey["digest"].split(":")[1])
+    # The provider copy cited in the manuscript has the same SHA-256 as the locked archive.
+    catalog["hies2024"] = dict(url="https://www.geostat.ge/media/71164/2024.zip",
+                               sha256=survey["digest"].split(":")[1])
     nbg = "National Bank of Georgia"
     mof = "Ministry of Finance of Georgia"
     extra = []
@@ -63,7 +66,7 @@ def sources(original):
         ("auctions.csv", "fx_auctions", nbg, "2009 to 2024", "Auction dates and direction"),
         ("quotes.csv", "fx_daily_history", nbg, "2008-12 to 2024-11", "Valid dates for matches and monthly history"),
         ("global.csv", "policy_rate.xlsx", nbg, "2020-01 to 2024-11", "Month-end policy rate"),
-        ("global.csv", "vix", "Cboe", "2020-01 to 2026-09", "Monthly mean close"),
+        ("../local-inputs/monthly.json", "vix", "Cboe", "2020-01 to 2026-09", "Monthly mean close"),
         ("global.csv", "broad_dollar", "Federal Reserve Board", "2020-01 to 2026-09", "Log change in monthly mean"),
         ("global.csv", "reserve_assets", nbg, "2025-01 to 2026-09", "OIR, gross reserves and gold"),
         ("global.csv", "reserve_liquidity", nbg, "2025-01 to 2026-09", "SDR holdings"),
@@ -75,7 +78,7 @@ def sources(original):
         ("market.csv", "fx_daily_history", nbg, "2024-12 to 2025-12", "ExRD, valid month-end USD quote"),
         ("market.csv", "fx_daily_current", nbg, "2026-01 to 2026-09", "ExRD, valid month-end USD quote"),
         ("market.csv", "policy_rate.xlsx", nbg, "2024-12 to 2026-09", "MPC decisions, effective rates"),
-        ("market.csv", "sofr", "Federal Reserve Bank of New York", "2025-01 to 2026-09", "Mean of daily SOFR"),
+        ("../local-inputs/monthly.json", "sofr", "Federal Reserve Bank of New York", "2025-01 to 2026-09", "Mean of daily SOFR"),
         ("history.csv", "fx_market", nbg, "2015-11 to 2024-12", "FEX, signed net purchases"),
         ("gdp.csv", "gdp_wb", "World Bank", "2020 to 2024", "NY.GDP.MKTP.CD, current USD"),
         ("../code/policy.py", "adler2015_alternate", "Adler, Lisack and Mano", "2015", "Table A11, column 4"),
@@ -91,7 +94,26 @@ def sources(original):
         r = catalog[key]
         register.append((file, key, provider, r["url"], period,
                          r.get("retrieved_utc", r.get("retrieved_date_utc", "")), r["sha256"], locator))
-    return csv_bytes(register[0], register[1:])
+    # Hash date/value pairs independently of the reader's raw-file parser.
+    # Monthly checks come from the frozen model panel, with no data in the ZIP.
+    panel = read(REOPEN / "model_panel.csv")
+    entries = []
+    for r in register[1:]:
+        key, period = r[1], r[4]
+        if key in ("vix", "sofr"):
+            first, last = period.split(" to ")
+            field = "close" if key == "vix" else "rate_pct"
+            mean = "vix_mean" if key == "vix" else "sofr_mean_pct"
+            daily = [(d["date"], f"{Decimal(d[field]):.2f}") for d in read(DATA / (key+"_daily.csv"))
+                     if first <= d["date"][:7] <= last]
+            monthly = [(m["month"], f"{Decimal(m[mean]):.9f}") for m in panel if first <= m["month"] <= last]
+            hashes = [hashlib.sha256("".join(f"{d},{x}\n" for d,x in sorted(items)).encode()).hexdigest()
+                      for items in (daily, monthly)]
+            entries.append((*r, "local", *hashes))
+        else:
+            parameter = r[0].startswith("../code/") or key in {"mof_feb2026", "mof_2026_offering", "imf2026"}
+            entries.append((*r, "parameter" if parameter else "extract", "", ""))
+    return csv_bytes((*register[0], "access", "daily_sha256", "monthly_sha256"), entries)
 
 
 def additional_inputs(panel, values):
@@ -125,7 +147,7 @@ def additional_inputs(panel, values):
         if m >= "2025":
             residual = float(r["reserves_usdm"]) - float(r["gold_usdm"]) - float(r["sdr_usdm"])
         global_data.append((m, r["policy_rate_pct"] if m < "2024-12" else "",
-                            r["dollar_change_log_pct"], r["vix_mean"], residual))
+                            r["dollar_change_log_pct"], residual))
 
     payments = []
     events = read(BUFFER / "imf_events.csv")
@@ -153,7 +175,7 @@ def additional_inputs(panel, values):
         "data/history.csv": csv_bytes(("month","net_usdm"), history),
         "data/auctions.csv": csv_bytes(("date","purchase"), auctions),
         "data/quotes.csv": csv_bytes(("date","gel_per_usd"), [(d, quotes[d]) for d in sorted(needed)]),
-        "data/global.csv": csv_bytes(("month","policy_pct","dollar_log_pct","vix","ex_gold_sdr_usdm"), global_data),
+        "data/global.csv": csv_bytes(("month","policy_pct","dollar_log_pct","ex_gold_sdr_usdm"), global_data),
         "data/payments.csv": csv_bytes(("origin","kind","day","principal_sdr"), payments),
         "data/certificates.csv": csv_bytes(("issue","maturity","face_gel","cash_gel"), terms),
     }
@@ -208,9 +230,8 @@ def inputs():
                 raise ValueError(f"Review decision timing at {m}")
         if float(current["policy_rate_pct"]) != float(r["policy_rate_pct"]):
             raise ValueError(f"Unmatched decision at {m}")
-        market.append((m, r["gel_per_usd"], r["policy_rate_pct"], int(m in meetings),
-                       r["sofr_mean_pct"] if m > "2024-12" else ""))
-    result["data/market.csv"] = csv_bytes(("month", "gel_per_usd", "policy_pct", "meeting", "sofr_pct"), market)
+        market.append((m, r["gel_per_usd"], r["policy_rate_pct"], int(m in meetings)))
+    result["data/market.csv"] = csv_bytes(("month", "gel_per_usd", "policy_pct", "meeting"), market)
     result["data/gdp.csv"] = csv_bytes(("year", "gdp_usd"), [(r["year"], r["gdp_current_usd"])
         for r in read(ROOT / "data/derived/r3_reopen_2026_11_16/gdp_observations.csv")])
     result["data/cpi.csv"] = csv_bytes(("month", "previous_month_100"), [(r["month"], r["previous_month_100"])

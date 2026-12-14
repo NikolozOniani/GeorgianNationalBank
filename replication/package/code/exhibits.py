@@ -10,7 +10,7 @@ from table1 import monthly_bounds, read
 from value import valuation, other_results
 
 
-def calculate(data, table1):
+def calculate(data, table1, local):
     observed = json.loads((data / "observations.json").read_text())
     flows = read(data / "intervention.csv")
     purchases, sales, _ = zip(*monthly_bounds(flows))
@@ -28,7 +28,7 @@ def calculate(data, table1):
     past = [100*float(r["net_usdm"])/gdp[r["month"][:4]] for r in history[-60:]]
     model = Model(market, gdp["2024"], past, list(map(float,purchases)), list(map(float,sales)))
     paths, stats = simulate(model)
-    yields = [float(x["sofr_pct"]) for x in market]
+    yields = [local["sofr"][x["month"]] for x in market]
     lots = portfolio(model.purchases, yields)
 
     # Follow the original nine-decimal interface between the policy and account
@@ -52,7 +52,7 @@ def calculate(data, table1):
     table2 = timing(model,rows,risk)
     table3, financial = valuation(rows,risk["target_share"],observed["gdp_2025_usdm"])
     extra = other_results(read(data/"reserve_accounts.csv"), rows, observed, table1)
-    tests = evidence(data, rows, opening, history, gdp, observed, model.sales)
+    tests = evidence(data, rows, opening, history, gdp, observed, model.sales, local["vix"])
     return rows, dict(evidence=tests, fx=stats, coverage=risk, timing=table2, financing=table3,
                       valuation=financial, other=extra)
 
@@ -132,7 +132,8 @@ def render3(table):
 def write(rows, results, directory):
     import figures
     with (directory/"monthly.csv").open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n")
+        fields = [key for key in rows[0] if key != "sofr"]
+        writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     (directory/"calculations.json").write_text(json.dumps(results,indent=2,allow_nan=False)+"\n")

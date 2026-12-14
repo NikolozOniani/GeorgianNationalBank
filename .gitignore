@@ -7,3 +7,4 @@ reports/nbg_structure.json
 .venv/
 replication/local-results/
 replication/package/results/
+replication/package/local-inputs/
