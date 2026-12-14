@@ -385,11 +385,11 @@ National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).
 
 National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, p. 6, note 8 (“Monetary Gold”), and note 26 (“Related Party Transactions”). Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
 
-National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, rows 8 (exports of goods and services) and 39 (reserve assets). Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
+National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, rows 8 (exports of goods and services) and 39 (reserve assets), and detailed presentation, rows 377–379 (reserve income) and 838 (monetary gold transactions). Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
 
 National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD, US dollar series, January–September 2026 month-end observations. Retrieved November 9, 2026. [Daily exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/official-daily-exchange-rateseng.xlsx).
 
-National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, December 31, 2024, December 31, 2025, and September 30, 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
+National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, month-end reserve assets and monetary gold, December 2024–September 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
 
 National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, November 2015–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
 
@@ -435,3 +435,42 @@ I use the official rate in lari per dollar valid on each month’s last calendar
 I convert month-end gross reserves from thousands to millions of US dollars (National Bank of Georgia 2026d, table OIR). For each quarter through June 2026, I measure the stock change between successive quarter-ends and sum monthly net purchases. In the balance of payments, a positive entry for reserve assets denotes a net acquisition (National Bank of Georgia 2026b, table BOP-6, row 39).
 
 The IMF comparison uses gross reserves. For the baseline payment test in Section 4, I add currency, deposits, and securities at reported values (National Bank of Georgia 2026f, table RT, sec. I.A). A negative balance on other reserve assets reduces this sum. A positive balance adds nothing. The test assumes conversion into the payment currency by the due date.
+
+#### A.2 Stock–flow reconciliation and residual discrepancies
+
+In the first quarter of 2025, the NBG bought USD 101.70 million net in the domestic market while gross reserves fell by USD 137.77 million (Table A1). For quarter $q$, let $M_q$ denote net market purchases, $T_q$ net acquisitions of reserve assets in the balance of payments, and $\Delta R_q$ the change in gross reserves, all in millions of US dollars. I decompose the gap between reserve growth and net purchases as
+
+$$
+\text{(A2)}\qquad
+\Delta R_q-M_q
+=\underbrace{(T_q-M_q)}_{\text{transaction residual}}
++\underbrace{(\Delta R_q-T_q)}_{\text{stock–flow residual}}.
+$$
+
+The first residual includes government flows and any differences in timing or coverage between the two transaction series. The second combines valuation effects, other changes in volume, and revisions. In 2025Q1, the negative transaction residual more than offset both market purchases and the positive stock–flow residual.
+
+**Table A1. Net market purchases and changes in gross reserves, 2025Q1–2026Q3**
+
+| Quarter | Net purchases $M_q$ (USD million) | Reserve transactions $T_q$ (USD million) | Stock change $\Delta R_q$ (USD million) | $T_q-M_q$ (USD million) | $\Delta R_q-T_q$ (USD million) |
+|---|---:|---:|---:|---:|---:|
+| 2025Q1 | 101.70 | −283.46 | −137.77 | −385.16 | 145.70 |
+| 2025Q2 | 777.75 | 272.74 | 377.66 | −505.01 | 104.92 |
+| 2025Q3 | 716.50 | 616.35 | 738.68 | −100.15 | 122.33 |
+| 2025Q4 | 836.55 | 602.14 | 732.15 | −234.41 | 130.01 |
+| 2026Q1 | 499.65 | 147.55 | 157.31 | −352.10 | 9.76 |
+| 2026Q2 | 1,578.73 | 969.33 | 806.31 | −609.40 | −163.01 |
+| 2026Q3 | 1,292.27 | — | 1,044.02 | — | — |
+
+*Notes.* Differences use unrounded amounts. In 2026Q3, reserve growth fell short of net purchases by USD 248.25 million. Dashes mark entries that cannot be determined without that quarter’s balance of payments.
+
+*Sources.* Market purchases come from National Bank of Georgia (2026e, table FEX), reserve transactions from the balance of payments (2026b, table BOP-6, row 39), and stocks from the official reserve assets series (2026d, table OIR).[^quarterly-reserves]
+
+[^quarterly-reserves]: The [quarterly reconciliation](../reports/r1_2026_11_10/reserve_flow_bridge.csv) runs through June 2026. The [monthly stock changes and net purchases](../reports/r1_2026_11_10/monthly_reserve_bridge.csv) extend through September.
+
+For 2025, reserve transactions fell short of market purchases by USD 1,224.73 million. The NBG’s approximate government flows imply a net outflow of USD 1,270.7 million (National Bank of Georgia 2026a, p. 48). The spending figure is too imprecise to establish the sign of the remainder in Table 1. Holding other entries fixed, spending of about USD 1.554 billion would eliminate the USD 46 million remainder and still round to the reported USD 1.6 billion.
+
+The balance of payments separately reports USD 153.30 million of interest on reserve assets as primary income in 2025 (National Bank of Georgia 2026b, detailed presentation, rows 377–379). This portfolio total does not identify earnings on that year’s purchases.
+
+For monetary gold, the balance of payments reports zero net transactions in each quarter of 2025 (National Bank of Georgia 2026b, detailed presentation, row 838). I therefore subtract the rise in the statistical gold stock, USD 403.583 million, from the USD 502.957 million stock–flow residual. The accounts do not identify how much of the remaining USD 99.374 million reflects exchange-rate movements. Using the audited increase instead would raise the remainder by USD 0.402 million because the two sources value the opening stock differently (National Bank of Georgia 2026a, financial statements, note 8, and 2026d, table OIR).
+
+In 2026Q2, net acquisitions of monetary gold totaled USD 100.00 million while the value of the NBG’s gold holdings fell by USD 43.52 million (National Bank of Georgia 2026b, detailed presentation, row 838, and 2026d, table OIR, rows 370 and 373). Gold thus accounted for USD 143.52 million of the USD 163.01 million by which reserve transactions exceeded reserve growth.

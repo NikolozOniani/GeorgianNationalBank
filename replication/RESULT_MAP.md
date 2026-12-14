@@ -55,6 +55,20 @@ The [outline](../manuscript/STRUCTURE.md) assigns the following material to Appe
 | C. Reserve liquidity and financing | Seven three-month IMF principal comparisons, coupon, liquidity thresholds, timing, funding, first-loss discounting and bond pricing | Check any additional [payment horizons or receipt timing](../reports/buffer_validation/README.md) against their own information sets. A principal match leaves the settlement account unknown. |
 | D. Household exposure | Corrected 2024 national and transfer-recipient aggregates, basket saving, conversion loss and offsetting currency share | Trace the [corrected category mapping](../reports/r5_2026_11_13/AUDIT.md) and [survey weights](../reports/r5_2026_11_13/README.md#reproduction). The package starts with weighted means. Any new subgroup estimates or sampling errors need separate checks. |
 
+### Appendix A.2 additions after 1.0.0-rc.2
+
+Reconstruct Table A1 from [monthly net purchases](package/data/intervention.csv), [quarter-end stocks](../data/derived/episode_2026_11_09/reserve_stocks_monthly.csv) and [reserve transactions](../data/derived/episode_2026_11_09/bop_bpm6.csv) in row 39. Check the [six complete quarters](../reports/r1_2026_11_10/reserve_flow_bridge.csv) before rounding. Leave transactions and both residuals missing in 2026Q3. The spending amount that closes Table 1 equals net purchases plus government inflows less reserve transactions.
+
+The [November 9, 2026 source manifest](../data/source_manifest.json) identifies the full `bop_bpm6` workbook. The following cells on `BOP–BPM6` are reported observations in USD million, outside the candidate’s short-form extract.
+
+| Series | Period | Cells | Reported value |
+|---|---|---|---:|
+| Interest on reserve assets | 2025 | EA379 | 153.30183848 |
+| Net monetary gold transactions | 2025Q1–Q4 | DW838:DZ838 | 0 in each quarter |
+| Net monetary gold transactions | 2026Q2 | EC838 | 100.00002818 |
+
+Subtract net monetary gold transactions from the change in the OIR gold stock to obtain gold’s contribution to the stock–flow residual. Keep the [audited and statistical gold values](../reports/r1_2026_11_10/gold_source_concordance.csv) separate.
+
 ## Direct source comparisons
 
 Use the paper’s references for quoted facts. The October sale and March BMatch disclosure come from NBG (2024a, 2025a). The gold attribution and audited interest totals use NBG (2026a, p. 27, financial statements p. 6 and notes 8 and 26). The transferred response uses Adler, Lisack and Mano (2015, table A11, column 4) and the 2024 GDP series from World Bank (2026). Abel et al. (2025, para. 19, figure 13 and paras. 23–29) supply the inflation benchmark and historical interpretation. The adequacy weights and range use IMF (2016, para. 19 and Annex I). The reported optima and spread calibration use Cangul and Abel (2026, paras. 1–4, 12–13 and Annex I). The loss scale uses IMF (2026, table 1) and bond pricing uses Ministry of Finance (2026a, p. 4 and 2026b, cover).
