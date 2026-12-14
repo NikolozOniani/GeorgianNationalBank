@@ -414,3 +414,24 @@ National Statistics Office of Georgia. 2026. “Consumer Price Indices in Georgi
 World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2024 observation. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
 
 World Bank and International Monetary Fund. 2026. *Quarterly External Debt Statistics*. Special Data Dissemination Standard, table 4, Georgia, principal due within one year by sector, 2025Q4. Retrieved November 11, 2026. [Database and table definitions](https://www.worldbank.org/en/programs/debt-statistics/qeds).
+
+### Appendix A. Measurement and the IMF comparison
+
+#### A.1 Data sources, definitions, and measurement conventions
+
+I match the NBG’s US dollar worksheets by calendar month. For February 2025, the worksheet for commercial banks’ purchases lists February 28 and the worksheet for their sales lists February 1 (National Bank of Georgia 2026e, table FEX, row 118). Neither date identifies when a trade occurred or settled.
+
+Let $P_t$ and $S_t$ denote the NBG’s gross purchases and sales outside auctions in month $t$, in millions of US dollars. I obtain the NBG’s net purchases $n_t=P_t-S_t$ by reversing the sign of the banks’ reported net purchases from the NBG outside auctions (National Bank of Georgia 2026e, table FEX, purchase worksheet, column D, rows 117–137). Let $h_t$ denote the smaller of the two gross flows. The pairs consistent with $n_t$ are
+
+$$
+\text{(A1)}\qquad
+P_t=\max\{n_t,0\}+h_t,\qquad S_t=\max\{-n_t,0\}+h_t,\qquad h_t\geq 0.
+$$
+
+The net flow leaves $h_t$ unidentified. For example, the zero net flows in January and February 2025 permit equal positive purchases and sales in either month. The reference simulation sets $h_t=0$ throughout. Table 1, panel A, sums the monthly minima because netting across months would offset the March 2026 sale against purchases in other months.
+
+I use the official rate in lari per dollar valid on each month’s last calendar day, starting December 31, 2024 (National Bank of Georgia 2025b, 2026c, table ExRD). This observed rate serves as a proxy for the undisclosed execution prices.
+
+I convert month-end gross reserves from thousands to millions of US dollars (National Bank of Georgia 2026d, table OIR). For each quarter through June 2026, I measure the stock change between successive quarter-ends and sum monthly net purchases. In the balance of payments, a positive entry for reserve assets denotes a net acquisition (National Bank of Georgia 2026b, table BOP-6, row 39).
+
+The IMF comparison uses gross reserves. For the baseline payment test in Section 4, I add currency, deposits, and securities at reported values (National Bank of Georgia 2026f, table RT, sec. I.A). A negative balance on other reserve assets reduces this sum. A positive balance adds nothing. The test assumes conversion into the payment currency by the due date.
