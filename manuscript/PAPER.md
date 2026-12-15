@@ -232,7 +232,7 @@ Both ratios fall below the IMF’s indicative precautionary range of 100–150 p
 
 At an assumed 10 percent probability of a sudden stop in foreign financing, Cangul and Abel (2026, paras. 3–4, 12–13) obtain an optimum near 130 percent of ARA by weighing consumption insurance against the cost of reserves. Their extended model gives 145–150 percent after allowing for lower sovereign borrowing costs, smaller crisis losses through lower private dollarization, and liquidity for intervention. The authors treat the intervention allowance of up to 10 percent of ARA as an upper bound because the same shocks can also trigger reserve use in a crisis.
 
-I checked the spread, dollarization, and crisis-loss equations in Annex I. The available information on the Georgian calibration, the bounds on reserve holdings, and the adjustment for overlapping shocks is insufficient to reproduce the combined welfare optimum.[^ara-model]
+Appendix A.4 checks the spread, dollarization, and crisis-loss equations in Annex I. The available information on the Georgian calibration, the bounds on reserve holdings, and the adjustment for overlapping shocks is insufficient to reproduce the combined welfare optimum.[^ara-model]
 
 [^ara-components]: The export and money series come from National Bank of Georgia (2026b, table BOP-6, row 8, and 2026h, table M2.1). I measure short-term debt by scheduled external principal excluding intercompany debt (World Bank and International Monetary Fund 2026, table 4) and subtract that amount from portfolio and other investment liabilities to avoid double counting (National Bank of Georgia 2026i, table IIP-6). Cangul and Abel (2026, para. 1) report 100 percent coverage at end-2025. Exact reconciliation requires their component vintages and adjustments. [Reconstructed components](../reports/r2_2026_11_11/ara_components.csv) · [Published ratios by source and vintage](../reports/r2_2026_11_11/ara_vintage_concordance.csv)
 
@@ -514,3 +514,54 @@ The April 2026 IMF DataMapper figure of 94.85 percent lies between the two recon
 The treatment of banks’ own liquidity can move coverage across 100 percent. At end-2025, banks held USD 2,499.01 million in short-term external assets comprising currency, deposits, and debt securities, against USD 3,875.57 million in short-term external deposit liabilities (National Bank of Georgia 2026i, table IIP-6, rows 48, 80, and 261). In a sensitivity test, I deduct the amount banks can use to meet these liabilities from the exposure weighted at 30 percent and leave the other components unchanged. At the same level of gross reserves, M3 coverage would rise to 95.98 percent if banks could use half those assets and to 101.93 percent if they could use all of them.[^ara-banks]
 
 [^ara-banks]: The [published ratios](../reports/r2_2026_11_11/ara_vintage_concordance.csv) do not establish whether either institution applied the adjustment in this [sensitivity calculation](../reports/r2_2026_11_11/bank_buffer_sensitivity.csv).
+
+#### A.4 Checks on the published reserve optimization equations
+
+At a 10 percent probability of a sudden stop, Cangul and Abel (2026, paras. 3 and 13) report optimal reserves of about 130 percent of ARA in the baseline model and 145–150 percent in the extended model. I normalize output to one and express rates as fractions.
+
+*Baseline.* I measure reserves $x$, private external debt $b$, and the crisis loss before reserve use $g$ as shares of GDP. Let $\pi$ denote the crisis probability, $\tau$ the term premium on debt issued to finance reserves, and $\sigma$ the coefficient of relative risk aversion. Using the price factor in footnote 2, I interpret the baseline reserve ratio $x_0$ in Cangul and Abel (2026, para. 3) as
+
+$$
+\text{(A4)}\qquad
+x_0=b+g-1+\left[1+\frac{\tau}{\pi(1-\tau-\pi)}\right]^{-1/\sigma}.
+$$
+
+The baseline reserve ratio rises one for one with private external debt. The principal schedule in Table A2 cannot substitute for $b$ because it includes public debt and covers only the next twelve months. Reproducing the baseline requires the authors’ joint calibration of $b$, $g$, $\tau$, and $\sigma$ and the ARA denominator used to convert $x_0$ into coverage.
+
+*Borrowing costs.* Write the sovereign spread as $s(x)=s_0-k\ln(1+x)$, where $s_0$ is the spread at zero reserves. Consistent with the authors’ numerical example, I express the coefficient of 5.75 percentage points as $k=0.0575$ (Cangul and Abel 2026, Annex I, pp. 10–11 and n. 1). An increase in reserves from 10 to 20 percent of GDP then lowers the model spread by $575\ln(1.20/1.10)\simeq 50.03$ basis points. The bond calculation in Section 5.5 uses this slope.
+
+In the borrowing cost model (Cangul and Abel 2026, Annex I, p. 10), the crisis loss is fixed. Consumption is $c_N=1-xs(x)$ in normal times and $c_C=1-g+x$ in a crisis. With positive consumption in both states and marginal utility $u'(c)=c^{-\sigma}$, differentiating expected utility $(1-\pi)u(c_N)+\pi u(c_C)$ gives the interior condition
+
+$$
+\text{(A5)}\qquad
+\frac{\pi}{1-\pi}\left(\frac{c_N}{c_C}\right)^\sigma
+=s(x)-\frac{kx}{1+x}.
+$$
+
+The last term captures the reduction in the cost of financing existing reserves. If reserves are unbounded and the spread has no floor, $s(x)$ eventually becomes negative and consumption grows without bound in both states. The objective then has no finite maximizer. The bounds used in the numerical exercise are unknown.
+
+*The numerical condition.* Cangul and Abel (2026, Annex I, p. 11) use $m/x$ in place of the marginal utility ratio in (A5), where $m$ is a fixed consumption loss relative to GDP. They also introduce a constant $\rho$ in marginal cost. For $x>0$, the cost intercept required to solve that equation is
+
+$$
+\text{(A6)}\qquad
+\rho+s_0=H(x)\equiv\frac{\pi m}{(1-\pi)x}
++k\left[\ln(1+x)+\frac{x}{1+x}\right].
+$$
+
+The substitution changes the marginal benefit of reserves. As $x$ approaches zero, $m/x$ diverges for $m>0$, while the marginal utility ratio stays finite for $g<1$. For illustration, I hold the consumption loss at 10 percent of GDP ($m=0.10$) and set $\pi=0.10$. The minimum of $H$ is 635.52 basis points at reserves of 39.66 percent of GDP.[^ara-minimum] Equation (A6) has no positive solution below this cost intercept, one at the threshold, and two above it. Solving (A6) alone cannot establish a welfare maximum.
+
+[^ara-minimum]: For $x>0$, $x^2H'(x)=kx^2(2+x)/(1+x)^2-\pi m/(1-\pi)$ increases strictly from a negative value to infinity. Hence $H$ has a unique minimum. Equation (A6) gives $H(x)\to\infty$ both as $x\downarrow 0$ and as $x\to\infty$.
+
+*Dollarization.* Cangul and Abel (2026, Annex I, p. 12) specify the private dollarization share $d(x)$ and the crisis loss relative to GDP $\ell(x)$ as
+
+$$
+\text{(A7)}\qquad
+d(x)=0.60-0.10\ln(1+x),\qquad
+\ell(x)=0.10[1+0.50d(x)].
+$$
+
+In this model, higher reserves reduce the crisis loss through lower dollarization. Dividing the end-2025 reserves in Appendix A.3 by nominal GDP of USD 38.1 billion (International Monetary Fund 2026b, table 1) gives $x=0.1617$ after rounding. Using the unrounded ratio, I obtain implied private dollarization of 58.50 percent and a crisis loss of 12.93 percent of GDP.
+
+Since $\ell'(x)=-0.005/(1+x)$, the marginal reduction in expected losses would offset a normal-state carrying rate of $-\pi\ell'(x)/(1-\pi)$ over the same horizon. At $\pi=0.10$ this benefit alone amounts to 4.78 basis points. The combined condition adds this positive term to marginal cost, although the authors describe a cost reduction (Cangul and Abel 2026, Annex I, p. 12). I cannot determine which sign the authors used in their calculations.
+
+*Combined optimum.* The authors compare reserve drawdowns with and without intervention in 10,000 simulations over twenty years (Cangul and Abel 2026, paras. 10–13). Shocks that prompt intervention may also trigger crisis withdrawals. Reproducing the combined range requires the implemented objective and bounds, the simulated drawdowns, and the treatment of overlapping shocks. I could not independently reproduce the baseline or the extended optimum.
