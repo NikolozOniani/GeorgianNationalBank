@@ -281,7 +281,7 @@ Paying the policy rate on half the outstanding lari principal and zero on the re
 
 Annual crisis risk, conditional on no earlier crisis, is assumed to be 10 percent under suspension in panel B and under the proportional USD 5 billion policy in panel C. The insurance benefit equals the reduction in expected discounted loss, assuming the first crisis between October 2026 and September 2031 costs USD 3.81 billion. Panel B assumes an alternative annual return one percentage point above the reserve yield, implying a cost of GEL 644.18 million from acquisition through September 2031. Panel C varies this spread. Both panels report present values in December 2024 lari under the central calibration with a 3 percent real discount rate. Calculations use unrounded inputs.
 
-*Sources.* The National Bank of Georgia reports market transactions (2026e, table FEX), exchange rates (2025b and 2026c, table ExRD), and policy rates (2026j). The Federal Reserve Bank of New York (2026) supplies the dollar reference rate. Panels B and C use the consumer price series of the National Statistics Office of Georgia (2026) and the 2025 GDP benchmark from the International Monetary Fund (2026, table 1). [Monthly balances and interest](../reports/r7_synthesis/monthly_accounts.csv) · [Funding and revaluation calculations](../reports/r7_synthesis/funding_accounts.csv) · [Insurance benefits and break-even calculations](../reports/r7_synthesis/resource_frontier.csv) · [Break-even calculations by reserve policy](../reports/r7_frontier/insurance_hurdles.csv)
+*Sources.* The National Bank of Georgia reports market transactions (2026e, table FEX), exchange rates (2025b and 2026c, table ExRD), and policy rates (2026j). The Federal Reserve Bank of New York (2026) supplies the dollar reference rate. Panels B and C use the consumer price series of the National Statistics Office of Georgia (2026) and the 2025 GDP benchmark from the International Monetary Fund (2026b, table 1). [Monthly balances and interest](../reports/r7_synthesis/monthly_accounts.csv) · [Funding and revaluation calculations](../reports/r7_synthesis/funding_accounts.csv) · [Insurance benefits and break-even calculations](../reports/r7_synthesis/resource_frontier.csv) · [Break-even calculations by reserve policy](../reports/r7_frontier/insurance_hurdles.csv)
 
 Auction terms imply GEL 11.52 million in accrued interest on all listed NBG certificates of deposit over the episode (National Bank of Georgia 2026k, table CDA). Banks could also hold the lari in settlement balances or borrow less from the NBG, reducing its refinancing income. The marginal funding mix remains unknown.
 
@@ -295,7 +295,7 @@ Suppose Georgia could have invested the dollars abroad as the NBG acquired them,
 
 I convert dollar flows to lari at the simulated exchange rate under suspension and deflate them by the consumer price index under that policy. I use the September 2026 exchange rate and price level for subsequent flows. At an assumed annual real discount rate of 3 percent, the central calibration gives a total opportunity cost of GEL 644.2 million in December 2024 purchasing power. Of that amount, GEL 82.4 million accrues from January 2025 through September 2026 and GEL 561.8 million over the following five years.[^national-cost]
 
-I assume the first crisis would cost Georgia USD 3.81 billion in September 2026 dollars. This amount equals 10 percent of the USD 38.1 billion reported for Georgia’s 2025 nominal GDP (International Monetary Fund 2026, table 1). If $p$ is a policy’s constant annual crisis probability conditional on no earlier crisis, the first crisis occurs in year $j$ with probability $p(1-p)^{j-1}$. I count the loss once, at the end of that year. The insurance benefit of higher reserves is the reduction in expected discounted loss over the five years.
+I assume the first crisis would cost Georgia USD 3.81 billion in September 2026 dollars. This amount equals 10 percent of the USD 38.1 billion reported for Georgia’s 2025 nominal GDP (International Monetary Fund 2026b, table 1). If $p$ is a policy’s constant annual crisis probability conditional on no earlier crisis, the first crisis occurs in year $j$ with probability $p(1-p)^{j-1}$. I count the loss once, at the end of that year. The insurance benefit of higher reserves is the reduction in expected discounted loss over the five years.
 
 Section 4 identifies payments that additional reserves could cover during acquisition. The reference case assigns zero additional crisis benefit to that period and zero residual resource gain to higher holdings after September 2031.
 
@@ -365,7 +365,9 @@ Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data
 
 International Monetary Fund. 2016. *Guidance Note on the Assessment of Reserve Adequacy and Related Considerations*. IMF Policy Paper, para. 19 and Annex I. Accessed December 9, 2026. [Guidance note](https://www.imf.org/external/np/pp/eng/2016/060316.pdf#page=14).
 
-International Monetary Fund. 2026. *Georgia: 2026 Article IV Consultation—Press Release; Staff Report; and Statement by the Executive Director for Georgia*. IMF Country Report 26/133, table 1, p. 24. [DOI](https://doi.org/10.5089/9798229048385.002) · [Staff report, table 1](https://www.imf.org/-/media/files/publications/cr/2026/english/1geoea2026001.pdf#page=28).
+International Monetary Fund. 2026a. *Assessing Reserve Adequacy*. IMF DataMapper, April 2026 edition, Georgia, reserves relative to the ARA metric, series Reserves_ARA, 2025 observation. Retrieved November 9, 2026. [DataMapper](https://www.imf.org/external/datamapper/datasets/ARA) · [Dated extract](../data/derived/episode_2026_11_09/imf_ara_published.csv).
+
+International Monetary Fund. 2026b. *Georgia: 2026 Article IV Consultation—Press Release; Staff Report; and Statement by the Executive Director for Georgia*. IMF Country Report 26/133, table 1, p. 24. [DOI](https://doi.org/10.5089/9798229048385.002) · [Staff report, table 1](https://www.imf.org/-/media/files/publications/cr/2026/english/1geoea2026001.pdf#page=28).
 
 International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
 
@@ -399,7 +401,7 @@ National Bank of Georgia. 2026g. “Foreign Trade by Countries.” Table FTC, to
 
 National Bank of Georgia. 2026h. “Money Aggregates and Monetary Ratios.” Table M2.1, Monetary Ratios worksheet, row 366, December 31, 2025. Retrieved November 9, 2026. [Monetary aggregates workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/monetary_statistics/eng/money-aggregates-and-monetary-ratioseng.xlsx).
 
-National Bank of Georgia. 2026i. “International Investment Position (BPM-6).” Table IIP-6, portfolio and other investment liabilities, rows 211 and 254, December 31, 2025. Retrieved November 9, 2026. [Investment position workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/iip-bpm6-eng.xlsx).
+National Bank of Georgia. 2026i. “International Investment Position (BPM-6).” Table IIP-6, portfolio and other investment liabilities (rows 211 and 254) and banks’ short-term external assets and liabilities (rows 48, 80, and 261), December 31, 2025. Retrieved November 9, 2026. [Investment position workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/iip-bpm6-eng.xlsx).
 
 National Bank of Georgia. 2026j. “Monetary Policy Rate and Committee Decisions.” Rate in force at each month-end, January 2025–September 2026. November 2026 data vintage. Committee decisions accessed December 10, 2026. [Committee decisions](https://nbg.gov.ge/en/monetary-policy/committee-decisions) · [Dated policy-rate observations](../archive/legacy/reports/nbg_policy_decisions_2008_onward.csv).
 
@@ -413,7 +415,7 @@ National Statistics Office of Georgia. 2026. “Consumer Price Indices in Georgi
 
 World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2024 observation. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
 
-World Bank and International Monetary Fund. 2026. *Quarterly External Debt Statistics*. Special Data Dissemination Standard, table 4, Georgia, principal due within one year by sector, 2025Q4. Retrieved November 11, 2026. [Database and table definitions](https://www.worldbank.org/en/programs/debt-statistics/qeds).
+World Bank and International Monetary Fund. 2026. *Quarterly External Debt Statistics*. Special Data Dissemination Standard, Georgia, 2025Q4. Table 4, principal due within one year by sector, and supplementary short-term remaining maturity series DT.DOR.DSTC.CD.RM.AR.US. Retrieved November 11, 2026. [Database and table definitions](https://www.worldbank.org/en/programs/debt-statistics/qeds).
 
 ### Appendix A. Measurement and the IMF comparison
 
@@ -474,3 +476,41 @@ The balance of payments separately reports USD 153.30 million of interest on res
 For monetary gold, the balance of payments reports zero net transactions in each quarter of 2025 (National Bank of Georgia 2026b, detailed presentation, row 838). I therefore subtract the rise in the statistical gold stock, USD 403.583 million, from the USD 502.957 million stock–flow residual. The accounts do not identify how much of the remaining USD 99.374 million reflects exchange-rate movements. Using the audited increase instead would raise the remainder by USD 0.402 million because the two sources value the opening stock differently (National Bank of Georgia 2026a, financial statements, note 8, and 2026d, table OIR).
 
 In 2026Q2, net acquisitions of monetary gold totaled USD 100.00 million while the value of the NBG’s gold holdings fell by USD 43.52 million (National Bank of Georgia 2026b, detailed presentation, row 838, and 2026d, table OIR, rows 370 and 373). Gold thus accounted for USD 143.52 million of the USD 163.01 million by which reserve transactions exceeded reserve growth.
+
+#### A.3 Reconstruction of the IMF reserve-adequacy denominators
+
+The two reconstructions in Table A2 differ only in the definition of broad money. Let $X$ denote exports of goods and services during 2025, $B$ broad money, $L$ portfolio and other investment liabilities, and $D$ principal due within one year on those liabilities. I measure stocks at December 31, 2025, and express all amounts in millions of US dollars. I apply the IMF’s weights for floating exchange rates (International Monetary Fund 2016, para. 19) to obtain the denominator
+
+$$
+\text{(A3)}\qquad
+A(B)=0.05X+0.05B+0.30D+0.15(L-D).
+$$
+
+Subtracting $D$ from $L$ prevents the same principal from receiving both weights. At fixed $L$, moving USD 100 million of principal inside the one-year horizon raises the denominator by USD 15 million.
+
+I use scheduled principal payments to approximate short-term debt by remaining maturity. For 2025Q4, the supplementary maturity series records zero for Georgia, while the sector schedules sum to USD 7,811.56 million, matching the published total due within a year (World Bank and International Monetary Fund 2026, table 4 and supplementary series). Excluding USD 375.15 million of intercompany lending classified as direct investment leaves USD 7,436.41 million in $D$. Portfolio liabilities were USD 2,968.74 million and other investment liabilities USD 21,675.29 million (National Bank of Georgia 2026i, table IIP-6, rows 211 and 254). The 15 percent weight therefore applies to USD 17,207.62 million.
+
+**Table A2. Contributions to Georgia’s reserve-adequacy denominator at end-2025**
+
+| Component | Amount (USD million) | Weight (%) | With M2 (USD million) | With M3 (USD million) |
+|---|---:|---:|---:|---:|
+| Annual exports | 18,204.47 | 5 | 910.22 | 910.22 |
+| Lari broad money (M2) | 12,950.17 | 5 | 647.51 | — |
+| Broad money including foreign-currency deposits (M3) | 21,401.89 | 5 | — | 1,070.09 |
+| Principal due within one year | 7,436.41 | 30 | 2,230.92 | 2,230.92 |
+| Remaining liabilities | 17,207.62 | 15 | 2,581.14 | 2,581.14 |
+| **Denominator** | | | **6,369.80** | **6,792.38** |
+
+*Notes.* A dash marks the excluded monetary aggregate. I convert M2 (GEL 34,902.00 million) and M3 (GEL 57,680.22 million) at the closing rate of 2.6951 lari per dollar. Totals and differences use unrounded inputs.
+
+*Sources.* Exports come from National Bank of Georgia (2026b, table BOP-6, row 8), monetary aggregates from its monetary statistics (2026h, table M2.1, row 366), and the exchange rate from its daily series (2025b, table ExRD). I combine the NBG’s international investment position (2026i, table IIP-6) with the debt schedule from the World Bank and International Monetary Fund (2026, table 4).[^ara-schedule]
+
+[^ara-schedule]: The [sector schedules](../reports/r2_2026_11_11/one_year_principal.csv) and [weighted components](../reports/r2_2026_11_11/ara_components.csv) give the inputs to Table A2.
+
+Dividing gross reserves of USD 6,159.28 million (National Bank of Georgia 2026d, table OIR) by $A(B)$ gives coverage of 96.70 percent with M2 and 90.68 percent with M3. Including foreign-currency deposits raises the denominator by USD 422.59 million and lowers coverage by 6.02 percentage points.
+
+The April 2026 IMF DataMapper figure of 94.85 percent lies between the two reconstructions (International Monetary Fund 2026a). The IMF staff report gives 100 percent (International Monetary Fund 2026b, table 1), and the NBG reports 104.8 percent (National Bank of Georgia 2026a, p. 47). Holding gross reserves fixed, the latter two ratios imply denominators about USD 211 million and USD 493 million below the M2 denominator, respectively. The choice between M2 and M3 alone cannot account for either figure.
+
+The treatment of banks’ own liquidity can move coverage across 100 percent. At end-2025, banks held USD 2,499.01 million in short-term external assets comprising currency, deposits, and debt securities, against USD 3,875.57 million in short-term external deposit liabilities (National Bank of Georgia 2026i, table IIP-6, rows 48, 80, and 261). In a sensitivity test, I deduct the amount banks can use to meet these liabilities from the exposure weighted at 30 percent and leave the other components unchanged. At the same level of gross reserves, M3 coverage would rise to 95.98 percent if banks could use half those assets and to 101.93 percent if they could use all of them.[^ara-banks]
+
+[^ara-banks]: The [published ratios](../reports/r2_2026_11_11/ara_vintage_concordance.csv) do not establish whether either institution applied the adjustment in this [sensitivity calculation](../reports/r2_2026_11_11/bank_buffer_sensitivity.csv).
