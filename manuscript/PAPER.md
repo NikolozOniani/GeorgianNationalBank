@@ -88,7 +88,7 @@ To construct intermediate policies, I retain a fixed share of each month’s min
 
 #### 3.1 What Georgian intervention data identify
 
-A private inflow of dollars can strengthen the lari and induce the NBG to buy dollars. Purchases can therefore coincide with appreciation even when they slow it. I compare historical purchase auctions with earlier non-auction dates in the same year, matched on weekday and on the preceding seven- and 28-day exchange-rate changes. Across 155 matched pairs, the official GEL-per-dollar rate had already fallen by an average of 0.59 log percentage points in the week before the purchase, compared with 0.28 before the comparison date. In the following week, the lari appreciated 0.16 log points less after purchases than after comparison dates. That difference reverses sign among the 26 pairs with no further auction in either week.
+A private inflow of dollars can strengthen the lari and induce the NBG to buy dollars. Purchases can therefore coincide with appreciation even when they slow it. I compare historical purchase auctions with earlier non-auction dates in the same year, matched on weekday and on the preceding seven- and 28-day exchange-rate changes. Across 155 matched pairs, the official GEL-per-dollar rate had already fallen by an average of 0.59 log percentage points in the week before the purchase, compared with 0.28 before the comparison date. In the following week, the lari appreciated 0.16 log points less after purchases than after comparison dates. That difference reverses sign among the 26 pairs with no further auction in either week (Appendix B.1).
 
 In monthly regressions, I allow separate slopes for net buying and net selling and control for the previous month’s exchange-rate change and net intervention. Across 108 months from January 2016 through December 2024, an additional USD 100 million of net buying was associated with a fall of 0.59 log percentage points in GEL per dollar in the purchase month (standard error 0.52). For the cumulative change over the purchase month and the following twelve months, the coefficient is −1.43 (2.05) in the full sample and +1.97 (2.49) when the sample starts in January 2020. The standard errors allow for serial correlation. Both samples leave private order flow at the time of intervention unobserved. In eight of the 21 episode months, net purchases also exceeded the historical sample maximum of USD 322.4 million.[^georgian-estimates]
 
@@ -565,3 +565,44 @@ In this model, higher reserves reduce the crisis loss through lower dollarizatio
 Since $\ell'(x)=-0.005/(1+x)$, the marginal reduction in expected losses would offset a normal-state carrying rate of $-\pi\ell'(x)/(1-\pi)$ over the same horizon. At $\pi=0.10$ this benefit alone amounts to 4.78 basis points. The combined condition adds this positive term to marginal cost, although the authors describe a cost reduction (Cangul and Abel 2026, Annex I, p. 12). I cannot determine which sign the authors used in their calculations.
 
 *Combined optimum.* The authors compare reserve drawdowns with and without intervention in 10,000 simulations over twenty years (Cangul and Abel 2026, paras. 10–13). Shocks that prompt intervention may also trigger crisis withdrawals. Reproducing the combined range requires the implemented objective and bounds, the simulated drawdowns, and the treatment of overlapping shocks. I could not independently reproduce the baseline or the extended optimum.
+
+### Appendix B. Exchange-rate and monetary transmission
+
+#### B.1 Auction selection and matching
+
+From March 2009 through October 2024, the NBG bought dollars at 159 auctions and sold them at 187. Only four purchase auctions took place after 2019, all in 2022 (National Bank of Georgia 2024b, table FXA). I exclude all dates with a listed cash auction from the comparison group. The NBG may still have traded outside auctions on comparison dates.
+
+Let $E_t$ denote the official rate in lari per dollar valid on calendar day $t$, including rates carried forward over nontrading days. For each purchase date $t$ and horizon $h$ in calendar days, I consider comparison dates $c$ on the same weekday in the same year, 14–91 days earlier, with $c+h<t$. For each date $s$, I calculate $100\ln(E_s/E_{s-j})$ for $j=7,28$. I choose the comparison date that minimizes the Euclidean distance between these two returns at $t$ and their counterparts at $c$. I break ties in favor of the more recent date and allow reuse. The return gap for each pair, in log percentage points, is
+
+$$
+\text{(B1)}\qquad
+g_h(t,c)=100\ln\!\left(\frac{E_{t+h}}{E_t}\right)
+-100\ln\!\left(\frac{E_{c+h}}{E_c}\right).
+$$
+
+A positive gap means the lari depreciated more or appreciated less after the purchase. Over seven days, the lari price of a dollar fell by an average of 0.029 log percentage points after purchases and 0.189 after comparison dates, giving a gap of 0.160 (Table B1).
+
+**Table B1. Matched exchange-rate changes following NBG purchase auctions, 2009–24**
+
+| Horizon (days) | Pairs | Mean distance (log pp) | Mean gap (log pp) | Median gap (log pp) | Pairs without another auction | Mean gap in subset (log pp) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 155 | 0.876 | −0.010 | 0.041 | 131 | 0.002 |
+| 7 | 155 | 0.876 | 0.160 | 0.089 | 26 | −0.128 |
+| 28 | 150 | 1.114 | 0.754 | 0.340 | 8 | 2.937 |
+| 84 | 121 | 2.384 | 3.432 | 2.424 | 0 | — |
+
+*Notes.* Each pair receives equal weight. The last two columns exclude pairs with a purchase or sale auction in $(t,t+h]$ or $(c,c+h]$. A dash indicates an empty sample. Log pp denotes log percentage points.
+
+*Sources.* I match dated auction results (National Bank of Georgia 2024b, table FXA) to daily official rates (2025b, table ExRD).[^auction-matches]
+
+[^auction-matches]: The [pair records](../reports/r3_fx_response/auction_pairs.csv) include unmatched purchases. The 155 seven-day pairs use 136 distinct comparison dates. The [summary statistics](../reports/r3_fx_response/auction_comparison.csv) also report results separately for 2009–19 and 2020–24.
+
+Excluding later auctions reverses the sign of the seven-day gap and more than doubles the difference in prior appreciation. Across all 155 pairs, the lari appreciated 0.314 log percentage points more in the week before purchases than in the corresponding comparison weeks. The difference widens to 0.802 points among the 26 retained pairs. The exclusion conditions on subsequent policy decisions that may themselves respond to exchange-rate pressure.
+
+Under the NBG’s published convention, the official rate takes effect the day after calculation (National Bank of Georgia n.d.). An auction on the final day thus occurs after the NBG has set that day’s rate. If I exclude pairs only for auctions on days 1–6 of either week, 39 pairs remain and the mean gap is −0.024 log percentage points.
+
+In 68 of the original 155 pairs, the comparison return overlaps the 28-day history used to select the match. I repeat the matching with the comparison week ending by the start of that history ($c+7\leq t-28$). With no restriction on later auctions, the mean gap falls to 0.078 log percentage points across 150 pairs.[^auction-timing]
+
+[^auction-timing]: I added the two [timing checks](../reports/r3_fx_response/audit_diagnostics.json) after estimation. The [original design](../research/R3_FX_RESPONSE_DESIGN.md) also compares returns from day −28 to day −7. Each such return is the difference between the two matching variables, so this comparison supplies no independent test of parallel trends.
+
+At 84 days, only a comparison date exactly 91 days before the purchase can qualify. Every pair includes another auction. The larger mean gap at this horizon therefore cannot establish how long a purchase effect lasts. The comparison leaves private order flow unobserved and gives each purchase the same weight regardless of size. It cannot identify the exchange-rate response per dollar purchased outside auctions in 2025–26.
