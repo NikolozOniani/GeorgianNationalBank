@@ -92,7 +92,7 @@ A private inflow of dollars can strengthen the lari and induce the NBG to buy do
 
 In monthly regressions, I allow separate slopes for net buying and net selling and control for the previous month’s exchange-rate change and net intervention. Across 108 months from January 2016 through December 2024, an additional USD 100 million of net buying was associated with a fall of 0.59 log percentage points in GEL per dollar in the purchase month (standard error 0.52). For the cumulative change over the purchase month and the following twelve months, the coefficient is −1.43 (2.05) in the full sample and +1.97 (2.49) when the sample starts in January 2020. The standard errors allow for serial correlation (Appendix B.2). Both samples leave private order flow at the time of intervention unobserved. In eight of the 21 episode months, net purchases also exceeded the historical sample maximum of USD 322.4 million.[^georgian-estimates]
 
-An earlier model combined a calibrated exchange-rate response with interest-rate and intervention rules fitted to Georgian data. Before fitting those rules, I required at least 90 percent of six-month block resamples to yield stable dynamics and nonnegative reserves excluding gold and special drawing rights. Only 149 of 199 refits met both conditions (74.9 percent). Forty-two were unstable and eight others violated the reserve constraint. I therefore rejected the model’s simulated September 2026 rate of 1.8503 GEL per dollar under suspension.[^georgian-validation] I chose the calibrations in Section 3.2 after examining these results. The Georgian evidence leaves the sign, magnitude, and persistence of the causal response to the 2025–26 purchases unidentified.
+An earlier model combined a calibrated exchange-rate response with interest-rate and intervention rules fitted to Georgian data. Before fitting those rules, I required at least 90 percent of six-month block resamples to yield stable dynamics and nonnegative reserves excluding gold and special drawing rights. Only 149 of 199 refits met both conditions (74.9 percent). Forty-two were unstable and eight others violated the reserve constraint. I therefore rejected the model’s simulated September 2026 rate of 1.8503 GEL per dollar under suspension (Appendix B.3).[^georgian-validation] I chose the calibrations in Section 3.2 after examining these results. The Georgian evidence leaves the sign, magnitude, and persistence of the causal response to the 2025–26 purchases unidentified.
 
 [^georgian-estimates]: The calculations use NBG auction dates and amounts (National Bank of Georgia 2024b, table FXA), daily official exchange rates (2025b, table ExRD), and monthly market transactions (2026e, table FEX). The [matched auction returns](../reports/r3_fx_response/auction_comparison.csv) and [monthly regression estimates](../reports/r3_fx_response/monthly_projections.csv) give the results by horizon and sample.
 
@@ -383,6 +383,8 @@ Ministry of Finance of Georgia. 2026a. *Monthly Debt Report*. February, p. 4, �
 
 Ministry of Finance of Georgia. 2026b. *U.S.$500,000,000 5.125% Notes due 2031*. Offering circular, January 26, cover. Retrieved November 15, 2026. [Offering circular](https://mof.ge/files/download/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%20%E1%83%94%E1%83%95%E1%83%A0%E1%83%9D%E1%83%9D%E1%83%91%E1%83%9A%E1%83%98%E1%83%92%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%20%20%20%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%95%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%9E%E1%83%98%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98.pdf/484a187c-7dd5-4b50-b8fe-f33940dc7ca1#page=2).
 
+National Bank of Georgia. 2018–24. *Monetary Policy Report*. Quarterly issues, February 2018–October 2024. Retrieved November 18, 2026. [Report archive](https://nbg.gov.ge/en/publications/monetary-policy-reports) · [Issue dates and page references](../data/r3_rate_sources.json).
+
 National Bank of Georgia. 2024a. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
 
 National Bank of Georgia. 2024b. “Foreign Exchange Auctions.” Table FXA, dated auction results, March 2009–October 2024. Retrieved November 9, 2026. [Auction workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-auctionseng.xlsx).
@@ -409,7 +411,7 @@ National Bank of Georgia. 2026h. “Money Aggregates and Monetary Ratios.” Tab
 
 National Bank of Georgia. 2026i. “International Investment Position (BPM-6).” Table IIP-6, portfolio and other investment liabilities (rows 211 and 254) and banks’ short-term external assets and liabilities (rows 48, 80, and 261), December 31, 2025. Retrieved November 9, 2026. [Investment position workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/iip-bpm6-eng.xlsx).
 
-National Bank of Georgia. 2026j. “Monetary Policy Rate and Committee Decisions.” Rate in force at each month-end, January 2025–September 2026. November 2026 data vintage. Committee decisions accessed December 10, 2026. [Committee decisions](https://nbg.gov.ge/en/monetary-policy/committee-decisions) · [Dated policy-rate observations](../archive/legacy/reports/nbg_policy_decisions_2008_onward.csv).
+National Bank of Georgia. 2026j. “Monetary Policy Rate and Committee Decisions.” Decisions from January 2018 through September 2026 and rates in force at month-end from January 2020. November 2026 data vintage. Committee decisions accessed December 10, 2026. [Committee decisions](https://nbg.gov.ge/en/monetary-policy/committee-decisions) · [Dated policy-rate observations](../archive/legacy/reports/nbg_policy_decisions_2008_onward.csv).
 
 National Bank of Georgia. 2026k. “Auctions of Certificates of Deposit.” Table CDA, issue and maturity dates, settlement amounts, and face values for issues outstanding during January 2025–September 2026. Retrieved November 9, 2026. [Auction workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/financial_markets/eng/cd-auctionseng.xlsx) · [Monthly interest on listed certificates](../reports/r4_2026_11_12/monthly_exposures.csv).
 
@@ -419,7 +421,7 @@ National Statistics Office of Georgia. 2025. “Household Incomes and Expenditur
 
 National Statistics Office of Georgia. 2026. “Consumer Price Indices in Georgia (Previous Month = 100).” Georgia worksheet, national all-items and category series, October 2026 vintage. Series page accessed December 6, 2026. [Consumer price series](https://www.geostat.ge/en/modules/categories/26/cpi-inflation) · [Monthly all-items observations used in the paper](../data/derived/r3_policy_feedback/episode_headline_relatives.csv).
 
-World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2024 observation. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
+World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2020–24 observations. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
 
 World Bank and International Monetary Fund. 2026. *Quarterly External Debt Statistics*. Special Data Dissemination Standard, Georgia, 2025Q4. Table 4, principal due within one year by sector, and supplementary short-term remaining maturity series DT.DOR.DSTC.CD.RM.AR.US. Retrieved November 11, 2026. [Database and table definitions](https://www.worldbank.org/en/programs/debt-statistics/qeds).
 
@@ -653,3 +655,54 @@ To assess sensitivity to unobserved flows at $h=0$, I follow Cinelli and Hazlett
 [^monthly-selection]: I residualize net buying on all other regressors and the exchange-rate change on all regressors, including net buying.
 
 At $h=18$, the coefficient with global controls is 4.26, compared with −2.16 in the full sample. Only 17 of the 41 months in the shorter sample recorded net buying. I omit each calendar year from 2020 through 2023 in turn, dropping observations by the year of $t$ and keeping the original return windows. The [four estimates](../reports/r3_fx_response/audit_diagnostics.json) range from 2.24 to 4.81. The returns overlap and include subsequent interventions. Neither the sign nor the persistence of the causal response follows from these estimates.
+
+#### B.3 Model validation and rejected specifications
+
+Models with opposite assumptions about the effect of purchases passed the same prediction test. The primary model failed a separate stability test. I set the [criteria](../research/R3_REOPEN_DESIGN_2026_11_16.md) after examining historical outcomes but before fitting this model.
+
+*Joint model.* Let $i_t$ denote the month-end policy rate in percent and $f_t$ net purchases as a percentage of annual dollar GDP, with the denominator fixed at its 2024 value from 2025 onward (World Bank 2026). Let $z_t$ contain a constant and the global controls in Appendix B.2. Using the scaled log exchange rate $e_t$ defined there, set $x_t=(z_t',i_{t-1},\Delta e_{t-1},f_{t-1})'$ and $w_t=(z_t',i_t,i_{t-1})'$. With innovations denoted by $u_t^i$, $u_t^e$, and $u_t^f$, the unrestricted system is
+
+$$
+\text{(B3)}\qquad
+\begin{aligned}
+i_t &= a'x_t+u_t^i,\\
+e_t &= \rho e_{t-1}+\sum_{j=0}^{3} b_j f_{t-j}+c'w_t+u_t^e,\\
+f_t &= d'x_t+\lambda i_t+\theta\Delta e_t+u_t^f.
+\end{aligned}
+$$
+
+The exchange rate and intervention are jointly determined. I treat the policy rate as predetermined relative to the exchange-rate innovation. For the primary specification, I adopt the estimates of Adler, Lisack, and Mano (2015, table A11, column 4). Expressing depreciation as positive gives $\rho=0.971$ and $(b_0,b_1,b_2,b_3)=(1.913,-0.119,0.026,-0.154)$. I estimate the remaining coefficients over April 2020–December 2024. The estimate $\hat\theta=-0.079$ relies on an assumed zero partial correlation between the exchange-rate and intervention innovations.[^joint-fit]
+
+[^joint-fit]: After estimating $a$ and $c$ by least squares, I partial out $x_t$ and $i_t$ from the exchange-rate residual, $f_t$, and $\Delta e_t$. Denoting the resulting residuals by tildes, $\hat\theta=\sum_t\tilde u_t^e\tilde f_t/\sum_t\tilde u_t^e\widetilde{\Delta e}_t$. I then regress $f_t-\hat\theta\Delta e_t$ on $x_t$ and $i_t$. [Coefficient estimates](../reports/r3_reopen_2026_11_16/coefficients.csv) · [Residual diagnostics](../reports/r3_reopen_2026_11_16/residual_diagnostics.csv)
+
+*Prediction and suspension.* For each month of 2023–24, I refit the system through the preceding month, use realized global conditions, and set innovations to zero. The primary specification’s root mean squared error (RMSE) was 1.836 log percentage points, against 1.782 for an unchanged rate. All seven specifications did worse than no change, yet all fell within the prespecified tolerance of 1.20 times the benchmark error (Table B3).
+
+For January 2025–September 2026, I recover innovations from observed outcomes, so reproducing the observed path provides no independent test. I treat positive monthly net purchases as the entire purchase leg. Under suspension I retain those innovations and allow sales and policy rates to adjust. Whenever the rule calls for a purchase, I set $f_t=0$ and recompute the exchange rate. The primary simulation yields March 2026 sales of USD 60.40 million against observed net sales of USD 16.20 million.
+
+**Table B3. Prediction errors and simulated exchange rates under the rejected model**
+
+| Specification | RMSE relative to no change | Simulated September 2026 rate (GEL per USD) |
+|---|---:|---:|
+| Column 4 (primary) | 1.0307 | 1.8503 |
+| Column 4, 2025 GDP | 1.0307 | 1.9164 |
+| Column 1 | 1.0283 | 1.9081 |
+| Column 7 | 1.0295 | 1.8494 |
+| Column 10 | 1.0329 | 1.8077 |
+| Zero direct effect | 1.0338 | 2.4807 |
+| Reversed direct effect | 1.0804 | 3.2710 |
+
+*Notes.* The RMSE ratio uses 24 one-month predictions. The alternative GDP scale applies only to the simulation. The last two rows set all four $b_j$ to zero or reverse their signs, retain $\rho$, and refit the other coefficients. Lagged intervention still enters the policy-rate rule. The simulated rates fall on both sides of the observed September rate of 2.6051 GEL per dollar.
+
+*Sources.* Column numbers refer to Adler, Lisack, and Mano (2015, table A11). The alternative denominator is USD 38.1 billion (International Monetary Fund 2026b, table 1). The [predictions](../reports/r3_reopen_2026_11_16/hindcasts.csv) and [simulations](../reports/r3_reopen_2026_11_16/candidate_paths.csv) use the series in Table B2, annual GDP (World Bank 2026), and NBG rates and transactions (National Bank of Georgia 2026c, 2026e, 2026j).
+
+*Stability and reserves.* I resample the 57 monthly observations by drawing overlapping six-month blocks with replacement, preserving each row’s original lags and holding the external coefficients fixed. I require the largest absolute eigenvalue of the unrestricted transition matrix to be below one and reserves excluding gold and special drawing rights to remain nonnegative throughout the simulation. The original fit satisfies both conditions (0.983 and a minimum of USD 639.80 million).[^reserve-test]
+
+[^reserve-test]: I adjust reported reserves (National Bank of Georgia 2026d, table OIR) by the cumulative difference in net purchases, suspension less observed, with the opening difference earning the monthly mean secured overnight financing rate (Federal Reserve Bank of New York 2026).
+
+For this experiment alone, I required at least 90 percent of the [199 refits](../reports/r3_reopen_2026_11_16/bootstrap.csv) to pass. Only 157 were stable, fewer than the 180 required. Eight of those violated the reserve constraint, leaving 149 (74.9 percent). Percentiles from those 149 would exclude the failed refits and ignore uncertainty about the external coefficients. I exclude all seven paths from Figure 1 and the welfare calculations.
+
+*Separate policy-rate test.* Using 56 meetings in 2018–24, I regress the announced rate change on a constant, the prior rate, actual and forecast inflation relative to the 3 percent target, and forecast real GDP growth (National Bank of Georgia 2018–24, 2026j).[^meeting-vintages] I fit the rule through 2022 (40 meetings) and update it after each decision. For the 16 decisions in 2023–24 the RMSE was 0.288 percentage points, against 0.306 for no change and 0.280 for repeating the last change.
+
+[^meeting-vintages]: I use the latest report dated one to four months before each meeting. I read annual inflation for the last completed quarter and the central projection four quarters ahead from the report’s chart. Growth refers to the report’s calendar year. [Test criteria](../research/R3_RATE_RULE_DESIGN.md) · [Meeting data](../reports/r3_rate_rule/meetings.csv) · [Prediction errors](../reports/r3_rate_rule/scores.csv) · [Coefficient estimates](../reports/r3_rate_rule/coefficients.csv)
+
+The implied coefficient on the lagged policy rate in levels was 1.036 through 2022, above the stability threshold of one. Omitting 2021 from the full sample changed the coefficient on forecast inflation from 0.037 to −0.007. I required stability and a positive inflation response across samples. The rule failed both criteria. Section 3.2 therefore uses a calibrated policy response.
