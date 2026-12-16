@@ -90,7 +90,7 @@ To construct intermediate policies, I retain a fixed share of each month’s min
 
 A private inflow of dollars can strengthen the lari and induce the NBG to buy dollars. Purchases can therefore coincide with appreciation even when they slow it. I compare historical purchase auctions with earlier non-auction dates in the same year, matched on weekday and on the preceding seven- and 28-day exchange-rate changes. Across 155 matched pairs, the official GEL-per-dollar rate had already fallen by an average of 0.59 log percentage points in the week before the purchase, compared with 0.28 before the comparison date. In the following week, the lari appreciated 0.16 log points less after purchases than after comparison dates. That difference reverses sign among the 26 pairs with no further auction in either week (Appendix B.1).
 
-In monthly regressions, I allow separate slopes for net buying and net selling and control for the previous month’s exchange-rate change and net intervention. Across 108 months from January 2016 through December 2024, an additional USD 100 million of net buying was associated with a fall of 0.59 log percentage points in GEL per dollar in the purchase month (standard error 0.52). For the cumulative change over the purchase month and the following twelve months, the coefficient is −1.43 (2.05) in the full sample and +1.97 (2.49) when the sample starts in January 2020. The standard errors allow for serial correlation. Both samples leave private order flow at the time of intervention unobserved. In eight of the 21 episode months, net purchases also exceeded the historical sample maximum of USD 322.4 million.[^georgian-estimates]
+In monthly regressions, I allow separate slopes for net buying and net selling and control for the previous month’s exchange-rate change and net intervention. Across 108 months from January 2016 through December 2024, an additional USD 100 million of net buying was associated with a fall of 0.59 log percentage points in GEL per dollar in the purchase month (standard error 0.52). For the cumulative change over the purchase month and the following twelve months, the coefficient is −1.43 (2.05) in the full sample and +1.97 (2.49) when the sample starts in January 2020. The standard errors allow for serial correlation (Appendix B.2). Both samples leave private order flow at the time of intervention unobserved. In eight of the 21 episode months, net purchases also exceeded the historical sample maximum of USD 322.4 million.[^georgian-estimates]
 
 An earlier model combined a calibrated exchange-rate response with interest-rate and intervention rules fitted to Georgian data. Before fitting those rules, I required at least 90 percent of six-month block resamples to yield stable dynamics and nonnegative reserves excluding gold and special drawing rights. Only 149 of 199 refits met both conditions (74.9 percent). Forty-two were unstable and eight others violated the reserve constraint. I therefore rejected the model’s simulated September 2026 rate of 1.8503 GEL per dollar under suspension.[^georgian-validation] I chose the calibrations in Section 3.2 after examining these results. The Georgian evidence leaves the sign, magnitude, and persistence of the causal response to the 2025–26 purchases unidentified.
 
@@ -359,7 +359,13 @@ Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exc
 
 Adler, Gustavo, Noemie Lisack, and Rui C. Mano. 2015. “Unveiling the Effects of Foreign Exchange Intervention: A Panel Approach.” IMF Working Paper 15/130. International Monetary Fund. [DOI](https://doi.org/10.5089/9781513514864.001).
 
+Board of Governors of the Federal Reserve System. 2026. “Foreign Exchange Rates—H.10.” Nominal Broad Dollar Index, daily observations. Retrieved November 9, 2026. [Daily index](https://www.federalreserve.gov/releases/h10/summary/jrxwtfb_nb.htm).
+
 Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is Enough?” IMF Selected Issues Paper 2026/051. International Monetary Fund. [DOI](https://doi.org/10.5089/9798229051323.018).
+
+Cboe Global Markets. 2026. “Historical Data for Cboe VIX Index and Other Volatility Indices.” VIX daily closing values. Retrieved November 9, 2026. [Historical data](https://www.cboe.com/tradable-products/vix/vix-historical-data) · [Daily observations](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv).
+
+Cinelli, Carlos, and Chad Hazlett. 2020. “Making Sense of Sensitivity: Extending Omitted Variable Bias.” *Journal of the Royal Statistical Society, Series B (Statistical Methodology)* 82 (1): 39–67. [DOI](https://doi.org/10.1111/rssb.12348).
 
 Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
 
@@ -606,3 +612,44 @@ In 68 of the original 155 pairs, the comparison return overlaps the 28-day histo
 [^auction-timing]: I added the two [timing checks](../reports/r3_fx_response/audit_diagnostics.json) after estimation. The [original design](../research/R3_FX_RESPONSE_DESIGN.md) also compares returns from day −28 to day −7. Each such return is the difference between the two matching variables, so this comparison supplies no independent test of parallel trends.
 
 At 84 days, only a comparison date exactly 91 days before the purchase can qualify. Every pair includes another auction. The larger mean gap at this horizon therefore cannot establish how long a purchase effect lasts. The comparison leaves private order flow unobserved and gives each purchase the same weight regardless of size. It cannot identify the exchange-rate response per dollar purchased outside auctions in 2025–26.
+
+#### B.2 Monthly exchange-rate regressions
+
+I combine the NBG’s auction and nonauction trades from November 2015 through December 2024, excluding options and swaps. Let $q_t$ denote net purchases in month $t$ in units of USD 100 million. I enter net buying $q_t^+=\max(q_t,0)$ and net selling $q_t^-=\max(-q_t,0)$ separately. A month with equal purchases and sales enters with both variables equal to zero.[^monthly-timing]
+
+[^monthly-timing]: Three auctions appear in the banks’ monthly totals one month after their auction dates (National Bank of Georgia 2024b, table FXA, rows 272, 328, and 335, and 2026e, table FEX). In a supplementary check, assigning these trades to their auction months changes the contemporaneous purchase coefficient in the full sample from −0.59 to −0.68 (standard error 0.52). The [monthly reconciliation](../reports/r3_fx_response/auction_reconciliation.csv) identifies the offsets. Individual settlement dates remain unverified.
+
+Let $e_t$ equal 100 times the log of the official GEL-per-dollar rate valid on the last calendar day of month $t$. For each horizon $h\geq 0$ in Table B2, I estimate by ordinary least squares
+
+$$
+\text{(B2)}\qquad
+e_{t+h}-e_{t-1}
+=\alpha_h+\beta_h q_t^+ + \gamma_h q_t^- + \delta_h q_{t-1}
++\phi_h \Delta e_{t-1}+u_{t,h}.
+$$
+
+The slopes $\beta_h$ and $\gamma_h$ relate net buying and net selling, respectively, to cumulative depreciation over $h+1$ months. At $h=12$, the change includes the purchase month and the following twelve months. Each regression includes an intercept $\alpha_h$ and controls for the previous month’s signed flow and return, $\Delta e_{t-1}=e_{t-1}-e_{t-2}$. To check whether purchases followed appreciation, I use that return as the outcome in a separate regression and drop it from the controls.
+
+**Table B2. Cumulative changes in GEL per dollar associated with net purchases, 2016–24 (log percentage points per USD 100 million)**
+
+| Horizon (months) | Jan. 2016 | $N$ | Jan. 2020 | $N$ | Feb. 2020 with global controls | $N$ |
+|---|---:|---:|---:|---:|---:|---:|
+| Prior month | −0.87 (0.50) | 108 | −0.28 (0.46) | 60 | −0.24 (0.49) | 59 |
+| 0 | −0.59 (0.52) | 108 | −0.37 (0.54) | 60 | −0.07 (0.60) | 59 |
+| 1 | −0.05 (0.69) | 107 | 0.02 (0.72) | 59 | 0.17 (0.64) | 58 |
+| 3 | −0.74 (1.08) | 105 | 0.37 (0.98) | 57 | 0.67 (0.76) | 56 |
+| 6 | −0.87 (1.11) | 102 | 0.98 (1.17) | 54 | 0.76 (1.03) | 53 |
+| 12 | −1.43 (2.05) | 96 | 1.97 (2.49) | 48 | 1.98 (1.67) | 47 |
+| 18 | −2.16 (3.05) | 90 | 4.09 (3.07) | 42 | 4.26 (1.93) | 41 |
+
+*Notes.* Dates indicate the first month $t$ in each sample. $N$ counts months $t$ for which the return ends by December 2024. Positive coefficients indicate greater depreciation or less appreciation. The last specification adds 100 times the log change in the monthly mean of the nominal broad dollar index and the monthly mean closing value of the Cboe Volatility Index (VIX), both for month $t$. Standard errors in parentheses allow for heteroskedasticity and serial correlation. I use Bartlett weights through lag $h+1$ (one lag for the prior month) and multiply the covariance matrix by $N/(N-k)$ for $k$ fitted coefficients.
+
+*Sources.* National Bank of Georgia (2025b, table ExRD, and 2026e, table FEX), Board of Governors of the Federal Reserve System (2026, H.10), and Cboe Global Markets (2026). The [regression results](../reports/r3_fx_response/monthly_projections.csv) include both slopes and counts of net buying and selling months.
+
+The negative coefficient for the prior month is consistent with purchases following appreciation, although the estimate is imprecise. In the full sample, the contemporaneous slope is −0.59 for net buying and 0.93 for net selling (standard error 0.70). Both signs could arise if the NBG bought dollars when private inflows strengthened the lari and sold dollars when outflows weakened it, provided the bank offset only part of the pressure.
+
+To assess sensitivity to unobserved flows at $h=0$, I follow Cinelli and Hazlett (2020, sec. 4.3.1) and consider a single omitted factor with equal partial $R^2$ values for net buying and the exchange-rate change. In the full sample, a factor that raises purchases and strengthens the lari could account for the entire negative coefficient if it explained 9.7 percent of the residual variation in each variable. The threshold falls to 1.5 percent in the specification with global controls. The data leave the actual contribution of private inflows unknown.[^monthly-selection]
+
+[^monthly-selection]: I residualize net buying on all other regressors and the exchange-rate change on all regressors, including net buying.
+
+At $h=18$, the coefficient with global controls is 4.26, compared with −2.16 in the full sample. Only 17 of the 41 months in the shorter sample recorded net buying. I omit each calendar year from 2020 through 2023 in turn, dropping observations by the year of $t$ and keeping the original return windows. The [four estimates](../reports/r3_fx_response/audit_diagnostics.json) range from 2.24 to 4.81. The returns overlap and include subsequent interventions. Neither the sign nor the persistence of the causal response follows from these estimates.

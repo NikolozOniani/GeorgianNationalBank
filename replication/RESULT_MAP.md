@@ -88,6 +88,12 @@ The candidate checks the seven-day means in Section 3.1. For Table B1, select ma
 
 For the [additional seven-day checks](../reports/r3_fx_response/audit_diagnostics.json), first keep the original matches and count later auctions only on days 1–6. Separately require the comparison return to end at least 28 days before the purchase and rematch without excluding later auctions. Neither check needs additional quotes.
 
+### Appendix B.2 additions after 1.0.0-rc.2
+
+The candidate fits three of the 21 regressions in Table B2. Reuse [net flows](package/data/history.csv), [month-end quotes](package/data/quotes.csv) through November 2024, the [December close](package/data/market.csv), [dollar changes](package/data/global.csv), and the [locally prepared VIX means](package/code/local_series.py). Build lags before selecting starting dates. Apply the [monthly design](../research/R3_FX_RESPONSE_DESIGN.md) and compare both slopes, Bartlett standard errors, month counts, and equal partial R² values with the [estimates](../reports/r3_fx_response/monthly_projections.csv). For the four year deletions at horizon 18, drop regression rows by year of month $t$ after forming outcomes. Check the [refits](../reports/r3_fx_response/audit_diagnostics.json).
+
+For the timing check, move the USD 10 million purchase, USD 60 million sale, and USD 32.305 million sale from October 2018, October 2021, and September 2022 to the preceding months, respectively. Use only these [three auction amounts](../data/derived/r3_fx_response/auctions.csv) and their [monthly offsets](../reports/r3_fx_response/auction_reconciliation.csv). Rebuild signed lags and both flow magnitudes. Check the purchase-month estimate against `full_dated_sensitivity` at horizon zero.
+
 ## Direct source comparisons
 
 Use the paper’s references for quoted facts. The October sale and March BMatch disclosure come from NBG (2024a, 2025a). The gold attribution and audited interest totals use NBG (2026a, p. 27, financial statements p. 6 and notes 8 and 26). The transferred response uses Adler, Lisack and Mano (2015, table A11, column 4) and the 2024 GDP series from World Bank (2026). Abel et al. (2025, para. 19, figure 13 and paras. 23–29) supply the inflation benchmark and historical interpretation. The adequacy weights and range use IMF (2016, para. 19 and Annex I). The reported optima and spread calibration use Cangul and Abel (2026, paras. 1–4, 12–13 and Annex I). The loss scale uses IMF (2026b, table 1) and bond pricing uses Ministry of Finance (2026a, p. 4 and 2026b, cover).
