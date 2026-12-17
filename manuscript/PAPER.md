@@ -102,7 +102,7 @@ An earlier model combined a calibrated exchange-rate response with interest-rate
 
 Adler, Lisack, and Mano (2015, table A11, column 4) estimate that a foreign-currency purchase of 1 percent of trend GDP depreciates the domestic currency by 1.913 log percentage points on impact (standard error 0.534), with a half-life of 20 months. Their cross-country panel uses changes in central banks’ net foreign assets as a proxy for intervention. For Georgia, I divide each month’s minimum dollar purchases by 2024 GDP, USD 34.19 billion (World Bank 2026).
 
-The aggressive calibration applies the published impact and half-life to Georgia. The central calibration assumes half the impact, 0.9565 log percentage points per purchase of 1 percent of GDP, and a ten-month half-life. The conservative calibration assumes one-quarter of the impact and a three-month half-life. The smaller responses allow for the possibility that private investors in Georgia absorb the dollars forgone by the NBG with a smaller or shorter-lived price adjustment. Each purchase’s direct contribution to log GEL per dollar decays geometrically, and successive contributions add. The March 2025 purchase of USD 101.7 million, for example, equals 0.297 percent of 2024 GDP. Its central simulated impact is 0.285 log percentage points, with half that contribution remaining ten months later.
+The aggressive calibration applies the published impact and half-life to Georgia. The central calibration assumes half the impact, 0.9565 log percentage points per purchase of 1 percent of GDP, and a ten-month half-life. The conservative calibration assumes one-quarter of the impact and a three-month half-life. The smaller responses allow for the possibility that private investors in Georgia absorb the dollars forgone by the NBG with a smaller or shorter-lived price adjustment. Each purchase’s direct contribution to log GEL per dollar decays geometrically, and successive contributions add (Appendix B.4). The March 2025 purchase of USD 101.7 million, for example, equals 0.297 percent of 2024 GDP. Its central simulated impact is 0.285 log percentage points, with half that contribution remaining ten months later.
 
 Abel, Huang, Kolasa, and Linde (2025, para. 19 and figure 13) estimate that a 10 percent depreciation driven by a shift in risk sentiment raises Georgian inflation by about 0.5 percentage points after two years. For an appreciation following a suspension of purchases, I assume weaker pass-through. In the central calibration, an initial 10 percent rise in dollars per lari lowers annual inflation by 0.25 percentage points two years later, including the policy response. Lower forecast inflation twelve months ahead puts the policy rate below its observed path. The rule assumes a long-run response of 1.5 percentage points per percentage point of forecast inflation. The committee closes one-quarter of the gap to an unchanged target rate per quarter.
 
@@ -706,3 +706,38 @@ For this experiment alone, I required at least 90 percent of the [199 refits](..
 [^meeting-vintages]: I use the latest report dated one to four months before each meeting. I read annual inflation for the last completed quarter and the central projection four quarters ahead from the report’s chart. Growth refers to the report’s calendar year. [Test criteria](../research/R3_RATE_RULE_DESIGN.md) · [Meeting data](../reports/r3_rate_rule/meetings.csv) · [Prediction errors](../reports/r3_rate_rule/scores.csv) · [Coefficient estimates](../reports/r3_rate_rule/coefficients.csv)
 
 The implied coefficient on the lagged policy rate in levels was 1.036 through 2022, above the stability threshold of one. Omitting 2021 from the full sample changed the coefficient on forecast inflation from 0.037 to −0.007. I required stability and a positive inflation response across samples. The rule failed both criteria. Section 3.2 therefore uses a calibrated policy response.
+
+#### B.4 Calibration of intervention effects
+
+I hold the policy rate on its observed path to isolate the direct exchange-rate response assumed in Section 3.2. Let $E_t$ and $E_t^S$ denote the observed and simulated month-end rates in GEL per dollar, respectively, with suspension beginning in January 2025 ($t=1$). Let $P_t^{\min}$ denote minimum gross purchases from equation (A1) and $G$ nominal GDP in 2024, both in millions of US dollars. I assume that a purchase of 1 percent of $G$ depreciates the lari by $\beta$ log percentage points on impact. With a half-life of $H$ months, the response at lag $h$ is $w_h=\beta\,2^{-h/H}$. The two rates coincide in December 2024. For each subsequent month, the simulated gap in log percentage points is
+
+$$
+\text{(B4)}\qquad
+d_t=100\ln\!\left(\frac{E_t^S}{E_t}\right)
+=-\sum_{h=0}^{t-1}w_h\,\frac{100P_{t-h}^{\min}}{G}.
+$$
+
+Positive weights imply a stronger lari under suspension whenever the sum includes a purchase. In March 2026 the minimum purchase is zero and both policies retain the sale. The gap narrows solely because earlier effects decay. Purchases in May–August 2026 account for 39.34 percent of minimum purchases over the episode but 51.72 percent of the September 2026 log gap under the central calibration.
+
+**Table B4. Simulated September 2026 exchange rates under suspension with no policy-rate response**
+
+| Calibration | Impact (log pp) | Half-life (months) | Gap (log pp) | GEL per USD | Gain in USD per lari (%) |
+|---|---:|---:|---:|---:|---:|
+| Conservative | 0.47825 | 3 | −2.659 | 2.5367 | 2.69 |
+| Central | 0.9565 | 10 | −10.388 | 2.3481 | 10.95 |
+| Aggressive | 1.913 | 20 | −25.593 | 2.0169 | 29.17 |
+| Central, shorter half-life | 0.9565 | 3 | −5.318 | 2.4702 | 5.46 |
+| Central, 2025 GDP | 0.9565 | 10 | −9.322 | 2.3732 | 9.77 |
+| Published lag coefficients | 1.913 | — | −23.479 | 2.0600 | 26.46 |
+
+*Notes.* Impact measures depreciation in log percentage points (log pp) per purchase of 1 percent of annual GDP. The log gap is suspension less observed. The gain in dollars per lari is $100[\exp(-d_t/100)-1]$ relative to the observed rate of 2.6051. The last row uses the distributed lags in equation (B3). The dash indicates that no half-life is imposed. Figure 1 allows the policy rate to respond.
+
+*Sources.* I use NBG transactions and exchange rates (National Bank of Georgia 2026e, table FEX, and 2025b, 2026c, table ExRD). The denominator is USD 34.19 billion (World Bank 2026), except in the fifth row, which uses USD 38.1 billion (International Monetary Fund 2026b, table 1). [Monthly calculations](../reports/r3_fixed_rate/monthly.csv) · [Alternative paths](../reports/r3_fixed_rate/sensitivities.csv) · [September results](../reports/r3_fixed_rate/endpoints.csv)
+
+The aggressive calibration in Table B4 transfers the impact and half-life reported by Adler, Lisack, and Mano (2015, p. 5 and table A11, column 4). Their intervention proxy is the change in central bank net foreign assets divided by trend dollar GDP. For Georgia I scale monthly transactions by a fixed annual denominator. I assume smaller impacts and shorter half-lives in the first two rows. The Georgian regressions in Appendix B.2 do not identify either adjustment.
+
+At the same initial impact, the geometric approximation implies slower decay over the first three months. Three months after a purchase of 1 percent of GDP, the aggressive response is 1.724 log percentage points, compared with 1.510 using the published lags.[^direct-lags] The corresponding September gains in Table B4 are 29.17 and 26.46 percent. This comparison uses only the exchange-rate coefficients from (B3). Sales and interest rates remain common to both paths.
+
+[^direct-lags]: Using the rounded coefficients in (B3), I set $w_0=b_0$ and $w_h=\rho w_{h-1}+b_h$ for $h\geq1$, with $b_h=0$ after month three. Counting the purchase month as lag zero, the [resulting weights](../reports/r3_reopen_2026_11_16/external_kernels.csv) first fall below half the initial response at lag 19. The aggressive calibration uses the authors’ reported 20 months.
+
+The largest [monthly net purchase](../data/derived/r3_fx_response/monthly.csv) relative to annual GDP in 2020–24 was 1.05 percent in April 2023. Seven episode months exceeded that share on the 2024 denominator, reaching 1.85 percent in May 2026. The cross-country proxy reached 3.77 percent (Adler, Lisack, and Mano 2015, table 1). That maximum cannot establish whether the marginal effect of a purchase remains constant after several months of large purchases in Georgia.
