@@ -104,7 +104,7 @@ Adler, Lisack, and Mano (2015, table A11, column 4) estimate that a foreign-curr
 
 The aggressive calibration applies the published impact and half-life to Georgia. The central calibration assumes half the impact, 0.9565 log percentage points per purchase of 1 percent of GDP, and a ten-month half-life. The conservative calibration assumes one-quarter of the impact and a three-month half-life. The smaller responses allow for the possibility that private investors in Georgia absorb the dollars forgone by the NBG with a smaller or shorter-lived price adjustment. Each purchase’s direct contribution to log GEL per dollar decays geometrically, and successive contributions add (Appendix B.4). The March 2025 purchase of USD 101.7 million, for example, equals 0.297 percent of 2024 GDP. Its central simulated impact is 0.285 log percentage points, with half that contribution remaining ten months later.
 
-Abel, Huang, Kolasa, and Linde (2025, para. 19 and figure 13) estimate that a 10 percent depreciation driven by a shift in risk sentiment raises Georgian inflation by about 0.5 percentage points after two years. For an appreciation following a suspension of purchases, I assume weaker pass-through. In the central calibration, an initial 10 percent rise in dollars per lari lowers annual inflation by 0.25 percentage points two years later, including the policy response. Lower forecast inflation twelve months ahead puts the policy rate below its observed path. The rule assumes a long-run response of 1.5 percentage points per percentage point of forecast inflation. The committee closes one-quarter of the gap to an unchanged target rate per quarter.
+Abel, Huang, Kolasa, and Linde (2025, para. 19 and figure 13) estimate that a 10 percent depreciation driven by a shift in risk sentiment raises Georgian inflation by about 0.5 percentage points after two years. I assume weaker pass-through from appreciation in the central calibration. An initial 10 percent rise in dollars per lari then lowers annual inflation by 0.25 percentage points two years later, including the policy response. Lower forecast inflation twelve months ahead puts the policy rate below its observed path. The rule assumes a long-run response of 1.5 percentage points per percentage point of forecast inflation. If the target rate stays unchanged, the rule closes one-quarter of the gap over a quarter (Appendix B.5).
 
 With the foreign interest rate, terminal exchange rate, and additional risk premium held fixed, lower expected lari interest rates over the next twelve months weaken the lari today. Holding the policy rate on its observed path gives a simulated September 2026 rate of 2.3481 GEL per dollar without purchases. Allowing policy to respond raises that rate to 2.3558. The observed exchange rate was 2.6051 (Figure 1).[^monetary-feedback]
 
@@ -355,6 +355,8 @@ The September threshold measures a specific liquidity need. The welfare-maximizi
 
 ### References
 
+Abel, Will. 2024. “Georgia: Drivers of Inflation and Monetary Policy.” In *Georgia: Selected Issues*, 3–11. IMF Country Report 24/136. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798400275081.002).
+
 Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
 
 Adler, Gustavo, Noemie Lisack, and Rui C. Mano. 2015. “Unveiling the Effects of Foreign Exchange Intervention: A Panel Approach.” IMF Working Paper 15/130. International Monetary Fund. [DOI](https://doi.org/10.5089/9781513514864.001).
@@ -384,6 +386,8 @@ Ministry of Finance of Georgia. 2026a. *Monthly Debt Report*. February, p. 4, �
 Ministry of Finance of Georgia. 2026b. *U.S.$500,000,000 5.125% Notes due 2031*. Offering circular, January 26, cover. Retrieved November 15, 2026. [Offering circular](https://mof.ge/files/download/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%20%E1%83%94%E1%83%95%E1%83%A0%E1%83%9D%E1%83%9D%E1%83%91%E1%83%9A%E1%83%98%E1%83%92%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%20%20%20%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%95%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%9E%E1%83%98%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98.pdf/484a187c-7dd5-4b50-b8fe-f33940dc7ca1#page=2).
 
 National Bank of Georgia. 2018–24. *Monetary Policy Report*. Quarterly issues, February 2018–October 2024. Retrieved November 18, 2026. [Report archive](https://nbg.gov.ge/en/publications/monetary-policy-reports) · [Issue dates and page references](../data/r3_rate_sources.json).
+
+National Bank of Georgia. 2021. *Monetary Policy Operations Manual*. Updated September 24. Retrieved December 17, 2026. [Manual](https://nbg.gov.ge/fm/%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%94%E1%83%A2%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98/mp-manual-final-eng221021.pdf?v=7s9g9).
 
 National Bank of Georgia. 2024a. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
 
@@ -741,3 +745,60 @@ At the same initial impact, the geometric approximation implies slower decay ove
 [^direct-lags]: Using the rounded coefficients in (B3), I set $w_0=b_0$ and $w_h=\rho w_{h-1}+b_h$ for $h\geq1$, with $b_h=0$ after month three. Counting the purchase month as lag zero, the [resulting weights](../reports/r3_reopen_2026_11_16/external_kernels.csv) first fall below half the initial response at lag 19. The aggressive calibration uses the authors’ reported 20 months.
 
 The largest [monthly net purchase](../data/derived/r3_fx_response/monthly.csv) relative to annual GDP in 2020–24 was 1.05 percent in April 2023. Seven episode months exceeded that share on the 2024 denominator, reaching 1.85 percent in May 2026. The cross-country proxy reached 3.77 percent (Adler, Lisack, and Mano 2015, table 1). That maximum cannot establish whether the marginal effect of a purchase remains constant after several months of large purchases in Georgia.
+
+#### B.5 Inflation and monetary policy feedback
+
+When appreciation lowers forecast inflation, the prospect of monetary easing offsets part of the appreciation. Let $\tilde d_t$ denote the gap in log GEL per dollar when policy responds, in log percentage points. Let $r_t$ and $\pi_t$ denote the gaps in the annual policy rate and twelve-month headline inflation, in percentage points. Gaps are zero through December 2024. I subtract the observed path from the simulated path under suspension. For future months I compare the two conditional forecasts.
+
+I use one-year interest parity to translate expected rate differences into an adjustment to the direct effect $d_t$ in (B4). Holding the foreign rate, terminal currency value and additional risk premium common gives
+
+$$
+\text{(B5)}\qquad
+\tilde d_t=d_t-\frac{1}{12}\sum_{j=0}^{11}\mathbb E_t r_{t+j}.
+$$
+
+A rate gap of −1 percentage point for six months and zero thereafter raises the quote by 0.5 log percentage points relative to (B4). Market expectations $\mathbb E_t$ incorporate purchases through month-end.
+
+For any monthly series $z$, let $A_W(z)_t=W^{-2}\sum_{a=1}^{W}\sum_{b=0}^{W-1}z_{t-a-b}$. These triangular weights imply a mean lag of $W$ months. I assume mean lags of 21 months for exchange-rate pass-through and 18 months for the effect of interest rates through domestic demand. With coefficients $\kappa$ and $\eta$, respectively, the inflation gap is
+
+$$
+\text{(B6)}\qquad
+\pi_t=\kappa\left[A_{21}(\tilde d)_t-A_{21}(\tilde d)_{t-12}\right]-\eta A_{18}(r)_t.
+$$
+
+Even a permanent appreciation ceases to affect annual inflation once both price levels in the twelve-month comparison fully reflect it.
+
+I adapt the NBG’s forecast rule (National Bank of Georgia 2021, pp. 18–19), holding the inflation target, neutral rate, output gap and discretionary shocks common. Let $\phi$ denote the assumed long-run response to forecast inflation. At a meeting $m$ months after the previous decision, the rule places weight $a_m=0.75^{m/3}$ on the previous rate gap, so that
+
+$$
+\text{(B7)}\qquad
+r_t=a_m r_{t-1}+(1-a_m)\phi\,\mathbb E_{t-1}\pi_{t+12}.
+$$
+
+I assume the committee observes purchases through the preceding month. Between meetings $r_t=r_{t-1}$. I solve (B5)–(B7) jointly as each month’s purchases become known, allowing past effects to decay and setting future purchase surprises to zero.[^feedback-calendar]
+
+[^feedback-calendar]: I use the 14 meeting dates in the episode (National Bank of Georgia 2026j). After September 2026 I assume meetings in February, March, May, June, July, September, October and December. Extending each projection from 180 to 300 months changes no reported digit.
+
+Abel (2024, para. 10 and figure 11) estimates that a tightening of 100 basis points lowers Georgian inflation by about 0.8 percentage points at its peak around the eighth quarter. He attributes roughly half the decline to the exchange rate. I impose the same initial tightening in January 2025 and multiply the rate gap by $a_m$ at each subsequent meeting. Setting $\eta=0.97396$ then yields a decline of 0.4 percentage points through domestic demand alone at month 24. When I instead allow later decisions to respond to inflation, the total decline in the central simulation peaks at 0.294 percentage points in month 21, well below Abel’s estimate.
+
+Abel, Huang, Kolasa, and Linde (2025, para. 19, n. 2 and figure 13) estimate pass-through from a depreciation driven by risk sentiment. The NBG reports weaker pass-through from appreciation (National Bank of Georgia 2021, para. 117). Neither source identifies pass-through under suspension. I scale an isolated January 2025 shock to raise dollars per lari by 10 percent on impact, including the policy response. The direct effect decays at the half-life in Table B4. I choose $\kappa$ to match each assumed two-year inflation response in Table B5 and retain it when holding rates fixed.
+
+**Table B5. Calibration and simulated September 2026 outcomes under suspension**
+
+| Quantity | Conservative | Central | Aggressive |
+|---|---:|---:|---:|
+| Assumed inflation decline at month 24 (pp) | 0.00 | 0.25 | 0.50 |
+| Calibrated exchange-rate coefficient $\kappa$ | 0.00000 | 0.15528 | 0.26371 |
+| Assumed policy response $\phi$ | 1.1 | 1.5 | 2.0 |
+| Annual inflation (%) | 5.57 | 5.40 | 4.98 |
+| Policy rate (%) | 8.25 | 7.98 | 6.88 |
+| Effect of expected rates $\tilde d_t-d_t$ (log pp) | 0.000 | 0.328 | 1.715 |
+| Month-end GEL per dollar | 2.5367 | 2.3558 | 2.0517 |
+
+*Notes.* The last four rows simulate suspension of minimum purchases with sales unchanged and lari liquidity supplied at the simulated rate. The observed policy rate was 8.25 percent and the quote was 2.6051. Compounding twelve monthly price relatives gives annual inflation of 5.57 percent.
+
+*Sources.* National Bank of Georgia (2026c, table ExRD, 2026e, table FEX, and 2026j) and National Statistics Office of Georgia (2026, Georgia worksheet, row 5). [Calibration](../reports/r3_policy_feedback/calibration.csv) · [Monthly forecasts and outcomes](../reports/r3_policy_feedback/monthly.csv) · [Impulse responses](../reports/r3_policy_feedback/impulses.csv)
+
+At the September 9, 2026 meeting, the central forecast of inflation twelve months ahead is 0.358 percentage points below baseline. With $m=2$ since the July decision, (B7) gives a rate gap of −0.275 percentage points. By month-end, expected easing raises the simulated quote from 2.3481 to 2.3558. The simulated September inflation gap of −0.166 percentage points combines a contribution of −0.190 from appreciation and +0.024 from domestic demand.[^feedback-prices]
+
+[^feedback-prices]: For Section 3.5, let $R_t$ denote the ratio of simulated to observed consumer price indices and $\pi_t^o$ observed annual inflation in percent. Then $R_t=R_{t-12}(100+\pi_t^o+\pi_t)/(100+\pi_t^o)$, with $R_t=1$ before suspension. The [central September ratio](../reports/r7_synthesis/monthly_accounts.csv) is 0.99833.

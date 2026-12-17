@@ -106,6 +106,12 @@ Rebuild Table B4 from the [monthly intervention legs](package/data/intervention.
 
 For May–August 2026, divide minimum purchases by the episode total. For the contribution to the September gap, weight those same four purchases at lags 4 through 1 and divide by the full weighted sum, using the ten-month half-life. Compare [2020–24 net purchases](package/data/history.csv) scaled by each year’s GDP with episode flows scaled by 2024 GDP. Count exceedances before rounding. No new series are required.
 
+### Appendix B.5 additions after 1.0.0-rc.2
+
+Use the [policy model](package/code/policy.py) and the existing [price relatives](package/data/cpi.csv) to check Table B5. Compare the two inflation coefficients and the responses to separate January 2025 currency and rate shocks with the [calibration](../reports/r3_policy_feedback/calibration.csv) and [impulse responses](../reports/r3_policy_feedback/impulses.csv). Distinguish the prescribed rate path used to calibrate domestic demand from the one-time tightening followed by the meeting rule.
+
+For each of the three calibrations, compare the [monthly results](../reports/r3_policy_feedback/monthly.csv) under fixed and responsive rates. Use purchases through August for the September 2026 forecast and through September for the month-end quote. Check the two inflation components, the contribution of expected rates and the [price-level ratio](../reports/r7_synthesis/monthly_accounts.csv) from the September 2025 and 2026 inflation rates. Repeat with a 300-month horizon. No new series are required.
+
 ## Direct source comparisons
 
 Use the paper’s references for quoted facts. The October sale and March BMatch disclosure come from NBG (2024a, 2025a). The gold attribution and audited interest totals use NBG (2026a, p. 27, financial statements p. 6 and notes 8 and 26). The transferred response uses Adler, Lisack and Mano (2015, table A11, column 4) and the 2024 GDP series from World Bank (2026). Abel et al. (2025, para. 19, figure 13 and paras. 23–29) supply the inflation benchmark and historical interpretation. The adequacy weights and range use IMF (2016, para. 19 and Annex I). The reported optima and spread calibration use Cangul and Abel (2026, paras. 1–4, 12–13 and Annex I). The loss scale uses IMF (2026b, table 1) and bond pricing uses Ministry of Finance (2026a, p. 4 and 2026b, cover).
