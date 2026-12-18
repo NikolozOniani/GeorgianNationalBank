@@ -182,9 +182,7 @@ Suppose external financing available to public payers, including the Treasury, c
 
 The USD 5 billion portfolio could cover public payments and scaled sales with either a 5 percent discount on securities or a separate USD 100 million bank claim. I allocate about four-fifths of each additional reserve dollar to securities and the rest to currency and deposits, using the observed September proportions (National Bank of Georgia 2026f, sec. I.A). With the discount, the portfolio would deliver USD 3,336.90 million, enough for the year’s public payments and sales plus USD 20.29 million of bank support.
 
-On the assumed calendar, paying the full bank claim in month one would leave all payments covered through month eleven and USD 79.71 million uncovered in month twelve. Each additional dollar of reserves would yield about 96 cents for settlement, so meeting all three uses would require USD 5.083 billion in gross reserves (Figure 2, panel A). The size of an eligible bank claim and the probability of this joint stress remain unidentified.[^joint-liquidity]
-
-[^joint-liquidity]: The [coverage thresholds](../reports/r7_frontier/coverage_thresholds.csv) vary asset access and external financing separately. The [joint calculation at USD 5 billion](../reports/study_audit_2026_11_25/checks.json) assumes a collateralized claim from a solvent bank beyond any dollars it obtains through market sales. The [public maturity schedule](../reports/reserve_buffer_policy/scheduled_calls.csv) and [monthly sales](../reports/minimum_reserve_buffer/scenario_events.csv) determine when the shortfall arises.
+On the assumed calendar, paying the full bank claim in month one would leave all payments covered through month eleven and USD 79.71 million uncovered in month twelve. Each additional dollar of reserves would yield about 96 cents for settlement, so meeting all three uses would require USD 5.083 billion in gross reserves (Figure 2, panel A, and Table C3). The size of an eligible bank claim and the probability of this joint stress remain unidentified.
 
 #### 4.4 Protection before September
 
@@ -921,3 +919,43 @@ Only in 2010Q1 did the timing of receipts lower the three-month requirement. The
 [^historical-errors]: Scheduled and paid principal totals agree over one, three and twelve months at all seven openings. These horizons overlap. Omitting any one quarter leaves the two rules [tied on uncovered payments and excess balances](../reports/buffer_validation/leave_one_out.csv).
 
 A separate check uses Georgia’s dollar bond due April 12, 2021. The USD 500 million principal and final semiannual coupon at an annual rate of 6.875 percent imply a payment of USD 517.1875 million (Ministry of Finance of Georgia 2011, conditions 4–5). The Ministry reported USD 517.2 million in external securities debt service for 2021Q2 (Ministry of Finance of Georgia 2021, table 6). The amounts agree at the reported precision. The quarterly total identifies neither the settlement account nor the amount the NBG supplied.
+
+#### C.3 Asset accessibility and simultaneous claims
+
+The NBG’s reported gross reserves at September 30, 2026, were $R_1=8{,}166.92$ million US dollars. Holdings of currency, deposits and securities totaled $F=6{,}642.53$ million. The securities share was $s=0.7981$ (National Bank of Georgia 2026f, sec. I.A). The data do not trace individual purchases to assets. For each dollar by which gross reserves $R$ fall below $R_1$, I subtract $s$ dollars from securities and $1-s$ from currency and deposits. The lower bound under simulated suspension is $R_0=2{,}209.19$ million (Appendix C.1).
+
+Let $h$ denote the fraction of the reported value of securities unavailable for settlement and $G$ the proceeds from gold conversion. I set $G$ to zero or, if the entire stock can be converted at its reported value by the first payment date, to USD 1,051.84 million. I retain the signed balance on other reserve assets, $O=-0.023$, and exclude SDRs and the IMF reserve position. The usable opening balance is
+
+$$
+\text{(C2)}\qquad
+A(R)=(1-hs)\bigl[F-(R_1-R)\bigr]+G+O.
+$$
+
+Each additional dollar of gross reserves supplies $1-hs$ dollars for settlement. If $A(R_1)<L_{12}$, even full purchases cannot cover the payments in (C1). Otherwise, the smallest gross stock that covers them is
+
+$$
+\text{(C3)}\qquad
+R^*=\max\left\{R_0,\ R_1+\frac{L_{12}-A(R_1)}{1-hs}\right\}.
+$$
+
+Access to gold raises the opening balance. Timely external financing reduces the amount due from reserves. In Table C3, I apply the financing share to each positive net public payment when due. A Treasury deposit at the NBG provides no such relief.
+
+I add claims due in the same month before testing coverage. For each solvent bank, I count only the part of a payment left uncovered by its own liquid foreign currency, replacement funding and dollars bought at NBG auctions for that payment. Support cannot exceed the realizable value of eligible collateral. The USD 100 million claim in month one is illustrative. Aggregate data do not identify how much banks could draw.
+
+**Table C3. Conditional twelve-month reserve requirements at September 30, 2026 (USD million)**
+
+| Assumption | Required $L_{12}$ | Usable $A(5000)$ | $A(5000)-L_{12}$ | Minimum gross $R^*$ |
+|---|---:|---:|---:|---:|
+| Reference case | 3,316.61 | 3,475.59 | 158.98 | 4,841.02 |
+| Gold convertible at reported value | 3,316.61 | 4,527.43 | 1,210.82 | 3,789.18 |
+| Half of public payments financed externally | 2,879.92 | 3,475.59 | 595.67 | 4,404.33 |
+| USD 100 million bank claim | 3,416.61 | 3,475.59 | 58.98 | 4,941.02 |
+| 5 percent discount on securities | 3,316.61 | 3,336.90 | 20.29 | 4,978.87 |
+| Both discount and bank claim | 3,416.61 | 3,336.90 | −79.71 | 5,083.03 |
+| Only currency and deposits accessible | 3,316.61 | 701.74 | −2,614.87 | — |
+
+*Notes.* All cases combine the public schedule in Table C1 with import-scaled sales (Section 4.2), assuming no further purchases and a zero operating floor. Unless indicated, securities settle at reported value and there is no gold conversion, outside financing or bank support. The middle two columns evaluate a simulated USD 5 billion portfolio. A negative difference denotes a shortfall. The dash indicates that no stock in the purchase range suffices.
+
+*Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, September 2026, sec. I.A, cells D21, D23, D25, D33 and D35, and sec. II.1, cells E54–G54, and 2026g, table FTC). [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Public payments](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Monthly sales](../reports/minimum_reserve_buffer/scenario_events.csv) · [Gross thresholds](../reports/r7_frontier/coverage_thresholds.csv) · [Joint stress](../reports/study_audit_2026_11_25/checks.json)
+
+Under the joint stress, USD 671.26 million remains after month eleven. The final public payment of USD 640.33 million and the last month’s sales of USD 110.64 million together exceed this balance by USD 79.71 million. Since $1-hs$ is approximately 0.9601, closing the gap requires USD 83.03 million in additional gross reserves.

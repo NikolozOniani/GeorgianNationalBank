@@ -130,6 +130,12 @@ The [candidate inputs](package/data/payments.csv) cover three-month principal du
 
 For the separate dollar comparison, add the final semiannual coupon to principal and compare with the 2021Q2 securities row in Ministry of Finance of Georgia (2021, table 6). Use the [quarterly rounding interval](../reports/buffer_validation/bond_outcomes.csv). Reproduce both comparisons with the [historical validation routine](../src/validate_historical_buffer.py).
 
+### Appendix C.3 additions after 1.0.0-rc.2
+
+For Table C3, use the September [asset components and cumulative payments](package/data/liquidity.csv), [gross reserves and gold](package/data/observations.json) and the scaled sales in C.1. In the [coverage calculation](package/code/reserves.py), keep the month-end payment schedule fixed. For external financing halve each positive public payment. Add any separate bank claim in month one. Take the maximum cumulative draw including zero.
+
+Apply (C2) at USD 5 billion and at full purchases. Set the securities discount to one for the deposits-only case. Subtract the peak draw from usable assets at USD 5 billion and apply (C3) only if full purchases suffice. Check the [separate thresholds](../reports/r7_frontier/coverage_thresholds.csv) at twelve months and the [joint stress](../reports/study_audit_2026_11_25/checks.json). Reconcile the month-eleven balance with the last public payment and the final scaled sale. Divide the resulting shortfall by the usable share of an extra dollar before rounding.
+
 ## Direct source comparisons
 
 Use the paper’s references for quoted facts. The October sale and March BMatch disclosure come from NBG (2024a, 2025a). The gold attribution and audited interest totals use NBG (2026a, p. 27, financial statements p. 6 and notes 8 and 26). The transferred response uses Adler, Lisack and Mano (2015, table A11, column 4) and the 2024 GDP series from World Bank (2026). Abel et al. (2025, para. 19, figure 13 and paras. 23–29) supply the inflation benchmark and historical interpretation. The adequacy weights and range use IMF (2016, para. 19 and Annex I). The reported optima and spread calibration use Cangul and Abel (2026, paras. 1–4, 12–13 and Annex I). The loss scale uses IMF (2026b, table 1) and bond pricing uses Ministry of Finance (2026a, p. 4 and 2026b, cover).
