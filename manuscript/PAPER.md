@@ -214,7 +214,7 @@ I compare three purchase schedules that reach USD 5 billion in gross reserves on
 
 All three portfolios would have covered the September stress with USD 3.476 billion available for settlement. The earliest schedule finishes buying in February 2026, two months before the latest begins. The additional months of dollar interest let it reach the target with about USD 88 million less in purchases. Under the assumed ten-month half-life, more of the depreciation from early purchases has dissipated by September, leaving the lari strongest under that schedule.
 
-Financing purchases for longer raises the NBG’s net interest expense. Buying at the earliest eligible dates would have cost about GEL 19 million more than buying at the latest and reduced the number of month-ends with a shortfall from eighteen to four. Valuing that protection requires the probability of a disruption at each date and the losses from uncovered payments.
+Financing purchases for longer raises the NBG’s net interest expense. Buying at the earliest eligible dates would have cost about GEL 19 million more than buying at the latest and reduced the number of month-ends with a shortfall from eighteen to four. Under this stress, the earliest schedule would have left exactly the same shortfall as full purchases at every month-end (Appendix C.4). Valuing that protection requires the probability of a disruption at each date and the losses from uncovered payments.
 
 #### 4.6 Comparison with the IMF reserve-adequacy benchmark
 
@@ -959,3 +959,44 @@ I add claims due in the same month before testing coverage. For each solvent ban
 *Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, September 2026, sec. I.A, cells D21, D23, D25, D33 and D35, and sec. II.1, cells E54–G54, and 2026g, table FTC). [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Public payments](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Monthly sales](../reports/minimum_reserve_buffer/scenario_events.csv) · [Gross thresholds](../reports/r7_frontier/coverage_thresholds.csv) · [Joint stress](../reports/study_audit_2026_11_25/checks.json)
 
 Under the joint stress, USD 671.26 million remains after month eleven. The final public payment of USD 640.33 million and the last month’s sales of USD 110.64 million together exceed this balance by USD 79.71 million. Since $1-hs$ is approximately 0.9601, closing the gap requires USD 83.03 million in additional gross reserves.
+
+#### C.4 Reserve accumulation paths and acquisition timing
+
+The schedules in Table 2 all retain the March 2026 sale and end September 2026 with USD 5 billion in gross reserves. Let $x_t$ denote purchases in millions of US dollars in month $t$, from January 2025 ($t=1$) through September 2026 ($t=T$). I restrict purchases to $0\leq x_t\leq P_t^{\min}$. This restriction uses the lower bound on actual gross purchases in (A1) as a cap on simulated purchases. The NBG’s maximum feasible purchases remain unidentified.
+
+Let $y_t$ denote the monthly mean Secured Overnight Financing Rate, expressed as an annual percentage. Write $f_t$ for the September value of one dollar bought in month $t$ and $V_t$ for the September value of buying the full amount allowed each month through $t$. Interest accrues from the month after purchase, so
+
+$$
+\text{(C4)}\qquad
+f_t=\prod_{j=t+1}^{T}(1+y_j/1200),\qquad
+V_t=\sum_{j=1}^{t} f_j P_j^{\min}.
+$$
+
+A September purchase earns no interest before the measurement date, so $f_T=1$. Subtracting the September stock under suspension from the target gives the required value of purchases and reinvested interest, $K=5{,}000-R_0=2{,}790.81$ million. Since $V_T=5{,}957.73$ million, the proportional schedule retains a fraction $K/V_T$ of each month’s limit, or 46.84 percent.
+
+Let $B_t$ be the balance of purchases and accrued interest at the end of month $t$. Later purchases can contribute at most $V_T-V_t$ toward the target. Hence
+
+$$
+\text{(C5)}\qquad
+\max\{0,K-(V_T-V_t)\}
+\leq f_tB_t=\sum_{j=1}^{t}f_jx_j
+\leq\min\{K,V_t\}.
+$$
+
+The latest schedule attains the lower bound at every date. It buys USD 231.43 million in April 2026 and the full amount thereafter. The earliest schedule attains the upper bound by buying the full amount through January 2026 and USD 162.35 million in February.
+
+For each month-end test in Section 4.4, I add $B_t$ to usable assets under suspension. Since $f_t>0$, the earliest schedule minimizes the shortfall at every opening and the latest maximizes it. With these purchase limits and yields, every schedule reaching the target produces shortfalls in at least four and at most eighteen of the 21 tests (Table 2). The largest shortfall occurs at a different opening under each schedule (Table C4).
+
+**Table C4. Simulated accumulation and largest twelve-month shortfall for schedules reaching USD 5 billion in September 2026**
+
+| Schedule | Purchases (USD million) | Reinvested interest (USD million) | Largest shortfall (USD million) | Test opening |
+|---|---:|---:|---:|---|
+| Earliest | 2,681.40 | 109.42 | 172.59 | May 2025 |
+| Proportional | 2,725.99 | 64.82 | 534.97 | June 2025 |
+| Latest | 2,769.13 | 21.68 | 1,363.25 | December 2025 |
+
+*Notes.* Purchases and interest sum to $K$ before rounding. Each test covers scheduled public payments and import-scaled sales under the assumptions in Section 4.4. The last column dates the start of the test with the largest shortfall.
+
+*Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, secs. I.A and II.1, and 2026g, table FTC) and Federal Reserve Bank of New York (2026, daily rates). [Monthly purchase limits](../reports/r1_2026_11_10/gross_flow_accounting_bounds.csv) · [Dollar yields and balances](../reports/r7_synthesis/monthly_accounts.csv) · [Payment requirements](../reports/r7_synthesis/reserve_stresses.csv) · [Schedule comparisons](../reports/study_audit_2026_11_25/checks.json)
+
+The four shortfalls under the earliest schedule arise in tests starting in February, April, May and June 2025. At all four openings the NBG would still have held the same assets as under full purchases. Both schedules cover the remaining seventeen tests. Under the joint stress in Table C3, however, the September 2026 shortfall would be USD 79.71 million under the earliest schedule and zero under full purchases.
