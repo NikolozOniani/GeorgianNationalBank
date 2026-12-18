@@ -152,13 +152,11 @@ Georgia’s Treasury owed USD 500 million in Eurobond principal on April 12, 202
 
 The NBG’s month-end schedules for December 2024 through September 2026 give net payments on foreign-currency loans, securities, and deposits by maturity interval (National Bank of Georgia 2026f, sec. II.1). Individual payers, currencies, and due dates are unreported. I assign each interval’s net payment to its end. The public-payment case covers binding NBG commitments and assumes the NBG meets any Treasury shortfall.
 
-The required opening balance is the largest cumulative excess of payments over usable receipts, floored at zero. With no outside financing, the September 2026 public schedule required USD 63.5 million for one month, USD 233.0 million for three, and USD 873.4 million for twelve. Currency, deposits, and securities could have supplied USD 6.643 billion if convertible at reported values into the payment currency by each due date (National Bank of Georgia 2026f, sec. I.A).[^reserve-payments]
+The required opening balance is the largest cumulative excess of payments over usable receipts, floored at zero. With no outside financing, the September 2026 public schedule implied opening requirements of USD 63.5 million for one month, USD 233.0 million for three, and USD 873.4 million for twelve (Table C1). Currency, deposits, and securities could have supplied USD 6.643 billion if convertible at reported values into the payment currency by each due date (National Bank of Georgia 2026f, sec. I.A).
 
 A discretionary intervention scenario repeats pandemic-era monthly net sales, scaled to goods imports. In a bank-support scenario, a solvent bank can draw up to the realizable value of eligible collateral to cover a shortfall after using its own liquid foreign currency and available replacement funding. Dollars bought at an NBG auction for the same payment reduce that claim dollar for dollar.
 
 At seven historical dates, reconstructed three-month IMF principal schedules matched subsequent repayments (International Monetary Fund n.d.). No approved receipt usable for repayment had a verified settlement date at any opening. Holding gross scheduled principal therefore gave the same opening balance in every case. The test verifies one creditor’s bills. Georgia’s national reserve requirement remains unidentified.[^payment-tests]
-
-[^reserve-payments]: The [maturity schedules](../reports/reserve_buffer_policy/scheduled_calls.csv) and [opening reserve components](../reports/reserve_buffer_policy/opening_assets.csv) give the amounts at each month-end. The September asset total includes the negative balance on other reserve assets and excludes gold, special drawing rights, and the IMF reserve position.
 
 [^payment-tests]: The [historical principal comparisons](../reports/buffer_validation/imf_scores.csv) pair each opening schedule with subsequent repayments. The dates when the IMF first published these versions of the schedules are unverified.
 
@@ -857,3 +855,37 @@ Table B6 varies the direct effect of purchases in the first four alternatives. T
 *Sources.* National Bank of Georgia (2025b and 2026c, table ExRD, 2026e, table FEX, and 2026j) and World Bank (2026, series NY.GDP.MKTP.CD). [Net purchases and GDP](../reports/r3_reopen_2026_11_16/model_panel.csv) · [Central results](../reports/r3_policy_feedback/endpoints.csv) · [Alternative assumptions](../reports/r3_policy_feedback/sensitivities.csv) · [Reversal thresholds](../reports/r7_synthesis/fx_reversals.csv)
 
 Two distinct restrictions produce the same September quote of 2.3481. Without pass-through to prices, the inflation forecast and the policy rate remain unchanged. When I omit only the parity term in (B5), the committee sets the rate 0.284 percentage points below the observed rate, but expected easing no longer affects the quote.
+
+### Appendix C. Reserve liquidity and financing
+
+#### C.1 Payment obligations and liquidity requirements
+
+The public payment schedule aggregates foreign currency obligations across payers (National Bank of Georgia 2026f, sec. II.1). I assume the NBG meets its own commitments and covers any Treasury shortfall. A Treasury payment from an account abroad requires no draw on reserves. For a payment from a Treasury deposit at the NBG, I charge reserves once, at settlement. The account used for each payment is unknown.
+
+I measure all amounts in millions of US dollars. Let $u_m$ denote net payments from reserves in month $m$ after the opening date, with outflows positive. Outside financing offsets a payment only to the extent available in the required currency by the due date. In the stress tests, I add discretionary net sales and any eligible bank claims that those sales leave uncovered.
+
+Let $A$ denote the value of opening assets that can be converted into the required currencies in time for settlement. Write cumulative net payments as $C_k=\sum_{m=1}^{k}u_m$, with $C_0=0$. With a zero operating floor, the minimum opening balance $L_H$ and shortfall $S_H$ over $H$ months are
+
+$$
+\text{(C1)}\qquad
+L_H=\max_{0\leq k\leq H} C_k,\qquad
+S_H=\max\{0,L_H-A\},\qquad H\in\{1,3,12\}.
+$$
+
+A later receipt cannot cover an earlier payment. The first shortfall occurs in the earliest month with $C_k>A$. Netting within a maturity interval can conceal a larger need before the interval ends.
+
+At end-September 2026, currency, deposits and securities totaled USD 6,642.53 million. After deducting USD 0.023 million for the negative balance on other reserve assets, I obtain USD 6,642.51 million. I exclude gold, special drawing rights and the IMF reserve position. Minimum purchases and reinvested interest together account for USD 5,957.73 million under the assumptions in Section 2.3, leaving USD 684.78 million under suspension (Table C1).
+
+**Table C1. Scheduled public payments and simulated balances under suspension as of September 30, 2026 (USD million)**
+
+| Residual maturity | Principal | Interest | Net payment | Cumulative net payments | Balance under suspension |
+|---|---:|---:|---:|---:|---:|
+| Up to 1 month | 38.16 | 25.35 | 63.50 | 63.50 | 621.28 |
+| Over 1 to 3 months | 137.65 | 31.90 | 169.55 | 233.05 | 451.73 |
+| Over 3 to 12 months | 428.61 | 211.73 | 640.33 | 873.38 | −188.60 |
+
+*Notes.* I reverse the sign of reported outflows and assign each interval’s net payment to its last month. Principal and interest are components of the payment. The last column gives $A-C_k$ with no outside financing, sales or bank support. A negative entry denotes a shortfall. Calculations use unrounded values.
+
+*Sources.* National Bank of Georgia (2026f, table RT, September 2026, sec. I.A, cells D23, D25 and D35, and sec. II.1, cells E54–G56). [Reported cells](../data/derived/episode_2026_11_09/reserve_liquidity_cells.csv) · [Cumulative schedules](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Simulated holdings](../reports/r7_synthesis/monthly_accounts.csv)
+
+With the import-scaled sales in Section 4.2, the first simulated shortfall under suspension is USD 148.69 million in February 2027. Moving public payments from months 1, 3 and 12 to months 1, 2 and 4 brings the first shortfall forward to January 2027 and raises it to USD 639.51 million. Cumulative net payments rise throughout the year under both calendars, so each requires the same [opening balance for twelve months](../reports/r7_synthesis/reserve_stresses.csv) of USD 3,316.61 million.
