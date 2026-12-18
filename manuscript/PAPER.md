@@ -128,13 +128,11 @@ At the end of September 2026, a dollar cost 2.6051 lari at the official rate and
 
 All three simulations in Figure 1 assume that NBG dollar purchases initially weaken the lari. With zero direct impact, the model reproduces the observed September 2026 rate of 2.6051 GEL per dollar under suspension. Reversing the sign of each purchase’s impact while retaining its central magnitude and half-life gives 2.8808. At that rate one lari would buy 9.57 percent fewer dollars than it did that month.
 
-If investors value the NBG’s ability to supply dollars in a shortage, lower reserves could raise the premium they require to hold lari. Holding the rest of the central simulation fixed, an additional September depreciation of $100\ln(2.6051/2.3558) \simeq 10.06$ log percentage points would erase the gain under suspension. A larger depreciation would reverse it. The effect of reserve holdings on the currency risk premium remains unidentified.
+If investors value the NBG’s ability to supply dollars in a shortage, lower reserves could raise the premium they require to hold lari. An additional depreciation of 10.06 log percentage points at the September month-end, holding the central policy path fixed, would erase the gain under suspension (Appendix B.6). A larger depreciation would reverse it. The effect of reserve holdings on the currency risk premium remains unidentified.
 
-Shortening the half-life from ten months to three while holding the initial impact fixed reduces the September gain in dollars per lari from 10.58 to 5.32 percent because earlier purchases carry less weight. A separate calculation retains the ten-month half-life. The weighted sum of monthly net purchases, each expressed as a share of that year’s GDP, reached −4.66 percent in January 2021, its largest absolute value in 2020–24. If each additional dollar purchased moves the rate less once cumulative net buying exceeds that magnitude, the September gain is 8.29 percent.[^currency-sensitivity]
+Shortening the half-life from ten months to three while holding the initial impact fixed reduces the September gain in dollars per lari from 10.58 to 5.32 percent. With the ten-month half-life, the gain falls to 8.29 percent if each additional purchase has less impact once the weighted sum of net purchases exceeds its largest absolute value in 2020–24 (Table B6).
 
 A stronger lari under suspension could itself represent temporary overshooting. In their evaluation of Georgian intervention in 2020–24, Abel, Huang, Kolasa, and Linde (2025, paras. 23–29) simulate a deeper real depreciation in 2020–21 without intervention. When dealers have limited capacity to bear currency risk, dollar purchases can likewise dampen an appreciation driven by a temporary rise in demand for lari. If higher foreign earnings warrant a lasting appreciation, purchases could delay that adjustment. The lari’s fundamental value in 2025–26 and the extent of any overshooting remain unidentified.
-
-[^currency-sensitivity]: The [monthly net purchases and GDP series](../reports/r3_reopen_2026_11_16/model_panel.csv) give the inputs for the historical threshold. The [simulations with monetary feedback](../reports/r3_policy_feedback/sensitivities.csv) and [September exchange-rate comparisons](../reports/r7_synthesis/fx_reversals.csv) give the results for each change in assumptions.
 
 #### 3.5 Who gains or loses from a stronger lari?
 
@@ -802,3 +800,60 @@ Abel, Huang, Kolasa, and Linde (2025, para. 19, n. 2 and figure 13) estimate pas
 At the September 9, 2026 meeting, the central forecast of inflation twelve months ahead is 0.358 percentage points below baseline. With $m=2$ since the July decision, (B7) gives a rate gap of −0.275 percentage points. By month-end, expected easing raises the simulated quote from 2.3481 to 2.3558. The simulated September inflation gap of −0.166 percentage points combines a contribution of −0.190 from appreciation and +0.024 from domestic demand.[^feedback-prices]
 
 [^feedback-prices]: For Section 3.5, let $R_t$ denote the ratio of simulated to observed consumer price indices and $\pi_t^o$ observed annual inflation in percent. Then $R_t=R_{t-12}(100+\pi_t^o+\pi_t)/(100+\pi_t^o)$, with $R_t=1$ before suspension. The [central September ratio](../reports/r7_synthesis/monthly_accounts.csv) is 0.99833.
+
+#### B.6 Sensitivity and reversal conditions
+
+Under the central assumptions about persistence and monetary transmission, the sign of the September gain follows from the assumed sign of the purchase effect. Equations (B4)–(B7) are linear in the gaps. Multiplying the central impact $\beta$ by $c$ therefore scales the log exchange-rate gap, inflation gap and policy-rate gap by $c$ in every month.
+
+Let $T$ denote September 2026 and $D=-\tilde d_T=10.0601$ the central appreciation in log percentage points. To isolate the reversal threshold, I add a depreciation of $u$ log percentage points to the simulated quote at the September close, holding the policy path for each $c$ fixed. The percentage gain in dollars per lari relative to the observed quote is
+
+$$
+\text{(B8)}\qquad
+g_T(c,u)=100\left[\exp\!\left(\frac{cD-u}{100}\right)-1\right].
+$$
+
+The gain vanishes at $u=cD$ and becomes negative above that threshold. With $u=0$, halving and doubling the impact alone give gains of 5.16 and 22.29 percent, respectively. Reversing the sign ($c=-1$) reverses the log gap exactly. Converting back to percentages turns the central gain of 10.58 percent into a loss of 9.57 percent. An anticipated change in the currency premium could also affect earlier exchange rates and policy decisions. Its size remains unidentified.
+
+*Diminishing marginal effects.* I also allow the marginal effect of purchases to fall as net buying accumulates. Let $N_t^j$ denote net purchases on the observed path ($j=O$) or under suspension ($j=S$). I measure purchases and nominal GDP $G_t$ in millions of dollars, using each year’s GDP through 2024 and 2024 GDP thereafter. Starting from zero in December 2019, I accumulate net purchases as $s_t^j=2^{-1/10}s_{t-1}^j+100N_t^j/G_t$. The two paths coincide through December 2024.
+
+The largest absolute value of $s_t^O$ in 2020–24 was $K=4.66$ percent of GDP, attained during net selling in January 2021. I impose the same threshold on purchases and sales. The direct gap becomes
+
+$$
+\text{(B9)}\qquad
+d_t=\beta\left[f(s_t^S)-f(s_t^O)\right],\qquad
+f(s)=
+\begin{cases}
+s & |s|\le K,\\
+\operatorname{sgn}(s)K[1+\ln(|s|/K)] & |s|>K.
+\end{cases}
+$$
+
+Beyond $K$ the marginal effect falls to $K/|s|$ of its initial value. The weighted sum of observed net purchases first exceeds $K$ in December 2025. By September 2026, $s_T^O=10.81$, so the marginal effect is 43 percent of its initial value under (B9). Historical transactions determine $K$. I assume the rate at which the marginal effect declines beyond it.
+
+Table B6 varies the direct effect of purchases in the first four alternatives. The remaining ten retain the central direct effect and vary price adjustment or monetary transmission. Across these ten alternatives the September gain ranges from 10.37 to 10.95 percent.
+
+**Table B6. Sensitivity of the simulated lari, inflation and policy rate under suspension**
+
+| Change from central calibration | GEL per USD | September gain (%) | Mean gain (%) | Inflation gap (pp) | Policy-rate gap (pp) |
+|---|---:|---:|---:|---:|---:|
+| Central calibration | 2.3558 | 10.58 | 4.70 | −0.166 | −0.275 |
+| Zero purchase effect | 2.6051 | 0.00 | 0.00 | 0.000 | 0.000 |
+| Reversed purchase effect | 2.8808 | −9.57 | −4.40 | 0.166 | 0.275 |
+| Three-month half-life | 2.4734 | 5.32 | 2.77 | −0.110 | −0.135 |
+| Diminishing marginal effect | 2.4058 | 8.29 | 4.27 | −0.161 | −0.260 |
+| No pass-through to prices | 2.3481 | 10.95 | 4.85 | 0.000 | 0.000 |
+| Omit the parity term in (B5) | 2.3481 | 10.95 | 4.85 | −0.171 | −0.284 |
+| Six-month parity horizon | 2.3518 | 10.77 | 4.79 | −0.169 | −0.280 |
+| Twenty-four-month parity horizon | 2.3577 | 10.49 | 4.64 | −0.163 | −0.273 |
+| Faster pass-through, unchanged $\kappa$ | 2.3561 | 10.57 | 4.67 | −0.321 | −0.385 |
+| Faster pass-through, recalibrated $\kappa$ | 2.3602 | 10.37 | 4.58 | −0.482 | −0.580 |
+| No domestic demand effect ($\eta=0$) | 2.3595 | 10.41 | 4.65 | −0.188 | −0.363 |
+| Double the coefficient $\eta$ | 2.3537 | 10.68 | 4.74 | −0.150 | −0.220 |
+| Policy response $\phi=1.1$ | 2.3543 | 10.65 | 4.73 | −0.173 | −0.218 |
+| Policy response $\phi=2.0$ | 2.3572 | 10.52 | 4.67 | −0.159 | −0.335 |
+
+*Notes.* All columns refer to September 2026 except the mean gain, which weights the 21 month-ends equally. Gains are relative to observed dollars per lari at each date. The last two columns give suspension less observed, in percentage points. Each row removes minimum purchases, retains sales and sets $u=0$. Expectations and liquidity provision follow Appendix B.5. The parity horizon changes the number of expected rates in (B5), keeping the divisor at twelve. Faster pass-through reduces the mean exchange-rate lag in (B6) from 21 to 15 months. Recalibrating $\kappa$ from 0.15528 to 0.23808 preserves the two-year inflation response in Table B5.
+
+*Sources.* National Bank of Georgia (2025b and 2026c, table ExRD, 2026e, table FEX, and 2026j) and World Bank (2026, series NY.GDP.MKTP.CD). [Net purchases and GDP](../reports/r3_reopen_2026_11_16/model_panel.csv) · [Central results](../reports/r3_policy_feedback/endpoints.csv) · [Alternative assumptions](../reports/r3_policy_feedback/sensitivities.csv) · [Reversal thresholds](../reports/r7_synthesis/fx_reversals.csv)
+
+Two distinct restrictions produce the same September quote of 2.3481. Without pass-through to prices, the inflation forecast and the policy rate remain unchanged. When I omit only the parity term in (B5), the committee sets the rate 0.284 percentage points below the observed rate, but expected easing no longer affects the quote.
