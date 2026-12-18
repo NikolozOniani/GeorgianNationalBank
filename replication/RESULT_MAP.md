@@ -124,6 +124,12 @@ For Table C1, reverse the signs of the September 2026 [NBG template cells](../da
 
 For the timing comparison, keep the scaled sales sequence and opening assets fixed. In the [monthly cash calculation](package/code/reserves.py), allocate the three public amounts to months 1, 3 and 12, then to months 1, 2 and 4. Check the first uncovered month, the gap in that month and the peak twelve-month requirement against the September 2026 [stress results](../reports/r7_synthesis/reserve_stresses.csv) for `scaled_sales` and `early_public_dues`.
 
+### Appendix C.2 additions after 1.0.0-rc.2
+
+The [candidate inputs](package/data/payments.csv) cover three-month principal due and repaid. For Table C2, check [schedule coverage](../reports/buffer_validation/schedule_coverage.csv) at all seven openings and reconcile the [dated transactions](../reports/buffer_validation/imf_events.csv) with [annual totals](../reports/buffer_validation/transaction_coverage.csv). Use only [financing known at the opening](../reports/buffer_validation/origins.csv) when comparing the two rules. For the last column, group repayments less drawings by day, accumulate in date order and take the maximum including zero. Check the January and March 2010 dates, [all three horizons](../reports/buffer_validation/imf_scores.csv) and [single-quarter omissions](../reports/buffer_validation/leave_one_out.csv).
+
+For the separate dollar comparison, add the final semiannual coupon to principal and compare with the 2021Q2 securities row in Ministry of Finance of Georgia (2021, table 6). Use the [quarterly rounding interval](../reports/buffer_validation/bond_outcomes.csv). Reproduce both comparisons with the [historical validation routine](../src/validate_historical_buffer.py).
+
 ## Direct source comparisons
 
 Use the paper’s references for quoted facts. The October sale and March BMatch disclosure come from NBG (2024a, 2025a). The gold attribution and audited interest totals use NBG (2026a, p. 27, financial statements p. 6 and notes 8 and 26). The transferred response uses Adler, Lisack and Mano (2015, table A11, column 4) and the 2024 GDP series from World Bank (2026). Abel et al. (2025, para. 19, figure 13 and paras. 23–29) supply the inflation benchmark and historical interpretation. The adequacy weights and range use IMF (2016, para. 19 and Annex I). The reported optima and spread calibration use Cangul and Abel (2026, paras. 1–4, 12–13 and Annex I). The loss scale uses IMF (2026b, table 1) and bond pricing uses Ministry of Finance (2026a, p. 4 and 2026b, cover).

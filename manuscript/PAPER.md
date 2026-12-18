@@ -156,9 +156,7 @@ The required opening balance is the largest cumulative excess of payments over u
 
 A discretionary intervention scenario repeats pandemic-era monthly net sales, scaled to goods imports. In a bank-support scenario, a solvent bank can draw up to the realizable value of eligible collateral to cover a shortfall after using its own liquid foreign currency and available replacement funding. Dollars bought at an NBG auction for the same payment reduce that claim dollar for dollar.
 
-At seven historical dates, reconstructed three-month IMF principal schedules matched subsequent repayments (International Monetary Fund n.d.). No approved receipt usable for repayment had a verified settlement date at any opening. Holding gross scheduled principal therefore gave the same opening balance in every case. The test verifies one creditor’s bills. Georgia’s national reserve requirement remains unidentified.[^payment-tests]
-
-[^payment-tests]: The [historical principal comparisons](../reports/buffer_validation/imf_scores.csv) pair each opening schedule with subsequent repayments. The dates when the IMF first published these versions of the schedules are unverified.
+For seven historical quarters, scheduled IMF principal equaled the total Georgia subsequently repaid (International Monetary Fund n.d.). Because no eligible receipt had a verified settlement date at the start of any quarter, the cash requirement equaled gross scheduled principal in all seven cases (Appendix C.2). These comparisons leave Georgia’s national reserve requirement unidentified.
 
 #### 4.2 The September coverage threshold
 
@@ -367,15 +365,19 @@ Cinelli, Carlos, and Chad Hazlett. 2020. “Making Sense of Sensitivity: Extendi
 
 Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
 
+International Monetary Fund. 2009. “IMF Executive Board Completes Fourth Review Under the Stand-by Arrangement for Georgia and Modifies Performance Criterion.” Press Release 09/456, December 11. Accessed December 18, 2026. [Board decision](https://www.imf.org/en/news/articles/2015/09/14/01/49/pr09456).
+
 International Monetary Fund. 2016. *Guidance Note on the Assessment of Reserve Adequacy and Related Considerations*. IMF Policy Paper, para. 19 and Annex I. Accessed December 9, 2026. [Guidance note](https://www.imf.org/external/np/pp/eng/2016/060316.pdf#page=14).
 
 International Monetary Fund. 2026a. *Assessing Reserve Adequacy*. IMF DataMapper, April 2026 edition, Georgia, reserves relative to the ARA metric, series Reserves_ARA, 2025 observation. Retrieved November 9, 2026. [DataMapper](https://www.imf.org/external/datamapper/datasets/ARA) · [Dated extract](../data/derived/episode_2026_11_09/imf_ara_published.csv).
 
 International Monetary Fund. 2026b. *Georgia: 2026 Article IV Consultation—Press Release; Staff Report; and Statement by the Executive Director for Georgia*. IMF Country Report 26/133, table 1, p. 24. [DOI](https://doi.org/10.5089/9798229048385.002) · [Staff report, table 1](https://www.imf.org/-/media/files/publications/cr/2026/english/1geoea2026001.pdf#page=28).
 
-International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
+International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments and drawings. Accessed December 18, 2026. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
 
-Ministry of Finance of Georgia. 2011. *U.S.$500,000,000 6.875% Notes due 2021*. Prospectus, April 8, cover and conditions 4–5. [Issue prospectus](https://www.rns-pdf.londonstockexchange.com/rns/6239E_-2011-4-8.pdf).
+Ministry of Finance of Georgia. 2011. *U.S.$500,000,000 6.875% Notes due 2021*. Prospectus, April 8, cover and conditions 4–5. Accessed December 18, 2026. [Issue prospectus](https://www.rns-pdf.londonstockexchange.com/rns/6239E_-2011-4-8.pdf).
+
+Ministry of Finance of Georgia. 2021. *Public Debt of Georgia*. Statistical Bulletin 16, June, table 6, p. 13. Public Debt Management Department. Accessed December 18, 2026. [External debt service by creditor type](https://mof.ge/images/File/2021/biuletenebi/N16_ENG.pdf#page=13).
 
 Ministry of Finance of Georgia. 2026a. *Monthly Debt Report*. February, p. 4, “Eurobond 2031.” Retrieved November 15, 2026. [Issue terms](https://mof.ge/files/download/%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%A7%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%97%E1%83%95%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98%20%20%E1%83%97%E1%83%94%E1%83%91%E1%83%94%E1%83%A0%E1%83%95%E1%83%90%E1%83%9A%E1%83%98.pdf/5fa2c4d8-f0de-4e3e-ae50-4f1845f47124#page=6).
 
@@ -889,3 +891,33 @@ At end-September 2026, currency, deposits and securities totaled USD 6,642.53 mi
 *Sources.* National Bank of Georgia (2026f, table RT, September 2026, sec. I.A, cells D23, D25 and D35, and sec. II.1, cells E54–G56). [Reported cells](../data/derived/episode_2026_11_09/reserve_liquidity_cells.csv) · [Cumulative schedules](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Simulated holdings](../reports/r7_synthesis/monthly_accounts.csv)
 
 With the import-scaled sales in Section 4.2, the first simulated shortfall under suspension is USD 148.69 million in February 2027. Moving public payments from months 1, 3 and 12 to months 1, 2 and 4 brings the first shortfall forward to January 2027 and raises it to USD 639.51 million. Cumulative net payments rise throughout the year under both calendars, so each requires the same [opening balance for twelve months](../reports/r7_synthesis/reserve_stresses.csv) of USD 3,316.61 million.
+
+#### C.2 Historical validation of payment schedules
+
+I test whether allowing for receipts in (C1) reduces the opening balance needed to repay IMF principal. I selected seven quarters before calculating the errors, including 2018Q3 as a comparison quarter. I use the IMF’s expectations-based schedule for Georgia as of each preceding quarter-end because the obligations-based series returned no observations. Each schedule extends beyond twelve months. The dates when the IMF first published these versions are unknown, so the comparison is retrospective.[^historical-sample]
+
+[^historical-sample]: The [selection criteria](../research/HISTORICAL_BUFFER_VALIDATION.md) exclude the 2008, 2009 and 2020 episodes used to develop the payment tests. The [schedule coverage](../reports/buffer_validation/schedule_coverage.csv) distinguishes periods with no principal due from missing schedules.
+
+I apply (C1) on transaction dates in special drawing rights (SDR), assuming zero initial cash outside reserves. At each quarter-end I count only receipts already approved for Georgia, usable for repayment and documented to arrive on a specified date. None met all three conditions. The rule therefore required the same opening balance as holding gross scheduled principal in every quarter (Table C2).
+
+**Table C2. Three-month IMF principal payments and conditional liquidity requirements (SDR million)**
+
+| Quarter | Scheduled principal | Principal repaid | IMF drawings | Peak need with drawings |
+|---|---:|---:|---:|---:|
+| 2010Q1 | 4.0500 | 4.0500 | 144.6 | 3.1500 |
+| 2012Q1 | 25.2625 | 25.2625 | 0.0 | 25.2625 |
+| 2013Q1 | 53.4125 | 53.4125 | 0.0 | 53.4125 |
+| 2014Q1 | 57.5250 | 57.5250 | 0.0 | 57.5250 |
+| 2018Q3 | 10.0000 | 10.0000 | 0.0 | 10.0000 |
+| 2021Q2 | 0.0000 | 0.0000 | 78.0 | 0.0000 |
+| 2022Q1 | 0.0000 | 0.0000 | 0.0 | 0.0000 |
+
+*Notes.* Principal excludes interest and charges. The final column gives the largest cumulative excess of repayments over drawings, floored at zero, assuming each drawing was fully usable upon receipt. With no access to drawings, the required balance equals principal repaid.
+
+*Sources.* International Monetary Fund (n.d., Georgia, projected payments and transactions with the Fund). [Dated payments and drawings](../reports/buffer_validation/imf_events.csv) · [Financing available at each opening](../reports/buffer_validation/origins.csv) · [Comparisons at all horizons](../reports/buffer_validation/imf_scores.csv)
+
+Only in 2010Q1 did the timing of receipts lower the three-month requirement. The IMF authorized immediate access to SDR 47.3 million in December 2009 without specifying a payment date (International Monetary Fund 2009, para. 2). Georgia repaid SDR 0.90 million on January 22 and SDR 2.25 million on January 25 before drawing the funds on January 28. A second drawing of SDR 97.3 million followed the final repayment of SDR 0.90 million on March 22 (International Monetary Fund n.d., 2010 transactions). If the January drawing was available for the March payment, the requirement peaked in January at SDR 3.15 million. Both rules placed the peak two months later and overstated it by SDR 0.90 million.[^historical-errors]
+
+[^historical-errors]: Scheduled and paid principal totals agree over one, three and twelve months at all seven openings. These horizons overlap. Omitting any one quarter leaves the two rules [tied on uncovered payments and excess balances](../reports/buffer_validation/leave_one_out.csv).
+
+A separate check uses Georgia’s dollar bond due April 12, 2021. The USD 500 million principal and final semiannual coupon at an annual rate of 6.875 percent imply a payment of USD 517.1875 million (Ministry of Finance of Georgia 2011, conditions 4–5). The Ministry reported USD 517.2 million in external securities debt service for 2021Q2 (Ministry of Finance of Georgia 2021, table 6). The amounts agree at the reported precision. The quarterly total identifies neither the settlement account nor the amount the NBG supplied.
