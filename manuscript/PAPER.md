@@ -297,7 +297,7 @@ Section 4 identifies payments that additional reserves could cover during acquis
 
 Suppose the annual probability of a crisis under suspension is 10 percent, conditional on no earlier crisis. Using the first-crisis probabilities in Section 5.2, I obtain an expected discounted loss of GEL 2,960.6 million over the five years through September 2031, in December 2024 purchasing power. To cover the GEL 644.2 million forgone return, full purchases would have to lower that loss to GEL 2,316.4 million. The annual probability that yields this present value is 7.45 percent, a reduction of 2.55 percentage points (Table 3, panel B).
 
-If full purchases reduced annual risk by one percentage point, the insurance benefit would fall GEL 399.9 million short of the opportunity cost. A three-point reduction would yield a surplus of GEL 120.6 million. Halving the assumed loss at the first crisis raises the break-even reduction to 4.86 percentage points, so even a three-point decline would leave a shortfall.
+If full purchases reduced annual risk by one percentage point, the insurance benefit would fall GEL 399.9 million short of the opportunity cost. A three-point reduction would yield a surplus of GEL 120.6 million. Halving the assumed loss at the first crisis raises the break-even reduction to 4.86 percentage points, so even a three-point decline would leave a shortfall (Appendix C.7).
 
 The payment tests in Section 4 quantify the shortfalls that additional reserves could cover under stress. The effect of the purchases on the probability of a crisis remains unidentified.
 
@@ -1097,3 +1097,45 @@ The five years after acquisition account for 87.2 percent of the reference cost 
 The proportional USD 5 billion policy retains the same fraction $\theta=K/V_T$ of purchases each month (Appendix C.4). The dollars acquired under this policy, including reinvested interest, therefore total $\theta B_t$ at every date. At common prices, the cost of moving from that policy to full purchases is $(1-\theta)\mathcal{C}(B)$, or GEL 342.42 million in the reference case.
 
 The earliest and latest schedules in Table C4 also reach USD 5 billion. Only the acquisition term in (C10) differs between them. The earliest schedule holds more dollars during acquisition, leaving a smaller difference from full purchases. The incremental cost of full purchases is GEL 315.27 million relative to the earliest schedule and GEL 368.68 million relative to the latest.
+
+#### C.7 First-crisis losses and break-even probabilities
+
+Let $p$ denote the annual probability of a crisis conditional on no earlier crisis since September 30, 2026. I hold $p$ constant within each policy. The probability that the first crisis occurs in year $j$ is $p(1-p)^{j-1}$. I assign both policies the same loss $\ell$ in millions of September 2026 dollars. The loss includes later consequences of the crisis and any net cost of replenishing reserves. I count the loss once, at the end of year $j$. Using $Q_T$ from (C9), its expected present value over $n$ years in millions of December 2024 lari is
+
+$$
+\text{(C11)}\qquad
+\mathcal{L}_n(p)=Q_T\ell\sum_{j=1}^{n}\frac{p(1-p)^{j-1}}{(1+d)^j}.
+$$
+
+At $d=0$, the sum in (C11) equals the probability of at least one crisis, $1-(1-p)^n$. An annual risk of 10 percent implies a five-year risk of 40.95 percent.
+
+Let $p_0$ denote annual risk under the comparison policy. Full purchases break even at the annual probability $p^*$ for which the reduction in expected loss equals the additional opportunity cost in (C10).
+
+$$
+\text{(C12)}\qquad
+\mathcal{L}_n(p_0)-\mathcal{L}_n(p^*)=\mathcal{C}(b),
+\qquad 0\leq p^*\leq p_0.
+$$
+
+Higher annual risk raises the probability of a first crisis by every date. For a positive loss and a nonnegative discount rate, expected discounted loss therefore increases strictly with $p$. The solution is unique if $0\leq\mathcal{C}(b)\leq\mathcal{L}_n(p_0)$. Setting $p^*=0$ gives the maximum insurance benefit. Under the reference assumptions, this benefit falls short of GEL 644.18 million if annual risk under suspension is below about 1.86 percent.
+
+**Table C7. Break-even reductions in annual crisis probability under full purchases (percentage points)**
+
+| Comparison policy | Starting risk $p_0$ (%) | Loss of 5% of GDP | Loss of 10% of GDP | Loss of 20% of GDP |
+|---|---:|---:|---:|---:|
+| Suspension | 5 | 4.03 | 2.10 | 1.07 |
+| Suspension | 10 | 4.86 | 2.55 | 1.31 |
+| Suspension | 20 | 7.14 | 3.86 | 2.01 |
+| Proportional USD 5 billion | 5 | 2.22 | 1.14 | 0.57 |
+| Proportional USD 5 billion | 10 | 2.70 | 1.39 | 0.71 |
+| Proportional USD 5 billion | 20 | 4.08 | 2.14 | 1.09 |
+
+*Notes.* Entries are $100(p_0-p^*)$. Each row assigns $p_0$ to the indicated policy. I use the central calibration, a one-percentage-point annual return spread, a 3 percent real discount rate and five years through September 2031. The loss shares use a fixed 2025 GDP benchmark. Starting risks and loss shares are assumptions.
+
+*Sources.* International Monetary Fund (2026b, table 1, p. 24) reports 2025 nominal GDP of USD 38.1 billion. [Risk and loss assumptions](../research/r6_assumptions.json) · [Full purchase costs and insurance benefits](../reports/r7_synthesis/resource_frontier.csv) · [Incremental costs by policy](../reports/r7_frontier/insurance_hurdles.csv)
+
+With a starting annual risk of 10 percent and a loss of USD 3.81 billion, full purchases would have to lower five-year risk from 40.95 to 32.09 percent relative to suspension. Relative to the proportional policy, a decline from 40.95 to 36.25 percent would cover the smaller cost of GEL 342.42 million. I calculate these probabilities before rounding the annual thresholds in Table C7. The actual risk reduction remains unidentified.
+
+For a fixed annual reduction $\delta$, the decline in cumulative risk through year $j$ is $(1-p_0+\delta)^j-(1-p_0)^j$. For $j>1$, this difference shrinks as $p_0$ rises. A higher starting risk thus requires a larger annual reduction to avert the same expected loss.
+
+At the reference risk and loss, the required annual reduction relative to suspension is 2.54 percentage points under the conservative calibration, 2.55 under the central calibration and 2.57 under the aggressive calibration. Dividing (C12) by $Q_T$ cancels the common conversion factor on crisis losses and returns after September 2026. Only the acquisition term depends on the relative values $Q_t/Q_T$.
