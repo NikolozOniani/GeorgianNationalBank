@@ -275,7 +275,7 @@ Annual crisis risk, conditional on no earlier crisis, is assumed to be 10 percen
 
 *Sources.* The National Bank of Georgia reports market transactions (2026e, table FEX), exchange rates (2025b and 2026c, table ExRD), and policy rates (2026j). The Federal Reserve Bank of New York (2026) supplies the dollar reference rate. Panels B and C use the consumer price series of the National Statistics Office of Georgia (2026) and the 2025 GDP benchmark from the International Monetary Fund (2026b, table 1). [Monthly balances and interest](../reports/r7_synthesis/monthly_accounts.csv) · [Funding and revaluation calculations](../reports/r7_synthesis/funding_accounts.csv) · [Insurance benefits and break-even calculations](../reports/r7_synthesis/resource_frontier.csv) · [Break-even calculations by reserve policy](../reports/r7_frontier/insurance_hurdles.csv)
 
-Auction terms imply GEL 11.52 million in accrued interest on all listed NBG certificates of deposit over the episode (National Bank of Georgia 2026k, table CDA). Banks could also hold the lari in settlement balances or borrow less from the NBG, reducing its refinancing income. The marginal funding mix remains unknown.
+Auction terms imply GEL 11.52 million in accrued interest on all listed NBG certificates of deposit over the episode (National Bank of Georgia 2026k, table CDA). Banks could also hold the lari in settlement balances or borrow less from the NBG. If half the proceeds displaced refinancing loans, the NBG would have incurred a net interest expense of GEL 21.14 million under the central calibration and earned net interest of GEL 8.52 million under the aggressive calibration (Appendix C.5). The marginal funding mix remains unknown.
 
 At the September closing rate of 2.6051 GEL per dollar, the acquired dollars and reinvested earnings would have been worth GEL 424.58 million less than at their acquisition and accrual rates. Including this revaluation brings the modeled loss under half remuneration to GEL 453.26 million.
 
@@ -393,7 +393,7 @@ National Bank of Georgia. 2025a. “NBG Boosts International Reserves by USD 1.3
 
 National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2001–2025 worksheet for historical comparisons and 2024 and 2025 worksheets for the December 2024 opening rate and 2025 month-ends. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
 
-National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, p. 6, note 8 (“Monetary Gold”), and note 26 (“Related Party Transactions”). Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
+National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, p. 6, notes 8 (“Monetary Gold”), 23 (“Debt Securities Issued”), 26 (“Related Party Transactions”) and 27 (“Liabilities Related to Financing Activities”). Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
 
 National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, rows 8 (exports of goods and services) and 39 (reserve assets), and detailed presentation, rows 377–379 (reserve income) and 838 (monetary gold transactions). Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
 
@@ -858,6 +858,8 @@ Two distinct restrictions produce the same September quote of 2.3481. Without pa
 
 ### Appendix C. Reserve liquidity and financing
 
+**Part I. Reserve liquidity**
+
 #### C.1 Payment obligations and liquidity requirements
 
 The public payment schedule aggregates foreign currency obligations across payers (National Bank of Georgia 2026f, sec. II.1). I assume the NBG meets its own commitments and covers any Treasury shortfall. A Treasury payment from an account abroad requires no draw on reserves. For a payment from a Treasury deposit at the NBG, I charge reserves once, at settlement. The account used for each payment is unknown.
@@ -1000,3 +1002,52 @@ For each month-end test in Section 4.4, I add $B_t$ to usable assets under suspe
 *Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, secs. I.A and II.1, and 2026g, table FTC) and Federal Reserve Bank of New York (2026, daily rates). [Monthly purchase limits](../reports/r1_2026_11_10/gross_flow_accounting_bounds.csv) · [Dollar yields and balances](../reports/r7_synthesis/monthly_accounts.csv) · [Payment requirements](../reports/r7_synthesis/reserve_stresses.csv) · [Schedule comparisons](../reports/study_audit_2026_11_25/checks.json)
 
 The four shortfalls under the earliest schedule arise in tests starting in February, April, May and June 2025. At all four openings the NBG would still have held the same assets as under full purchases. Both schedules cover the remaining seventeen tests. Under the joint stress in Table C3, however, the September 2026 shortfall would be USD 79.71 million under the earliest schedule and zero under full purchases.
+
+**Part II. Financing and welfare calculations**
+
+#### C.5 Lari financing, reserve income and revaluation
+
+Panel A of Table 3 compares full purchases with suspension. The March 2026 sale cancels in the comparison. Let $B_t$ be the dollar balance in Appendix C.4 with $x_t=P_t^{\min}$ and $D_t$ the cumulative lari cost of acquiring those dollars. Both start at zero and are measured in millions. With $E_t$ the observed month-end exchange rate in lari per dollar and $y_t$ the assumed annual dollar yield in percent,
+
+$$
+\text{(C6)}\qquad
+B_t=(1+y_t/1200)B_{t-1}+x_t,\qquad
+D_t=D_{t-1}+E_tx_t.
+$$
+
+Interest accrues on opening balances. I reinvest dollar earnings and hold lari principal at acquisition cost. Let $I$ denote interest on the acquired dollars valued at each accrual date, and $F(i)$ the cost of financing the entire lari principal at annual rates $i_t$ in percent. In millions of nominal lari,
+
+$$
+\text{(C7)}\qquad
+I=\sum_{t=1}^{T}E_t B_{t-1}\frac{y_t}{1200},\qquad
+F(i)=\sum_{t=1}^{T}D_{t-1}\frac{i_t}{1200}.
+$$
+
+I assume a constant share $a$ of the lari either earns the observed policy rate or displaces NBG loans to banks. In the latter case, $i_t$ is the simulated policy rate under suspension (Appendix B.5). The remaining balances earn zero. Net interest expense $aF(i)-I$ vanishes at $a=I/F(i)$. The actual share is unknown.[^certificate-interest]
+
+Only dollars held at the start of a month are subject to that month’s exchange-rate change. Summing (C6) in lari gives the cumulative revaluation $M$,
+
+$$
+\text{(C8)}\qquad
+M=\sum_{t=1}^{T} B_{t-1}(E_t-E_{t-1})
+=E_TB_T-D_T-I.
+$$
+
+At the September 2026 close, the USD 5,957.73 million balance is worth GEL 15,520.49 million, including reinvested interest. The revaluation loss of GEL 424.58 million exceeds reserve income of GEL 368.49 million. The difference of GEL 56.09 million equals the shortfall relative to the acquisition cost of GEL 15,576.58 million. The NBG’s cost including revaluation is therefore $D_T+aF(i)-E_TB_T$ (Table C5).
+
+**Table C5. Conditional NBG financing costs and break-even values, January 2025–September 2026**
+
+| Financing assumption | Share for zero net interest (%) | Net interest cost (GEL million) | Cost including revaluation (GEL million) | Break-even closing rate (GEL per USD) |
+|---|---:|---:|---:|---:|
+| Interest paid at the observed policy rate | 46.39 | 28.68 | 453.26 | 2.6812 |
+| Displaced lending, conservative | 46.39 | 28.68 | 453.26 | 2.6812 |
+| Displaced lending, central | 47.29 | 21.14 | 445.72 | 2.6799 |
+| Displaced lending, aggressive | 51.18 | −8.52 | 416.05 | 2.6749 |
+
+*Notes.* The last three columns set $a=0.5$. Costs are undiscounted. A negative cost denotes income. The closing rate that equates asset value to principal plus financing expense is $[D_T+aF(i)]/B_T$, holding purchase prices, interest accruals and policy rates fixed.
+
+*Sources.* National Bank of Georgia (2025b and 2026c, table ExRD, 2026e, table FEX, and 2026j) and Federal Reserve Bank of New York (2026, daily rates). [Simulated policy rates](../reports/r3_policy_feedback/monthly.csv) · [Monthly balances and accruals](../reports/r7_synthesis/monthly_accounts.csv) · [Financing and revaluation](../reports/r7_synthesis/funding_accounts.csv)
+
+Under the aggressive calibration, lower policy rates under suspension reduce forgone lending income. Displacing loans with half the lari then yields net interest income of GEL 8.52 million. Even in this case the observed closing rate of 2.6051 is below the break-even rate of 2.6749. The NBG’s valuation loss alone cannot establish a national resource cost.
+
+[^certificate-interest]: I accrue the discount on each listed certificate of deposit at a constant effective rate from issue through the day before maturity (National Bank of Georgia 2026k, table CDA). For 2025, the [reconstructed interest](../reports/r4_2026_11_12/cd_reconciliation.csv) rounds to the audited GEL 4.772 million. The reconstructed year-end carrying amount of GEL 59.361 million exceeds the reported GEL 59.350 million by GEL 0.011 million (National Bank of Georgia 2026a, financial statements, notes 23 and 27). The discrepancy remains unexplained.
