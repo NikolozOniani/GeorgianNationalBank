@@ -291,7 +291,7 @@ I assume the first crisis would cost Georgia USD 3.81 billion in September 2026 
 
 Section 4 identifies payments that additional reserves could cover during acquisition. The reference case assigns zero additional crisis benefit to that period and zero residual resource gain to higher holdings after September 2031.
 
-[^national-cost]: The [present values of forgone returns and insurance benefits](../reports/r7_synthesis/resource_frontier.csv) use the [monthly reserve balances, exchange rates, and consumer prices](../reports/r7_synthesis/monthly_accounts.csv). The model maintains the difference in holdings even after a crisis. The stipulated loss includes any net cost of drawing down and replenishing reserves.
+[^national-cost]: Appendix C.6 derives the opportunity cost and shows how it varies with the purchase schedule. The model maintains the difference in holdings even after a crisis. The stipulated loss includes any net cost of drawing down and replenishing reserves.
 
 #### 5.3 Break-even for the full purchase policy
 
@@ -1051,3 +1051,49 @@ At the September 2026 close, the USD 5,957.73 million balance is worth GEL 15,52
 Under the aggressive calibration, lower policy rates under suspension reduce forgone lending income. Displacing loans with half the lari then yields net interest income of GEL 8.52 million. Even in this case the observed closing rate of 2.6051 is below the break-even rate of 2.6749. The NBG’s valuation loss alone cannot establish a national resource cost.
 
 [^certificate-interest]: I accrue the discount on each listed certificate of deposit at a constant effective rate from issue through the day before maturity (National Bank of Georgia 2026k, table CDA). For 2025, the [reconstructed interest](../reports/r4_2026_11_12/cd_reconciliation.csv) rounds to the audited GEL 4.772 million. The reconstructed year-end carrying amount of GEL 59.361 million exceeds the reported GEL 59.350 million by GEL 0.011 million (National Bank of Georgia 2026a, financial statements, notes 23 and 27). The discrepancy remains unexplained.
+
+#### C.6 The national opportunity cost of reserve accumulation
+
+Let $\sigma$ denote the annual return on an alternative foreign investment less the reserve yield, net of differences in risk and maturity. Whether Georgia could have earned a positive spread on the amounts purchased is unknown. I apply the assumed spread to the difference in dollar holdings between policies. Interest paid to residents and the revaluation of existing assets in Appendix C.5 do not enter this external return.
+
+I value each policy at the exchange rate $E_t^S$ in lari per dollar and the consumer price index $J_t^S$ under suspension. The exchange rate incorporates monetary feedback (Appendix B.5). The index follows observed prices through December 2024, when it equals one. Let $\pi_t^O$ denote observed twelve-month inflation in percent and $\pi_t$ the simulated gap in percentage points from (B6). Write $Q_t$ for the December 2024 value in lari of a dollar received in month $t$. With an annual real discount rate $d$,
+
+$$
+\text{(C9)}\qquad
+J_t^S=J_{t-12}^S\left(1+\frac{\pi_t^O+\pi_t}{100}\right),\qquad
+Q_t=\frac{E_t^S}{J_t^S(1+d)^{t/12}}.
+$$
+
+Under the central calibration, the simulated September 2026 exchange rate of 2.3558 lari per dollar and price index of 1.0865 imply $Q_T=2.0589$ at a 3 percent discount rate.
+
+Let $b_t$ denote additional holdings in millions of dollars at the end of month $t$, including reinvested reserve income. For full purchases relative to suspension, $b_t=B_t$ in (C6). From January 2025 ($t=1$) through September 2026 ($T=21$), I value the forgone return on opening balances at each month-end. I then hold the balance difference, exchange rate and price level fixed and count the annual return each September for $n$ years. With $\sigma$ and $d$ in decimals, the present value in millions of December 2024 lari is
+
+$$
+\text{(C10)}\qquad
+\mathcal{C}(b)=
+\frac{\sigma}{12}\sum_{t=1}^{T}Q_tb_{t-1}
++\sigma Q_T b_T\sum_{j=1}^{n}(1+d)^{-j}.
+$$
+
+The five years after acquisition account for 87.2 percent of the reference cost (Table C6). I assign no residual gain or loss to the principal at the end of the comparison. If the alternative earns the reserve yield, both terms vanish.
+
+**Table C6. Forgone external returns under full purchases relative to suspension (millions of December 2024 lari)**
+
+| Assumption | January 2025–September 2026 | After September 2026 | Total |
+|---|---:|---:|---:|
+| Reference case | 82.42 | 561.76 | 644.18 |
+| Conservative calibration | 86.47 | 603.90 | 690.37 |
+| Aggressive calibration | 75.61 | 491.35 | 566.97 |
+| Zero real discount rate | 85.63 | 645.88 | 731.51 |
+| 5 percent real discount rate | 80.40 | 513.49 | 593.89 |
+| Hold through September 2027 | 82.42 | 119.09 | 201.51 |
+| Hold through September 2029 | 82.42 | 346.97 | 429.39 |
+| Hold through September 2036 | 82.42 | 1,046.34 | 1,128.76 |
+
+*Notes.* All rows assume an annual return spread of one percentage point. The reference case uses the central calibration, a 3 percent real discount rate and five years of additional holdings through September 2031. Other rows vary the calibration, discount rate or holding period as indicated. Totals use unrounded amounts.
+
+*Sources.* National Statistics Office of Georgia (2026, national all-items index), National Bank of Georgia (2025b and 2026c, table ExRD, and 2026e, table FEX) and Federal Reserve Bank of New York (2026, daily rates). [Monthly balances, exchange rates and prices](../reports/r7_synthesis/monthly_accounts.csv) · [Present values by calibration and horizon](../reports/r7_synthesis/resource_frontier.csv) · [Costs by purchase policy](../reports/r7_frontier/insurance_hurdles.csv)
+
+The proportional USD 5 billion policy retains the same fraction $\theta=K/V_T$ of purchases each month (Appendix C.4). The dollars acquired under this policy, including reinvested interest, therefore total $\theta B_t$ at every date. At common prices, the cost of moving from that policy to full purchases is $(1-\theta)\mathcal{C}(B)$, or GEL 342.42 million in the reference case.
+
+The earliest and latest schedules in Table C4 also reach USD 5 billion. Only the acquisition term in (C10) differs between them. The earliest schedule holds more dollars during acquisition, leaving a smaller difference from full purchases. The incremental cost of full purchases is GEL 315.27 million relative to the earliest schedule and GEL 368.68 million relative to the latest.
