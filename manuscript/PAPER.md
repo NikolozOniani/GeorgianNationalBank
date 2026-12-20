@@ -313,11 +313,9 @@ Section 5.3 assumes 10 percent risk under suspension and requires a reduction of
 
 On January 22, 2026, Georgia priced a five-year USD 500 million Eurobond at a yield of 5.375 percent (Ministry of Finance of Georgia 2026a, p. 4). Only reserves accumulated before pricing enter the comparison. January trade dates are undisclosed, so I use the end-December 2025 gap of USD 2.468 billion between observed gross reserves and simulated holdings under suspension.
 
-With the benchmark yield fixed, the spread calibration of Cangul and Abel (2026, Annex I, pp. 10–11) implies a yield 32.99 basis points higher under suspension. Repricing the same coupons and principal at that yield lowers gross issue proceeds by USD 7.04 million. The difference falls to USD 3.54 million at half the assumed sensitivity of sovereign spreads to reserves and to zero if spreads are unresponsive. The issue alone cannot identify that sensitivity.[^sovereign-issue]
+With the benchmark yield fixed, the spread calibration of Cangul and Abel (2026, Annex I, pp. 10–11) implies a yield 32.99 basis points higher under suspension. Repricing the same coupons and principal at that yield lowers gross issue proceeds by USD 7.04 million. The difference falls to USD 3.54 million at half the assumed sensitivity of sovereign spreads to reserves and to zero if spreads are unresponsive (Appendix C.8, Table C8). The issue alone cannot identify that sensitivity.
 
 Reserves can cover a payment that would otherwise require emergency borrowing or go unpaid. The cost of replacement financing and the crisis loss averted offer two ways to value the same liquidity. Investors may already price that protection into the bond. Adding these valuations risks double counting. Section 3.5 covers only selected household expenditures and receipts. The net effect on national welfare remains unidentified.
-
-[^sovereign-issue]: With 2025 GDP and the two December reserve stocks in USD billions, the full yield increase is $575\ln[(38.1+6.159)/(38.1+3.691)]\simeq32.99$ basis points (Sections 4.6 and 5.2). The bond pays a 5.125 percent annual coupon in ten semiannual installments and returns principal on January 28, 2031 (Ministry of Finance of Georgia 2026b, cover). [Monthly reserve paths](../reports/r7_synthesis/monthly_accounts.csv) · [Issue proceeds by scenario](../reports/r7_synthesis/bond_channel.csv)
 
 ### 6. Conclusion
 
@@ -377,9 +375,9 @@ Ministry of Finance of Georgia. 2011. *U.S.$500,000,000 6.875% Notes due 2021*. 
 
 Ministry of Finance of Georgia. 2021. *Public Debt of Georgia*. Statistical Bulletin 16, June, table 6, p. 13. Public Debt Management Department. Accessed December 18, 2026. [External debt service by creditor type](https://mof.ge/images/File/2021/biuletenebi/N16_ENG.pdf#page=13).
 
-Ministry of Finance of Georgia. 2026a. *Monthly Debt Report*. February, p. 4, “Eurobond 2031.” Retrieved November 15, 2026. [Issue terms](https://mof.ge/files/download/%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%A7%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%97%E1%83%95%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98%20%20%E1%83%97%E1%83%94%E1%83%91%E1%83%94%E1%83%A0%E1%83%95%E1%83%90%E1%83%9A%E1%83%98.pdf/5fa2c4d8-f0de-4e3e-ae50-4f1845f47124#page=6).
+Ministry of Finance of Georgia. 2026a. *Monthly Debt Report*. February, pp. 3–4. Retrieved November 15, 2026. [Issue terms](https://mof.ge/files/download/%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%A7%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%97%E1%83%95%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98%20%20%E1%83%97%E1%83%94%E1%83%91%E1%83%94%E1%83%A0%E1%83%95%E1%83%90%E1%83%9A%E1%83%98.pdf/5fa2c4d8-f0de-4e3e-ae50-4f1845f47124#page=6).
 
-Ministry of Finance of Georgia. 2026b. *U.S.$500,000,000 5.125% Notes due 2031*. Offering circular, January 26, cover. Retrieved November 15, 2026. [Offering circular](https://mof.ge/files/download/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%20%E1%83%94%E1%83%95%E1%83%A0%E1%83%9D%E1%83%9D%E1%83%91%E1%83%9A%E1%83%98%E1%83%92%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%20%20%20%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%95%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%9E%E1%83%98%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98.pdf/484a187c-7dd5-4b50-b8fe-f33940dc7ca1#page=2).
+Ministry of Finance of Georgia. 2026b. *U.S.$500,000,000 5.125% Notes due 2031*. Offering circular, January 26, cover and “Overview.” Retrieved November 15, 2026. [Offering circular](https://mof.ge/files/download/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%20%E1%83%94%E1%83%95%E1%83%A0%E1%83%9D%E1%83%9D%E1%83%91%E1%83%9A%E1%83%98%E1%83%92%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%20%20%20%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%95%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%9E%E1%83%98%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98.pdf/484a187c-7dd5-4b50-b8fe-f33940dc7ca1#page=2).
 
 National Bank of Georgia. 2018–24. *Monetary Policy Report*. Quarterly issues, February 2018–October 2024. Retrieved November 18, 2026. [Report archive](https://nbg.gov.ge/en/publications/monetary-policy-reports) · [Issue dates and page references](../data/r3_rate_sources.json).
 
@@ -1139,3 +1137,52 @@ With a starting annual risk of 10 percent and a loss of USD 3.81 billion, full p
 For a fixed annual reduction $\delta$, the decline in cumulative risk through year $j$ is $(1-p_0+\delta)^j-(1-p_0)^j$. For $j>1$, this difference shrinks as $p_0$ rises. A higher starting risk thus requires a larger annual reduction to avert the same expected loss.
 
 At the reference risk and loss, the required annual reduction relative to suspension is 2.54 percentage points under the conservative calibration, 2.55 under the central calibration and 2.57 under the aggressive calibration. Dividing (C12) by $Q_T$ cancels the common conversion factor on crisis losses and returns after September 2026. Only the acquisition term depends on the relative values $Q_t/Q_T$.
+
+#### C.8 Sovereign bond pricing and the financing channel
+
+On January 22, 2026, Georgia priced its five-year Eurobond at a spread of 151.9 basis points over a benchmark yield of 3.856 percent. Relative to the April 2021 issue, the benchmark rose 305.5 basis points and the spread narrowed 55.5 basis points, raising the reoffer yield by 250 basis points to 5.375 percent (Ministry of Finance of Georgia 2026a, pp. 3–4). The two issues cannot isolate the effect of reserves on the spread from changes in fiscal prospects or investors’ appetite for risk.
+
+I use the last month-end before pricing because the timing of January purchases is unknown. In USD millions, observed gross reserves at end-December 2025 were $R^O=6{,}159.28$. The simulated balance under suspension was $R^S=3{,}691.34$. The difference comprises USD 2,432.50 million in minimum purchases and USD 35.44 million in reinvested interest under (C6).
+
+Let $\lambda$ denote the fraction of the calibrated slope $k$ in Appendix A.4 that applies to this issue. I scale reserves by 2025 nominal GDP $Y$ in USD millions. With the benchmark and other determinants of the spread fixed, adding the implied spread change to the observed yield $y^O$ gives the yield under suspension $y_\lambda^S$. Both yields are annual rates in decimals.
+
+$$
+\text{(C13)}\qquad
+y_\lambda^S=y^O+\lambda k\ln\!\left(\frac{Y+R^O}{Y+R^S}\right),
+\qquad y^O=0.05375,\quad k=0.0575,\quad Y=38{,}100.
+$$
+
+A positive value of $\lambda$ therefore implies a higher yield under suspension.
+
+The bond settled on January 28, 2026. The 5.125 percent annual coupon on USD 500 million implies ten semiannual payments of USD 12.8125 million, with principal due on January 28, 2031 (Ministry of Finance of Georgia 2026b, cover and “Overview”). Let $j$ count half-years from settlement. Discounting the payments at yield $y$ gives gross proceeds $P(y)$. The gain $\Delta P_\lambda$ measures additional proceeds relative to suspension, in USD millions.
+
+$$
+\text{(C14)}\qquad
+P(y)=\sum_{j=1}^{10}\frac{12.8125}{(1+y/2)^j}+\frac{500}{(1+y/2)^{10}},
+\qquad \Delta P_\lambda=P(y^O)-P(y_\lambda^S).
+$$
+
+At the reported yield, (C14) gives 98.916516 per USD 100 of principal, which rounds to the quoted price of 98.917. I use (C14) for both prices. Any gain accrues once at settlement. Coupon payments and the terms of outstanding debt remain unchanged.
+
+For the financing comparison, I assume that lari liabilities fund the entire December reserve difference. I hold both balances and the exchange rate fixed for five years from settlement. Reserves earn the Secured Overnight Financing Rate of December 31, 2025 ($u=0.0387$). A share $a$ of funding pays the December 18 auction rate on 91-day NBG certificates of deposit ($f=0.0809$). The remainder pays no interest. I hold both rates fixed and discount net interest at the end of each year $t$ at the observed bond yield. The break-even funding share $a_\lambda^*$ equates the present value of net payments to the proceeds gain.
+
+$$
+\text{(C15)}\qquad
+(R^O-R^S)(a_\lambda^* f-u)\sum_{t=1}^{5}(1+y^O/2)^{-2t}=\Delta P_\lambda.
+$$
+
+At zero sensitivity, the break-even share is simply $u/f$. Even the full slope raises that share by only 0.82 percentage points (Table C8).
+
+**Table C8. Conditional proceeds from the January 2026 issue and break-even funding shares**
+
+| Share of slope (%) | Yield increase (basis points) | Yield (%) | Gross proceeds (USD million) | Proceeds gain (USD million) | Break-even funding share (%) |
+|---|---:|---:|---:|---:|---:|
+| 0 | 0.00 | 5.375 | 494.58 | 0.00 | 47.84 |
+| 50 | 16.50 | 5.540 | 491.05 | 3.54 | 48.25 |
+| 100 | 32.99 | 5.705 | 487.54 | 7.04 | 48.66 |
+
+*Notes.* Each row assumes a fraction of the calibrated slope. Yields and gross proceeds refer to suspension. Yield increases are relative to the observed yield. Gains use unrounded proceeds before fees. The actual share of funding remunerated at the certificate rate is unknown.
+
+*Sources.* National Bank of Georgia (2026d, table OIR, 2026e, table FEX, and 2026k, table CDA), Federal Reserve Bank of New York (2026, daily rates), International Monetary Fund (2026b, table 1, p. 24) and Cangul and Abel (2026, Annex I, pp. 10–11). [Issue terms](../research/r6_bond_terms.json) · [Monthly reserve paths](../reports/r7_synthesis/monthly_accounts.csv) · [Interest rates](../reports/r4_2026_11_12/conditional_carry.csv) · [Issue proceeds and funding shares](../reports/r7_synthesis/bond_channel.csv)
+
+If half the funding paid the certificate rate, the present value of interest expense less reserve income would be USD 18.47 million. Even at the full calibrated slope, the issue would leave USD 11.43 million uncovered. This financing shortfall is distinct from the forgone external returns in Appendix C.6. I exclude the proceeds gain from the insurance calculation in Appendix C.7 because the spread may already reflect the protection that reserves provide.
