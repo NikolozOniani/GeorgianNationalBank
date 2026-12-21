@@ -140,7 +140,7 @@ A USD 100 invoice would cost GEL 260.51 at the observed September 2026 month-end
 
 I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025a, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched (Table D1). The survey records transfers from abroad in lari. Their original currency and any adjustment by senders are unknown.
 
-The central simulation puts the September national price level 0.167 percent below its observed level. Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. It would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D).[^household-exposure]
+The central simulation puts the September national price level 0.167 percent below its observed level (Appendix D.3). Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. It would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D).[^household-exposure]
 
 [^household-exposure]: The [monthly results by household group](../reports/r7_synthesis/household_incidence.csv) report the simulated basket savings and transfer losses separately.
 
@@ -797,9 +797,7 @@ Abel, Huang, Kolasa, and Linde (2025, para. 19, n. 2 and figure 13) estimate pas
 
 *Sources.* National Bank of Georgia (2026c, table ExRD, 2026e, table FEX, and 2026j) and National Statistics Office of Georgia (2026, Georgia worksheet, row 5). [Calibration](../reports/r3_policy_feedback/calibration.csv) · [Monthly forecasts and outcomes](../reports/r3_policy_feedback/monthly.csv) · [Impulse responses](../reports/r3_policy_feedback/impulses.csv)
 
-At the September 9, 2026 meeting, the central forecast of inflation twelve months ahead is 0.358 percentage points below baseline. With $m=2$ since the July decision, (B7) gives a rate gap of −0.275 percentage points. By month-end, expected easing raises the simulated quote from 2.3481 to 2.3558. The simulated September inflation gap of −0.166 percentage points combines a contribution of −0.190 from appreciation and +0.024 from domestic demand.[^feedback-prices]
-
-[^feedback-prices]: For Section 3.5, let $R_t$ denote the ratio of simulated to observed consumer price indices and $\pi_t^o$ observed annual inflation in percent. Then $R_t=R_{t-12}(100+\pi_t^o+\pi_t)/(100+\pi_t^o)$, with $R_t=1$ before suspension. The [central September ratio](../reports/r7_synthesis/monthly_accounts.csv) is 0.99833.
+At the September 9, 2026 meeting, the central forecast of inflation twelve months ahead is 0.358 percentage points below baseline. With $m=2$ since the July decision, (B7) gives a rate gap of −0.275 percentage points. By month-end, expected easing raises the simulated quote from 2.3481 to 2.3558. The simulated September inflation gap of −0.166 percentage points combines a contribution of −0.190 from appreciation and +0.024 from domestic demand. Appendix D.3 derives the corresponding price-level difference.
 
 #### B.6 Sensitivity and reversal conditions
 
@@ -1252,3 +1250,36 @@ With nine matches, unmatched consumption averages GEL 322.15 per household per m
 *Sources.* National Statistics Office of Georgia (2025a, purchase diary and expenditure file, 2025c, table 4.5, and 2026, Georgia worksheet). [Category matches](../reports/r5_2026_11_13/crosswalk.csv) · [Spending by category](../reports/r5_2026_11_13/category_exposures.csv) · [Group estimates](../reports/r5_2026_11_13/groups.csv)
 
 The nine categories cover a smaller share of total consumption in rural than in urban areas. Noncash consumption averages GEL 207.58 per month in rural households and GEL 26.56 in urban households. Restricting the denominator to cash consumption reverses the ranking. Coverage rises to 84.57 percent in rural areas and 79.70 percent in urban areas. The price response of unmatched consumption to appreciation remains unknown.
+
+**Part II. Conditional household incidence**
+
+#### D.3 Exchange-rate transmission to household expenditure
+
+To price the same basket under both policies, I convert the twelve-month inflation gap $\pi_t$ in (B6) into a price-level ratio. Let $J_t^S$ and $J_t^O$ denote the simulated CPI under suspension and the observed CPI, respectively. Dividing the first identity in (C9) by its observed counterpart gives
+
+$$
+\text{(D3)}\qquad
+R_t\equiv\frac{J_t^S}{J_t^O}
+=R_{t-12}\left(1+\frac{\pi_t}{100+\pi_t^O}\right),
+\qquad R_t=1\ \text{through December 2024}.
+$$
+
+Observed inflation $\pi_t^O$ is in percent and $\pi_t$ in percentage points. The central simulation puts the September 2025 price level 0.0097 percent below its observed value. A year later, simulated inflation is 5.402 percent against an observed 5.568 percent. Carrying forward the earlier price difference gives $R_t=0.998330$ in September 2026, a price level 0.167 percent below the observed level.[^household-prices]
+
+Let $R_{jt}$ be the corresponding price ratio for category $j$. Holding quantities fixed, I calculate the saving under suspension on the nine categories in (D2). In lari per household per month at 2024 survey prices, the saving for group $g$ is
+
+$$
+\text{(D4)}\qquad
+S_{gt}=\sum_{j\in\mathcal M}\bar b_{gj}(1-R_{jt})
+=B_g(1-R_t)\quad\text{if }R_{jt}=R_t\text{ for all }j.
+$$
+
+Section 3.5 assumes the same proportional price change in every matched category. Differences in savings across groups then reflect only differences in matched spending. In September 2026 the central simulation implies a mean saving of GEL 1.64 across all households and GEL 1.97 among transfer recipients. With no retail price response, both savings are zero.
+
+The historical regressions offer little basis for assigning category-specific responses. For food, the estimated slope of monthly inflation on negative changes in log GEL per dollar is −0.080 contemporaneously, −0.355 at a one-month lag and 0.154 at three months. These separate estimates for 2020–24 cannot be summed to obtain a cumulative response or attributed to NBG purchases.[^household-slopes]
+
+As a sensitivity test, I hold the central exchange-rate path fixed and set $1-R_{jt}=0.25(1-E_t^S/E_t)$ for each matched category. The simulated September 2026 rate in lari per dollar is 9.57 percent below the observed rate. A quarter of that difference implies a retail price decline of 2.39 percent, raising monthly savings to GEL 23.54 across all households and GEL 28.29 among recipients. This assumption applies only to the basket calculation. The 0.25 percentage points in Table B5 refer to annual inflation after two years.
+
+[^household-prices]: I compound the [monthly CPI relatives](../data/derived/r3_policy_feedback/episode_headline_relatives.csv) from the National Statistics Office of Georgia (2026, Georgia worksheet, row 5). [Inflation paths](../reports/r3_policy_feedback/monthly.csv) · [Monthly price ratios](../reports/r7_synthesis/monthly_accounts.csv) · [Survey expenditures by category](../reports/r5_2026_11_13/category_exposures.csv)
+
+[^household-slopes]: For each category and lag, I regress monthly log price growth on $\min(x,0)$ and $\max(x,0)$, where $x$ is the log change in the monthly mean official GEL per dollar rate at that lag. I control for the log change in the monthly mean broad dollar index at the same lag, one lag of category inflation and calendar-month effects. All log changes are multiplied by 100. The reported coefficient multiplies $\min(x,0)$. Sources are National Statistics Office of Georgia (2026, Georgia worksheet), National Bank of Georgia (2025b, table ExRD) and Board of Governors of the Federal Reserve System (2026, H.10). [Estimates for all nine categories](../reports/r5_2026_11_13/price_diagnostics.csv)
