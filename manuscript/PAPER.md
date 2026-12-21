@@ -138,11 +138,11 @@ A stronger lari under suspension could itself represent temporary overshooting. 
 
 A USD 100 invoice would cost GEL 260.51 at the observed September 2026 month-end rate and GEL 235.58 under the central simulation without NBG purchases (Figure 1). A buyer with lari income would save GEL 24.93 before fees. A household converting a fixed USD 100 transfer would receive GEL 24.93 less. Using the transfer to settle the invoice would offset the two dollar exposures.
 
-I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025a, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched. The survey records transfers from abroad in lari. Their original currency and any adjustment by senders are unknown.
+I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025a, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched (Table D1). The survey records transfers from abroad in lari. Their original currency and any adjustment by senders are unknown.
 
 The central simulation puts the September national price level 0.167 percent below its observed level. Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. It would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D).[^household-exposure]
 
-[^household-exposure]: The [expenditure categories and their price matches](../reports/r5_2026_11_13/crosswalk.csv), [weighted survey estimates](../reports/r5_2026_11_13/groups.csv), and [monthly results by household group](../reports/r7_synthesis/household_incidence.csv) give the basis for the comparison.
+[^household-exposure]: The [monthly results by household group](../reports/r7_synthesis/household_incidence.csv) report the simulated basket savings and transfer losses separately.
 
 ### 4. How much protection did the reserves buy?
 
@@ -1213,3 +1213,42 @@ I form weighted quintiles by ranking household-quarters on total cash and noncas
 Recipient status can change between interviews. Of 544 households reporting a transfer from abroad, 172 reported none in another quarter. The 764 interviews with positive receipts account for 6.53 percent of total survey weight. Monthly transfers average GEL 930.94 among recipients and GEL 60.83 across all households. The national averages for transfers and for monthly consumption (GEL 1,306.00 per household) match the published figures at the reported precision (National Statistics Office of Georgia 2025c, tables 4.2 and 4.5).[^survey-weights]
 
 [^survey-weights]: I cluster survey standard errors by household to allow for repeated interviews. These errors condition on group membership. They omit clustering by enumeration area and uncertainty about the simulated responses of prices and the exchange rate. [Survey counts](../reports/r5_2026_11_13/survey_validation.csv) · [Group weights and means](../reports/r5_2026_11_13/groups.csv) · [Published benchmarks](../reports/r5_2026_11_13/geostat_checks.csv)
+
+#### D.2 Consumption baskets and price matching
+
+I match 75.33 percent of household consumption at 2024 survey prices to nine categories of the national consumer price index (CPI). Seven direct matches account for 60.20 percent of consumption (Table D1).
+
+The survey combines food, beverages and tobacco in one expenditure item. I use the purchase diary to separate food, nonalcoholic beverages and alcoholic beverages. I subtract the three diary amounts from the combined item and leave the residual unmatched. For the 337 household-quarters without a diary purchase, I retain the full combined amount in the residual. Clothing and footwear, health, transport and education complete the seven direct matches.
+
+Two matches are approximate. I assign household goods to the CPI category for furnishings, household equipment and routine maintenance. I match the survey item labeled fuel and electricity to the housing and utilities index. The item’s weighted mean agrees with the yearbook’s broader housing total of GEL 140.7 per month, although the two descriptions differ (National Statistics Office of Georgia 2025a, variable definitions, p. 4, and 2025c, table 4.5).
+
+Let $\bar C_g$ denote mean monthly consumption in group $g$ and $\bar b_{gj}$ mean spending on category $j$, both calculated with (D1) in lari at survey prices. For a set of categories $\mathcal M$, matched spending $B_g$ and the unmatched share $u_g$ satisfy
+
+$$
+\text{(D2)}\qquad
+B_g=\sum_{j\in\mathcal M}\bar b_{gj},
+\qquad u_g=1-\frac{B_g}{\bar C_g}.
+$$
+
+With nine matches, unmatched consumption averages GEL 322.15 per household per month. The residual from the combined item accounts for GEL 40.02, other cash consumption for GEL 188.72 and noncash consumption for GEL 93.40.
+
+**Table D1. Monthly household consumption and coverage of price matches, 2024**
+
+| Household group | Total consumption (GEL) | Matched spending, nine categories (GEL) | Noncash consumption (GEL) | Unmatched, nine categories (%) | Unmatched, seven categories (%) |
+|---|---:|---:|---:|---:|---:|
+| All households | 1,306.00 | 983.85 | 93.40 | 24.67 | 39.80 |
+| Lowest quintile | 488.55 | 369.73 | 48.78 | 24.32 | 39.29 |
+| Second quintile | 827.06 | 625.63 | 80.69 | 24.36 | 38.76 |
+| Third quintile | 1,182.29 | 896.60 | 99.90 | 24.16 | 38.15 |
+| Fourth quintile | 1,550.82 | 1,179.41 | 112.37 | 23.95 | 38.84 |
+| Highest quintile | 2,481.44 | 1,848.00 | 125.27 | 25.53 | 41.64 |
+| Urban | 1,382.44 | 1,080.64 | 26.56 | 21.83 | 37.75 |
+| Rural | 1,175.44 | 818.54 | 207.58 | 30.36 | 43.94 |
+| With transfers from abroad | 1,563.16 | 1,182.31 | 83.29 | 24.36 | 40.28 |
+| Without transfers from abroad | 1,288.02 | 969.98 | 94.11 | 24.69 | 39.76 |
+
+*Notes.* Amounts are weighted monthly means per household at survey prices. Both percentages use weighted total consumption as the denominator. The seven-category calculation treats both approximate matches as unmatched. The same household-quarter enters one row each for quintile, residence and transfer status (Appendix D.1). Amounts are rounded independently.
+
+*Sources.* National Statistics Office of Georgia (2025a, purchase diary and expenditure file, 2025c, table 4.5, and 2026, Georgia worksheet). [Category matches](../reports/r5_2026_11_13/crosswalk.csv) · [Spending by category](../reports/r5_2026_11_13/category_exposures.csv) · [Group estimates](../reports/r5_2026_11_13/groups.csv)
+
+The nine categories cover a smaller share of total consumption in rural than in urban areas. Noncash consumption averages GEL 207.58 per month in rural households and GEL 26.56 in urban households. Restricting the denominator to cash consumption reverses the ranking. Coverage rises to 84.57 percent in rural areas and 79.70 percent in urban areas. The price response of unmatched consumption to appreciation remains unknown.
