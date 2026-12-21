@@ -138,7 +138,7 @@ A stronger lari under suspension could itself represent temporary overshooting. 
 
 A USD 100 invoice would cost GEL 260.51 at the observed September 2026 month-end rate and GEL 235.58 under the central simulation without NBG purchases (Figure 1). A buyer with lari income would save GEL 24.93 before fees. A household converting a fixed USD 100 transfer would receive GEL 24.93 less. Using the transfer to settle the invoice would offset the two dollar exposures.
 
-I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched. The survey records transfers from abroad in lari. Their original currency and any adjustment by senders are unknown.
+I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025a, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched. The survey records transfers from abroad in lari. Their original currency and any adjustment by senders are unknown.
 
 The central simulation puts the September national price level 0.167 percent below its observed level. Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. It would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D).[^household-exposure]
 
@@ -415,7 +415,11 @@ National Bank of Georgia. 2026k. “Auctions of Certificates of Deposit.” Tabl
 
 National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
 
-National Statistics Office of Georgia. 2025. “Household Incomes and Expenditures Survey, 2024.” Household schedule, purchase diary, expenditure and income files. Transfers from abroad are item 6 in the household income file. Retrieved December 6, 2026. [Survey microdata](https://www.geostat.ge/media/71164/2024.zip) · [Variable definitions, pp. 4–5](https://www.geostat.ge/media/62847/Description-of-IHS-database-variables---Eng.pdf).
+National Statistics Office of Georgia. 2025a. “Household Incomes and Expenditures Survey, 2024.” Household schedule, family size, purchase diary, expenditure and income files. Transfers from abroad are item 6 in the household income file. Retrieved December 6, 2026. [Survey microdata](https://www.geostat.ge/media/71164/2024.zip) · [Variable definitions, pp. 1–2, 4–5 and 13](https://www.geostat.ge/media/62847/Description-of-IHS-database-variables---Eng.pdf).
+
+National Statistics Office of Georgia. 2025b. “Households Incomes and Expenditures.” Survey metadata, May 30, secs. 3.4–3.7, 13.2, 18.1 and 18.5. Accessed December 21, 2026. [Survey design and definitions](https://www.geostat.ge/media/70867/0701_300525_EN.PDF).
+
+National Statistics Office of Georgia. 2025c. *Statistical Yearbook of Georgia 2025*. Tbilisi, tables 4.2 and 4.5, pp. 52 and 55. Accessed December 21, 2026. [Household income](https://www.geostat.ge/media/76141/Yearbook_2025.pdf#page=52) · [Household expenditure](https://www.geostat.ge/media/76141/Yearbook_2025.pdf#page=55).
 
 National Statistics Office of Georgia. 2026. “Consumer Price Indices in Georgia (Previous Month = 100).” Georgia worksheet, national all-items and category series, October 2026 vintage. Series page accessed December 6, 2026. [Consumer price series](https://www.geostat.ge/en/modules/categories/26/cpi-inflation) · [Monthly all-items observations used in the paper](../data/derived/r3_policy_feedback/episode_headline_relatives.csv).
 
@@ -1186,3 +1190,26 @@ At zero sensitivity, the break-even share is simply $u/f$. Even the full slope r
 *Sources.* National Bank of Georgia (2026d, table OIR, 2026e, table FEX, and 2026k, table CDA), Federal Reserve Bank of New York (2026, daily rates), International Monetary Fund (2026b, table 1, p. 24) and Cangul and Abel (2026, Annex I, pp. 10–11). [Issue terms](../research/r6_bond_terms.json) · [Monthly reserve paths](../reports/r7_synthesis/monthly_accounts.csv) · [Interest rates](../reports/r4_2026_11_12/conditional_carry.csv) · [Issue proceeds and funding shares](../reports/r7_synthesis/bond_channel.csv)
 
 If half the funding paid the certificate rate, the present value of interest expense less reserve income would be USD 18.47 million. Even at the full calibrated slope, the issue would leave USD 11.43 million uncovered. This financing shortfall is distinct from the forgone external returns in Appendix C.6. I exclude the proceeds gain from the insurance calculation in Appendix C.7 because the spread may already reflect the protection that reserves provide.
+
+### Appendix D. Household exposure
+
+**Part I. Measurement of household exposure**
+
+#### D.1 Survey data, sampling and weighting
+
+The 2024 Household Incomes and Expenditures Survey measures consumption and transfers before the purchase episode (National Statistics Office of Georgia 2025a). I use these amounts as the baseline for the simulations in Section 3.5.
+
+The survey covers private households in Georgia outside the occupied territories. The National Statistics Office of Georgia (Geostat) samples enumeration areas within strata and then household addresses within each selected area. It schedules two consecutive quarterly interviews and repeats them in the same quarters the following year. In 2024, Geostat completed 13,105 interviews with 7,667 distinct households. The response rate was 75.8 percent (National Statistics Office of Georgia 2025b, secs. 3.6–3.7, 13.2 and 18.1).
+
+For household-quarter $i$, let $x_i$ denote monthly consumption or transfers from abroad in lari and $w_i$ the household weight Geostat assigns by stratum and panel (National Statistics Office of Georgia 2025b, sec. 18.5). Pooling the four quarters, I estimate the monthly mean per household in group $g$ as
+
+$$
+\text{(D1)}\qquad
+\bar{x}_g=\frac{\sum_{i\in g} w_i x_i}{\sum_{i\in g} w_i}.
+$$
+
+I form weighted quintiles by ranking household-quarters on total cash and noncash consumption per equivalent adult. Geostat’s equivalence scale with exponent 0.6 enters only the ranking. I report means per household.
+
+Recipient status can change between interviews. Of 544 households reporting a transfer from abroad, 172 reported none in another quarter. The 764 interviews with positive receipts account for 6.53 percent of total survey weight. Monthly transfers average GEL 930.94 among recipients and GEL 60.83 across all households. The national averages for transfers and for monthly consumption (GEL 1,306.00 per household) match the published figures at the reported precision (National Statistics Office of Georgia 2025c, tables 4.2 and 4.5).[^survey-weights]
+
+[^survey-weights]: I cluster survey standard errors by household to allow for repeated interviews. These errors condition on group membership. They omit clustering by enumeration area and uncertainty about the simulated responses of prices and the exchange rate. [Survey counts](../reports/r5_2026_11_13/survey_validation.csv) · [Group weights and means](../reports/r5_2026_11_13/groups.csv) · [Published benchmarks](../reports/r5_2026_11_13/geostat_checks.csv)
