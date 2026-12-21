@@ -138,9 +138,9 @@ A stronger lari under suspension could itself represent temporary overshooting. 
 
 A USD 100 invoice would cost GEL 260.51 at the observed September 2026 month-end rate and GEL 235.58 under the central simulation without NBG purchases (Figure 1). A buyer with lari income would save GEL 24.93 before fees. A household converting a fixed USD 100 transfer would receive GEL 24.93 less. Using the transfer to settle the invoice would offset the two dollar exposures.
 
-I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025a, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched (Table D1). The survey records transfers from abroad in lari. Their original currency and any adjustment by senders are unknown.
+I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025a, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched (Table D1). The survey records the lari value of transfers from abroad. The share that would remain fixed in dollars is unknown.
 
-The central simulation puts the September national price level 0.167 percent below its observed level (Appendix D.3). Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. It would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D).[^household-exposure]
+The central simulation puts the September national price level 0.167 percent below its observed level (Appendix D.3). Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. The loss would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D.4).[^household-exposure]
 
 [^household-exposure]: The [monthly results by household group](../reports/r7_synthesis/household_incidence.csv) report the simulated basket savings and transfer losses separately.
 
@@ -1283,3 +1283,33 @@ As a sensitivity test, I hold the central exchange-rate path fixed and set $1-R_
 [^household-prices]: I compound the [monthly CPI relatives](../data/derived/r3_policy_feedback/episode_headline_relatives.csv) from the National Statistics Office of Georgia (2026, Georgia worksheet, row 5). [Inflation paths](../reports/r3_policy_feedback/monthly.csv) · [Monthly price ratios](../reports/r7_synthesis/monthly_accounts.csv) · [Survey expenditures by category](../reports/r5_2026_11_13/category_exposures.csv)
 
 [^household-slopes]: For each category and lag, I regress monthly log price growth on $\min(x,0)$ and $\max(x,0)$, where $x$ is the log change in the monthly mean official GEL per dollar rate at that lag. I control for the log change in the monthly mean broad dollar index at the same lag, one lag of category inflation and calendar-month effects. All log changes are multiplied by 100. The reported coefficient multiplies $\min(x,0)$. Sources are National Statistics Office of Georgia (2026, Georgia worksheet), National Bank of Georgia (2025b, table ExRD) and Board of Governors of the Federal Reserve System (2026, H.10). [Estimates for all nine categories](../reports/r5_2026_11_13/price_diagnostics.csv)
+
+#### D.4 Foreign transfers and break-even currency exposure
+
+A sender who targets a fixed lari amount can offset appreciation by sending more dollars. At the central simulated rate for September 2026, USD 110.58 would deliver the same lari amount as USD 100 at the observed rate, before fees.
+
+Geostat reports the lari value of transfers from abroad, including gifts in kind (National Statistics Office of Georgia 2025a, income file, item 6, and 2025b, sec. 3.4). Let $T_g$ denote mean monthly receipts per household in group $g$ from (D1). I assume that a fraction $f_g$ of the group’s weighted receipts by value remains fixed in dollars and the rest in lari. At full exposure, even gifts in kind retain their dollar value by assumption. The survey does not identify $f_g$.
+
+Let $E_t$ and $E_t^S$ denote the observed month-end rate and the rate under suspension in lari per dollar. I subtract the loss on receipts from the basket saving in (D4). The resulting gain from suspension on these two channels, $\Delta_{gt}$, is measured in lari per household per month at 2024 survey values.
+
+$$
+\text{(D5)}\qquad
+\Delta_{gt}(f_g)=S_{gt}-f_g T_g\left(1-\frac{E_t^S}{E_t}\right),
+\qquad 0\leq f_g\leq 1.
+$$
+
+When the lari is stronger under suspension, the group’s gain falls as the share of receipts fixed in dollars rises. Setting (D5) to zero gives the break-even share
+
+$$
+\text{(D6)}\qquad
+f_{gt}^*=\frac{S_{gt}}{T_g(1-E_t^S/E_t)},
+\qquad T_g>0,\quad E_t^S<E_t.
+$$
+
+If the threshold exceeds one, the saving covers the loss even at full exposure. If receipts are zero or the exchange rate is unchanged, only the basket saving remains.
+
+For recipients, the central September 2026 simulation implies a gain of GEL 1.97 at zero exposure and a loss of GEL 87.12 at full exposure. The two effects offset each other when receipts worth GEL 20.64 out of the monthly mean of GEL 930.94 remain fixed in dollars. The resulting threshold of 2.22 percent is a share of transfer value. It does not reveal what fraction of households would lose.[^transfer-threshold]
+
+Under the alternative retail price response in Appendix D.3, the proportional exchange-rate change cancels from (D6). The required share rises to $0.25 B_g/T_g$, or 31.75 percent for recipients. Both thresholds cover only matched consumption and transfers from abroad.
+
+[^transfer-threshold]: I calculate the balance before rounding the basket saving and the full-exposure conversion loss of GEL 89.10. [Weighted survey means](../reports/r5_2026_11_13/groups.csv) · [Exchange rates and price ratios](../reports/r7_synthesis/monthly_accounts.csv) · [Monthly balances by group](../reports/r7_synthesis/household_incidence.csv)
