@@ -142,7 +142,7 @@ I match spending in the 2024 Household Incomes and Expenditures Survey to nine c
 
 The central simulation puts the September national price level 0.167 percent below its observed level (Appendix D.3). Applying this difference to each matched category at fixed quantities gives households reporting foreign transfers a mean saving of GEL 1.97 per month at 2024 survey prices. If all receipts retained their dollar value, the conversion loss would average GEL 89.10 per household per month. The loss would offset the basket saving if about 2.2 percent of the group’s receipts by value stayed fixed in dollars and the rest in lari (Appendix D.4).[^household-exposure]
 
-[^household-exposure]: The [monthly results by household group](../reports/r7_synthesis/household_incidence.csv) report the simulated basket savings and transfer losses separately.
+[^household-exposure]: Table D2 compares household groups under the central calibration. Table D3 varies the exchange-rate and retail price responses and the share of receipts fixed in dollars. [Monthly results by household group](../reports/r7_synthesis/household_incidence.csv)
 
 ### 4. How much protection did the reserves buy?
 
@@ -1313,3 +1313,49 @@ For recipients, the central September 2026 simulation implies a gain of GEL 1.97
 Under the alternative retail price response in Appendix D.3, the proportional exchange-rate change cancels from (D6). The required share rises to $0.25 B_g/T_g$, or 31.75 percent for recipients. Both thresholds cover only matched consumption and transfers from abroad.
 
 [^transfer-threshold]: I calculate the balance before rounding the basket saving and the full-exposure conversion loss of GEL 89.10. [Weighted survey means](../reports/r5_2026_11_13/groups.csv) · [Exchange rates and price ratios](../reports/r7_synthesis/monthly_accounts.csv) · [Monthly balances by group](../reports/r7_synthesis/household_incidence.csv)
+
+#### D.5 Distributional differences, sensitivity and identification limits
+
+Under the central calibration, suspending purchases reduces the monthly cost of the matched basket by GEL 0.62 in the lowest consumption quintile and GEL 3.09 in the highest (Table D2). Across all five quintiles, these savings range from 0.124 to 0.127 percent of total consumption. Combining (D2) and (D4) gives $S_{gt}/\bar C_g=(1-u_g)(1-R_t)$. With the same price response in every matched category, the smaller proportional saving in rural areas reflects lower coverage of rural consumption (Table D1).
+
+**Table D2. Monthly gains from suspending purchases under the central calibration, September 2026**
+
+| Household group | Basket saving (GEL) | Saving as a share of consumption (%) | Transfer loss (GEL) | Net gain (GEL) | Break-even share (%) |
+|---|---:|---:|---:|---:|---:|
+| All households | 1.64 | 0.126 | 5.82 (0.47) | −4.18 | 28.23 |
+| Lowest quintile | 0.62 | 0.126 | 2.24 (0.41) | −1.62 | 27.58 |
+| Second quintile | 1.05 | 0.126 | 2.55 (0.33) | −1.51 | 40.92 |
+| Third quintile | 1.50 | 0.127 | 4.99 (0.80) | −3.49 | 30.01 |
+| Fourth quintile | 1.97 | 0.127 | 6.57 (1.03) | −4.60 | 29.98 |
+| Highest quintile | 3.09 | 0.124 | 12.75 (1.65) | −9.67 | 24.20 |
+| Urban | 1.81 | 0.131 | 6.47 (0.68) | −4.67 | 27.88 |
+| Rural | 1.37 | 0.116 | 4.71 (0.52) | −3.34 | 29.04 |
+| With transfers from abroad | 1.97 | 0.126 | 89.10 (4.64) | −87.12 | 2.22 |
+| Without transfers from abroad | 1.62 | 0.126 | 0.00 | 1.62 | — |
+
+*Notes.* Amounts are weighted means per household at 2024 survey values. Basket saving equals the gain at zero dollar exposure. The transfer loss and net gain assume that all receipts from abroad retain their dollar value. Net gain equals basket saving less transfer loss before rounding. Parentheses give household-clustered standard errors for the transfer loss. The last column gives the share of receipts fixed in dollars that sets the group mean gain to zero in (D6). The dash denotes a group with no receipts.
+
+*Sources.* National Statistics Office of Georgia (2025a, household expenditure and income files, and 2026, Georgia worksheet) and National Bank of Georgia (2026c, table ExRD). [Group weights and means](../reports/r5_2026_11_13/groups.csv) · [Matched expenditure](../reports/r5_2026_11_13/category_exposures.csv) · [Group results](../reports/r7_synthesis/household_incidence.csv)
+
+Interviews with positive transfers account for 6.53 percent of the survey weight and all reported receipts from abroad. Households without transfers also benefit from lower prices. When between 2.22 and 28.23 percent of transfer value remains fixed in dollars, the central simulation therefore implies a mean loss for recipients and a mean gain across all households.
+
+**Table D3. Simulated monthly gains from suspension by retail price response and dollar exposure, September 2026**
+
+| Household group | Calibration | CPI, $f_g=0$ (GEL) | CPI, $f_g=1$ (GEL) | Alternative, $f_g=0$ (GEL) | Alternative, $f_g=1$ (GEL) |
+|---|---|---:|---:|---:|---:|
+| All households | Conservative | 0.00 | −1.60 | 6.45 | 4.86 (0.14) |
+| All households | Central | 1.64 | −4.18 | 23.54 | 17.72 (0.52) |
+| All households | Aggressive | 5.83 | −7.10 | 52.25 | 39.32 (1.16) |
+| Recipients | Conservative | 0.00 | −24.43 | 7.76 | −16.67 (1.16) |
+| Recipients | Central | 1.97 | −87.12 | 28.29 | −60.81 (4.23) |
+| Recipients | Aggressive | 7.00 | −190.74 | 62.78 | −134.96 (9.39) |
+
+*Notes.* Each entry is the group mean in (D5), in lari per household at 2024 survey values. Positive values favor suspension. The share of receipts fixed in dollars is $f_g$. The CPI columns apply the simulated change in the national price level to each matched category. The alternative columns apply one quarter of the proportional change in lari per dollar, holding the exchange-rate path fixed within each row. Parentheses give household-clustered standard errors for the last column.
+
+*Sources.* Table B5 and National Statistics Office of Georgia (2025a, household expenditure and income files). [Monthly price and exchange-rate paths](../reports/r7_synthesis/monthly_accounts.csv) · [Survey estimates](../reports/r5_2026_11_13/groups.csv) · [Balances and sampling errors](../reports/r7_synthesis/household_incidence.csv)
+
+At full dollar exposure, the alternative retail price response reverses the sign of the national mean in all three calibrations (Table D3). Recipients would still lose on average in each case. With the central exchange-rate path, the national mean shifts from a loss of GEL 4.18 to a gain of GEL 17.72, while the mean loss among recipients falls from GEL 87.12 to GEL 60.81. Applying the survey weights in (D1) to the alternative gives a contribution of GEL 21.69 from households without transfers, offset in part by a loss of GEL 3.97 from recipients.
+
+The standard errors measure sampling variation conditional on the assumed responses. I report no standard error for the net gain under the CPI response because the available aggregates omit the covariance between matched spending and transfers at survey prices. Sampling errors cannot resolve uncertainty about how senders or retailers would respond to suspension.
+
+The calculation holds quantities fixed and omits changes in the prices of unmatched items, labor income and other household receipts. The Georgian evidence also leaves the causal effect of purchases on the lari unresolved (Section 3.1). These comparisons cannot establish whether the NBG’s purchases reduced household purchasing power or how many households gained.
