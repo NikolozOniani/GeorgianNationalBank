@@ -1,0 +1,1421 @@
+# The Economics of Reserve Accumulation in Georgia: An Independent Assessment of Costs, Benefits, and Optimal Reserve Adequacy
+
+**Nikoloz Oniani**
+
+Working draft v1.1, December 26, 2026
+
+**Abstract**
+
+Georgia’s central bank bought USD 5.803 billion net from January 2025 through September 2026. For the same USD 5 billion reserve target, purchase timing yields four to eighteen shortfalls in 21 tests of public payments and emergency sales. Buying early matches the full portfolio’s shortfalls. Assuming purchases initially weaken the lari, the central simulation gives 10.58 percent more dollars per lari under suspension in September. With a one-percentage-point return spread, 3 percent real discount rate and USD 3.81 billion crisis loss, full purchases break even against proportional buying if annual risk falls from 10 to 8.61 percent for five years.
+
+*Keywords* — International reserves, foreign exchange intervention, liquidity risk, Georgia
+
+*JEL classification* — F31, E58, F33
+
+### 1. Introduction
+
+#### 1.1 Dollar purchases and the lari
+
+The National Bank of Georgia (NBG) bought a net 5.803 billion US dollars (USD) on the domestic foreign exchange market from January 2025 through September 2026 (National Bank of Georgia 2026e, table FEX). Over those 21 months, the Georgian lari (GEL) appreciated by 7.74 percent against the dollar. The official rate fell from 2.8068 GEL per dollar on December 31, 2024, to 2.6051 on September 30, 2026 (National Bank of Georgia 2025b, 2026c, table ExRD).
+
+Would the lari have appreciated further had the NBG suspended purchases? In the central simulation, the September 2026 rate under suspension is 2.3558 GEL per dollar. At that rate, one lari buys 10.58 percent more dollars than at the observed rate (Figure 1). Shortening the assumed half-life of the purchase effect from ten months to three cuts the gain to 5.32 percent (Table B6).
+
+All three principal simulations assume that buying dollars initially weakens the lari. Private dollar inflows can simultaneously strengthen the lari and prompt the NBG to buy. The Georgian auction and monthly transaction data cannot separate the effect of purchases from that of the inflows that prompt them (Section 3.1).
+
+#### 1.2 What did the additional reserves buy?
+
+The NBG held USD 8.167 billion in gross reserves at the end of September 2026 (National Bank of Georgia 2026d, table OIR). By buying early, the NBG could have matched the larger portfolio’s payment coverage in all 21 reference stress tests with USD 5 billion in September reserves.
+
+At each month-end, I test whether liquid reserves could cover twelve months of scheduled net public payments and a repeat of pandemic-era dollar sales scaled to imports. The tests assume timely access to deposits and securities at reported values and no outside financing.
+
+I use the minimum gross purchases implied by each month’s net transactions as the monthly limit. For a September target of USD 5 billion, the number of shortfalls ranges from four under the earliest possible schedule to eighteen under the latest. A proportional policy that buys the same fraction of each monthly limit leaves twelve (Table 2 and Appendix C.4).
+
+Full purchases eliminate eight of the proportional policy’s shortfalls and narrow three (Figure 2). They reduce none of the early policy’s four shortfalls because all four occur in 2025, before the two purchase schedules diverge. With 10 percent more emergency sales, the USD 5 billion portfolio falls USD 85.34 million short in the September test. The larger portfolio covers the full amount (Appendix C.4).
+
+How far would crisis risk have to fall to justify the extra USD 3.167 billion? Suppose the alternative risk-adjusted return exceeds the reserve yield by one percentage point a year, the real discount rate is 3 percent, and the first crisis costs USD 3.81 billion. If lower crisis risk is the only benefit, full purchases break even against proportional buying when annual risk falls from 10 to 8.61 percent for the five years through September 2031 (Table 3). Whether the purchases reduced risk by that much remains an open question.[^results]
+
+[^results]: The calculations draw on the [exchange-rate simulations](../reports/r3_policy_feedback/endpoints.csv), [sensitivity to persistence](../reports/r3_policy_feedback/sensitivities.csv), [purchase schedules](../reports/study_audit_2026_11_25/checks.json), [September coverage thresholds](../reports/r7_frontier/coverage_thresholds.csv), [shortfalls at earlier month-ends](../reports/r7_frontier/rolling_protection.csv), and [break-even risk reductions](../reports/r7_frontier/insurance_hurdles.csv).
+
+#### 1.3 Contribution to the literature
+
+Abel, Huang, Kolasa, and Linde (2025, paras. 23–29) examine how intervention can stabilize Georgia’s foreign exchange market when dealers have limited capacity to bear risk. Cangul and Abel (2026, paras. 2–3, 12–13) derive an optimal reserve stock by weighing carrying costs against the value of sustaining consumption when foreign financing dries up.
+
+I trace the same monthly purchases through the exchange rate, the NBG’s net interest expense, and the foreign-currency payments Georgia could meet. For any attainable September stock, I derive the smallest and largest shortfall at each date. With purchases timed as early as possible, the minimum September stock that matches the full policy’s coverage across all 21 reference tests is approximately USD 4.841 billion (Appendix C.4).
+
+### 2. The purchase episode and the policy comparison
+
+#### 2.1 What the transaction records measure
+
+An auction notice can identify the trading day, amount, and weighted average price. On October 8, 2024, for example, the NBG sold USD 48.5 million at 2.7194 GEL per dollar (National Bank of Georgia 2024a). During the 2025–26 episode, the monthly records show zero auction purchases, auction sales, exercised options, and swaps. They give a single net amount for non-auction operations, recorded from the commercial banks’ perspective. I reverse its sign so that a positive value denotes an NBG purchase (National Bank of Georgia 2026e, table FEX). On August 25, 2025, the NBG reported that it had bought USD 101.7 million net in March on Bloomberg’s BMatch electronic trading platform. The release identifies the month of the trades. Their execution dates, prices, and settlement dates remain undisclosed (National Bank of Georgia 2025a).
+
+The daily exchange rate has a separate calendar. The NBG calculates a volume-weighted average of interbank dollar spot trades over the period from 16:30 on the previous business day to 16:30 on the calculation day. The rate takes effect the next day (National Bank of Georgia n.d.). I use the rate valid at each calendar month-end as the observed price of a dollar and as a proxy for the price paid on that month’s purchases.
+
+Table 1, panel A, gives the smallest gross purchases and sales consistent with the monthly disclosures. A month with positive net purchases contributes that amount to minimum purchases. A month with net sales contributes the absolute amount to minimum sales. March 2026 was the only net-sale month. Its USD 16.20 million of net sales accounts for the difference between minimum purchases of USD 5,819.35 million and cumulative net purchases of USD 5,803.15 million. An additional purchase and sale of equal size in the same month would leave both the disclosed net amount and these lower bounds unchanged. The disclosures therefore place no finite upper bound on gross trading.
+
+#### 2.2 From intervention to the reserve stock
+
+In 2025 the NBG bought USD 2.43 billion net in the market, while its gross reserves rose by USD 1.71 billion (Table 1). Government debt service and other foreign-currency spending absorbed about USD 1.6 billion. External loans and grants deposited by the government at the NBG supplied about USD 329 million. Combining these approximate government flows with net market purchases leaves about USD 46 million of reported reserve transactions unallocated. The expenditure figure is rounded, and the annual report does not match individual government payments to the balance of payments. The residual therefore cannot identify reserve income.
+
+**Table 1. Market purchases and the reserve accounts**
+
+*Panel A. NBG transactions in the domestic dollar market*
+
+| Period | Minimum purchases (USD million) | Minimum sales (USD million) | Net purchases (USD million) |
+|---|---:|---:|---:|
+| January–December 2025 | 2,432.50 | 0.00 | 2,432.50 |
+| January–September 2026 | 3,386.85 | 16.20 | 3,370.65 |
+| **Full episode** | **5,819.35** | **16.20** | **5,803.15** |
+
+*Panel B. Reconciliation of the change in gross reserves during 2025*
+
+| Component | USD million | Basis |
+|---|---:|---|
+| Net purchases in the domestic market | 2,432.50 | Monthly disclosures |
+| Government external loans and grants deposited at the NBG | ≈329.3 | Annual report |
+| Government debt service and other foreign-currency spending | ≈−1,600 | Annual report |
+| Remaining reserve transactions | ≈46 | Difference using the approximate government flows |
+| **Total reserve-asset transactions** | **1,207.77** | Balance of payments |
+| Stock change less reserve-asset transactions | 502.96 | Valuation, other volume changes, and revisions combined |
+| **Change in gross reserves** | **1,710.72** | December 2025 stock less December 2024 stock |
+
+*Notes.* Panel A sums monthly lower bounds and reports sales as positive amounts. In panel B, positive entries add to reserves. Differences use unrounded data.
+
+*Sources.* Market flows come from National Bank of Georgia (2026e, table FEX). Government flows come from its annual report (2026a, pp. 47–48), reserve transactions from the balance of payments (2026b, table BOP-6, row 39), and stocks from the official reserve assets series (2026d, table OIR).[^accounts]
+
+[^accounts]: The [monthly transaction records](../reports/r1_2026_11_10/episode_transaction_ledger.csv), [monthly lower bounds](../reports/r1_2026_11_10/gross_flow_accounting_bounds.csv), and [annual reserve reconciliation](../reports/r1_2026_11_10/annual_2025_refined_bridge.csv) give the underlying amounts.
+
+The NBG attributes USD 403.6 million of reserve growth in 2025 to the rise in the gold price (National Bank of Georgia 2026a, p. 27). The audited accounts report 229,478 troy ounces at both year-ends. At that quantity, the rise in the dollar price of gold adds USD 403.2 million to its value (National Bank of Georgia 2026a, financial statements, note 8). The statistical series values the opening gold stock USD 0.4 million below the audited accounts and agrees with them at the end of 2025 to rounding (National Bank of Georgia 2026d, table OIR). Subtracting the statistical gold increase from the USD 503 million gap in panel B leaves USD 99.4 million unallocated among other valuation effects, volume changes, and revisions. The balance of payments gives quarterly reserve transactions through June 2026 in this vintage. The monthly government flows and valuation changes remain unidentified.
+
+#### 2.3 Definition of the policy experiment
+
+Both paths start with the December 31, 2024 balance sheet, when the NBG held USD 4.449 billion in gross reserves (National Bank of Georgia 2026d, table OIR). The counterfactual suspends discretionary dollar purchases from January 2025 through September 2026. September is the last month in the intervention series retrieved on November 9, 2026. The reference simulation removes each month’s minimum gross purchases, retains the March 2026 sale, and assumes no additional emergency sales during the episode. Throughout the paper, *full purchases* means buying each month’s inferred minimum in full. Appendix A.1 tests how much liquidity would remain if the NBG had also bought and sold equal additional amounts each month and suspension stopped all purchases while sales continued. The two paths share external shocks, government flows, and valuation changes on assets held in common. Private investors absorb the dollars the NBG forgoes at the exchange rate implied by the assumed response to purchases.
+
+I assume market participants learn each month’s purchases by month-end. They project the effects of purchases already known and set future purchase shocks to zero. At each scheduled meeting, the Monetary Policy Committee uses purchases through the previous month to update its twelve-month inflation forecast and set the policy rate. The NBG supplies lari liquidity at that rate. The reference simulation requires liquid foreign assets to cover sales at each month-end, valuing deposits and securities at par. Section 4 assesses what those balances could pay if additional calls arose.
+
+For the proportional policy, I retain a fixed share of each month’s minimum purchases and keep the March sale. Each retained purchase is valued at that policy’s month-end exchange rate. Interest accrues from the following month. I use the monthly mean US Secured Overnight Financing Rate as a proxy for the return on the purchased dollars (Federal Reserve Bank of New York 2026). Under the central financing assumption, half of the lari used for purchases bears interest at the policy rate and half bears none. Under these assumptions, retaining 46.84 percent of each month’s minimum purchases brings September 2026 reserves to USD 5 billion. Section 4 varies the timing of purchases while holding that September stock fixed (Table 2).[^policies]
+
+[^policies]: The [monthly policy paths](../reports/r7_frontier/monthly.csv) and [purchase shares and September balances](../reports/r7_frontier/policies.csv) give the amounts for each policy.
+
+### 3. The lari without purchases
+
+#### 3.1 What Georgian intervention data identify
+
+A private inflow of dollars can strengthen the lari and induce the NBG to buy dollars. Purchases can therefore coincide with appreciation even when they slow it. I compare historical purchase auctions with earlier non-auction dates in the same year, matched on weekday and on the preceding seven- and 28-day exchange-rate changes. Across 155 matched pairs, the official GEL-per-dollar rate had already fallen by an average of 0.59 log percentage points in the week before the purchase, compared with 0.28 before the comparison date. In the following week, the lari appreciated 0.16 log points less after purchases than after comparison dates. That difference reverses sign among the 26 pairs with no further auction in either week (Appendix B.1).
+
+In monthly regressions, I allow separate slopes for net buying and net selling and control for the previous month’s exchange-rate change and net intervention. Across 108 months from January 2016 through December 2024, an additional USD 100 million of net buying was associated with a fall of 0.59 log percentage points in GEL per dollar in the purchase month (standard error 0.52). For the cumulative change over the purchase month and the following twelve months, the coefficient is −1.43 (2.05) in the full sample and +1.97 (2.49) when the sample starts in January 2020. The standard errors allow for serial correlation (Appendix B.2). Both samples leave private order flow at the time of intervention unobserved. In eight of the 21 episode months, net purchases also exceeded the historical sample maximum of USD 322.4 million.[^georgian-estimates]
+
+An earlier model combined a calibrated exchange-rate response with interest-rate and intervention rules fitted to Georgian data. Before fitting those rules, I required at least 90 percent of six-month block resamples to yield stable dynamics and nonnegative reserves excluding gold and special drawing rights. Only 149 of 199 refits met both conditions (74.9 percent). Forty-two were unstable and eight others violated the reserve constraint. I therefore rejected the model’s simulated September 2026 rate of 1.8503 GEL per dollar under suspension (Appendix B.3).[^georgian-validation] I chose the calibrations in Section 3.2 after examining these results. The Georgian evidence leaves the sign, magnitude, and persistence of the causal response to the 2025–26 purchases unidentified.
+
+[^georgian-estimates]: The calculations use NBG auction dates and amounts (National Bank of Georgia 2024b, table FXA), daily official exchange rates (2025b, table ExRD), and monthly market transactions (2026e, table FEX). The [matched auction returns](../reports/r3_fx_response/auction_comparison.csv) and [monthly regression estimates](../reports/r3_fx_response/monthly_projections.csv) give the results by horizon and sample.
+
+[^georgian-validation]: The [criterion specified before fitting](../research/R3_REOPEN_DESIGN_2026_11_16.md), [results for all 199 refits](../reports/r3_reopen_2026_11_16/bootstrap.csv), and [exchange rates from the rejected model](../reports/r3_reopen_2026_11_16/model_comparison.csv) document the decision.
+
+#### 3.2 Purchase impact, persistence, and monetary feedback
+
+Adler, Lisack, and Mano (2015, table A11, column 4) estimate that a foreign-currency purchase of 1 percent of trend GDP depreciates the domestic currency by 1.913 log percentage points on impact (standard error 0.534), with a half-life of 20 months. Their cross-country panel uses changes in central banks’ net foreign assets as a proxy for intervention. For Georgia, I divide each month’s minimum dollar purchases by 2024 GDP, USD 34.19 billion (World Bank 2026).
+
+The aggressive calibration applies the published impact and half-life to Georgia. The central calibration assumes half the impact, 0.9565 log percentage points per purchase of 1 percent of GDP, and a ten-month half-life. The conservative calibration assumes one-quarter of the impact and a three-month half-life. The smaller responses allow for the possibility that private investors in Georgia absorb the dollars forgone by the NBG with a smaller or shorter-lived price adjustment. Each purchase’s direct contribution to log GEL per dollar decays geometrically, and successive contributions add (Appendix B.4). The March 2025 purchase of USD 101.7 million, for example, equals 0.297 percent of 2024 GDP. Its central simulated impact is 0.285 log percentage points, with half that contribution remaining ten months later.
+
+Abel, Huang, Kolasa, and Linde (2025, para. 19 and figure 13) estimate that a 10 percent depreciation driven by a shift in risk sentiment raises Georgian inflation by about 0.5 percentage points after two years. I assume weaker pass-through from appreciation in the central calibration. An initial 10 percent rise in dollars per lari then lowers annual inflation by 0.25 percentage points two years later, including the policy response. Lower forecast inflation twelve months ahead puts the policy rate below its observed path. The rule assumes a long-run response of 1.5 percentage points per percentage point of forecast inflation. If the target rate stays unchanged, the rule closes one-quarter of the gap over a quarter (Appendix B.5).
+
+With the foreign interest rate, terminal exchange rate, and additional risk premium held fixed, lower expected lari interest rates over the next twelve months weaken the lari today. Holding the policy rate on its observed path gives a simulated September 2026 rate of 2.3481 GEL per dollar without purchases. Allowing policy to respond raises that rate to 2.3558. The observed exchange rate was 2.6051 (Figure 1).[^monetary-feedback]
+
+[^monetary-feedback]: The [calibration parameters](../reports/r3_policy_feedback/calibration.csv), [monthly exchange-rate and interest-rate paths](../reports/r3_policy_feedback/monthly.csv), and [fixed- and responsive-rate comparisons](../reports/r3_policy_feedback/endpoints.csv) give the inputs and results for all three cases.
+
+#### 3.3 Monthly paths, endpoint, and average effect
+
+The observed and simulated exchange rates coincide in January and February 2025, when minimum purchases were zero (Figure 1). By December 2025, one lari would have bought 5.18 percent more dollars under the central calibration than at the observed rate. In March 2026, when the NBG sold USD 16.2 million net, the suspension removes no purchases and the simulated gain narrows. It widens again from May through August 2026, when the NBG bought at least USD 2,289.2 million.
+
+At the end of September 2026, a dollar cost 2.6051 lari at the official rate and would have cost 2.3558 under the central calibration. To measure the gain in dollars per lari, I divide the observed GEL-per-dollar rate by the simulated rate, subtract one, and multiply by 100. The central simulation gives a September gain of 10.58 percent. Giving each of the 21 month-ends equal weight yields a mean gain of 4.70 percent. The conservative and aggressive calibrations imply September gains of 2.69 and 26.97 percent, respectively. I assign no probability weights to the three paths.
+
+![Panel A shows the observed exchange rate and three simulated paths, which diverge after February 2025. Panel B shows minimum gross purchases by month, with the largest purchases in May and June 2026.](figures/figure_1_lari_paths.svg)
+
+**Figure 1. Dollar purchases and the monthly lari, January 2025–September 2026**
+
+*Notes.* Panel A shows the official month-end rate and three simulations that suspend purchases and allow the policy rate to respond. A lower quote means a stronger lari. Panel B shows the smallest gross purchases consistent with each month’s disclosed transactions. Holding the other central assumptions fixed, a zero direct purchase effect gives 2.6051 GEL per dollar in September, and reversing its sign gives 2.8808.
+
+*Sources.* Official rates come from the National Bank of Georgia (2025b, 2026c, table ExRD). Minimum purchases are derived from its monthly market transactions (National Bank of Georgia 2026e, table FEX). The simulations use the assumptions in Sections 2.3 and 3.2. [Monthly data for Figure 1](../reports/r7_synthesis/monthly_accounts.csv) · [September and period-average results](../reports/r3_policy_feedback/endpoints.csv) · [Sensitivity to the sign of the purchase effect](../reports/r7_synthesis/fx_reversals.csv)
+
+#### 3.4 What erases or reverses the currency result?
+
+All three simulations in Figure 1 assume that NBG dollar purchases initially weaken the lari. With zero direct impact, the model reproduces the observed September 2026 rate of 2.6051 GEL per dollar under suspension. Reversing the sign of each purchase’s impact while retaining its central magnitude and half-life gives 2.8808. At that rate one lari would buy 9.57 percent fewer dollars than it did that month.
+
+If investors value the NBG’s ability to supply dollars in a shortage, lower reserves could raise the premium they require to hold lari. An additional depreciation of 10.06 log percentage points at the September month-end, holding the central policy path fixed, would erase the gain under suspension (Appendix B.6). A larger depreciation would reverse it. The effect of reserve holdings on the currency risk premium remains unidentified.
+
+Holding the central direct impact and its persistence fixed, ten changes to monetary and price transmission give September gains of 10.37 to 10.95 percent (Table B6). Shortening the half-life from ten months to three while holding the initial impact fixed reduces the September gain in dollars per lari from 10.58 to 5.32 percent. With the ten-month half-life, the gain falls to 8.29 percent if each additional purchase has less impact once the weighted sum of net purchases exceeds its largest absolute value in 2020–24 (Table B6).
+
+A stronger lari under suspension could itself represent temporary overshooting. In their evaluation of Georgian intervention in 2020–24, Abel, Huang, Kolasa, and Linde (2025, paras. 23–29) simulate a deeper real depreciation in 2020–21 without intervention. When dealers have limited capacity to bear currency risk, dollar purchases can likewise dampen an appreciation driven by a temporary rise in demand for lari. If higher foreign earnings warrant a lasting appreciation, purchases could delay that adjustment. The lari’s fundamental value in 2025–26 and the extent of any overshooting remain unidentified.
+
+#### 3.5 Who gains or loses from a stronger lari?
+
+A USD 100 invoice would cost GEL 260.51 at the observed September 2026 month-end rate and GEL 235.58 under the central simulation without NBG purchases (Figure 1). A buyer with lari income would save GEL 24.93 before fees. A household converting a fixed USD 100 transfer would receive GEL 24.93 less. Using the transfer to settle the invoice would offset the two dollar exposures.
+
+I match spending in the 2024 Household Incomes and Expenditures Survey to nine consumer price categories (National Statistics Office of Georgia 2025a, 2026). At survey prices, 24.67 percent of weighted household consumption nationwide remains unmatched (Table D1). The survey records the lari value of transfers from abroad. The share that would remain fixed in dollars is unknown.
+
+I classify a household as a recipient in each quarter in which it reports a transfer from abroad. A household can therefore enter both groups in different quarters (Appendix D.1).
+
+In the central simulation, suspension lowers the September 2026 price level by 0.167 percent (Appendix D.3). Applying that difference to each matched category at fixed quantities saves recipients an average of GEL 1.97 a month at 2024 survey prices. If all transfers kept their dollar value, recipients would lose GEL 89.10 a month on conversion. The loss offsets the saving when about 2.22 percent of receipts by value remain fixed in dollars and the rest in lari. Under the stronger retail price response in Appendix D.3, the break-even share rises to 31.75 percent.[^household-exposure]
+
+At full dollar exposure, the choice of price response changes the sign of the national mean. Under the same central exchange-rate path, the two channels together yield a monthly loss of GEL 4.18 per household under the national consumer price response and a gain of GEL 17.72 under the stronger retail response. Recipients lose on average under both rules (Table D3).
+
+[^household-exposure]: Table D2 compares household groups under the central calibration. Table D3 varies the exchange-rate and retail price responses and the share of receipts fixed in dollars. [Monthly results by household group](../reports/r7_synthesis/household_incidence.csv)
+
+### 4. How much protection did the reserves buy?
+
+#### 4.1 Payments due and assets deliverable
+
+Georgia’s Treasury owed USD 500 million in Eurobond principal on April 12, 2021. The final semiannual coupon at the 6.875 percent annual rate added USD 17.19 million (Ministry of Finance of Georgia 2011, conditions 4–5). Payment from a Treasury dollar account abroad would have used the government’s own external assets. Payment from a Treasury dollar deposit at the NBG would have drawn on official reserves. The settlement account is unknown.
+
+The NBG’s month-end schedules for December 2024 through September 2026 give net payments on foreign-currency loans, securities, and deposits by maturity interval (National Bank of Georgia 2026f, sec. II.1). Individual payers, currencies, and due dates are unreported. I assign each interval’s net payment to its end. The public-payment case covers binding NBG commitments and assumes the NBG meets any Treasury shortfall.
+
+The required opening balance is the largest cumulative excess of payments over usable receipts, floored at zero. With no outside financing, the September 2026 public schedule implied opening requirements of USD 63.5 million for one month, USD 233.0 million for three, and USD 873.4 million for twelve (Table C1). Currency, deposits, and securities could have supplied USD 6.643 billion if convertible at reported values into the payment currency by each due date (National Bank of Georgia 2026f, sec. I.A).
+
+A discretionary intervention scenario repeats pandemic-era monthly net sales, scaled to goods imports. In a bank-support scenario, a solvent bank can draw up to the realizable value of eligible collateral to cover a shortfall after using its own liquid foreign currency and available replacement funding. Dollars bought at an NBG auction for the same payment reduce that claim dollar for dollar.
+
+For seven historical quarters, scheduled IMF principal equaled the total Georgia subsequently repaid (International Monetary Fund n.d.). Because no eligible receipt had a verified settlement date at the start of any quarter, the cash requirement equaled gross scheduled principal in all seven cases (Appendix C.2). The seven observations test the principal schedule alone.
+
+#### 4.2 The September coverage threshold
+
+Suspending purchases would have left the NBG with USD 2.209 billion in gross reserves on September 30, 2026. Of that amount, USD 684.78 million would have been available to meet USD 873.38 million of scheduled net public payments over the next twelve months, assuming timely access to deposits and securities at their reported values. With no outside financing, the shortfall would have been USD 188.60 million. A September gross stock of USD 2.398 billion would have covered the public schedule alone (Figure 2, panel A).
+
+The NBG sold USD 980.47 million net from April 2020 through March 2021. Repeating those monthly sales at their original dollar amounts would have raised the gross stock needed to cover sales and public payments to USD 3.378 billion. To allow for growth in foreign trade, I multiply each month’s sales by 2.492, the ratio of average monthly merchandise imports in July–August 2026 to those in January–February 2020. The scaled sales total USD 2.443 billion. Together with scheduled public payments, they would have required USD 3.317 billion in liquid foreign currency and left USD 2.632 billion uncovered under suspension.
+
+Across policies that retain the same fraction of each month’s minimum gross purchases, an additional dollar of September reserves adds a dollar of usable foreign currency at the assumed valuations. At USD 4 billion in gross reserves, USD 841 million would still have been uncovered. The gap closes at approximately USD 4.841 billion, comprising USD 3.317 billion available for settlement and USD 1.524 billion outside the liquid portfolio. Under proportional buying, reaching that stock would have required USD 2.571 billion of purchases, or 44.18 percent of each month’s minimum. A USD 5 billion stock and the observed USD 8.167 billion stock would therefore both have covered this September stress in full.
+
+![Panel A shows September gross reserve thresholds of USD 2.398, 4.841, and 5.083 billion across three stresses. Panel B shows smaller shortfalls under full purchases than under the proportional USD 5 billion policy at eleven earlier month-ends. The largest reduction is USD 470 million for June 2025.](figures/figure_2_september_coverage.svg)
+
+**Figure 2. Reserve holdings and twelve-month payment shortfalls, January 2025–September 2026**
+
+*Notes.* Panel A gives September 2026 gross reserves on the lower axis and the share of monthly minimum purchases retained on the upper axis. The joint stress discounts securities by 5 percent and adds a distinct USD 100 million bank payment in month one. Panel B repeats the test with public payments and import-scaled sales at each month-end. Each segment shows how much full purchases (diamond) reduce the shortfall relative to the proportional USD 5 billion policy (circle). All purchase policies retain the March 2026 sale. Each stress assumes no outside financing and a zero operating floor. A shortfall is the peak cumulative amount due in excess of usable funds.
+
+*Sources.* National Bank of Georgia (2026e, table FEX) reports the monthly market transactions. Its liquidity template (2026f, sections I.A and II.1) gives reserve components and public payments. Merchandise imports come from the National Statistics Office of Georgia as published in the NBG’s foreign trade table (2026g, table FTC). [September coverage calculations](../reports/r7_frontier/coverage_thresholds.csv) · [Purchase shares and gross stocks](../reports/r7_frontier/policies.csv) · [Joint stress calculation](../reports/study_audit_2026_11_25/checks.json) · [Monthly shortfall comparisons](../reports/r7_frontier/rolling_protection.csv)
+
+#### 4.3 Asset access and simultaneous claims
+
+The NBG valued its monetary gold at USD 1.052 billion on September 30, 2026 (National Bank of Georgia 2026d, table OIR). I hold that stock fixed across purchase policies. Converting it immediately into the payment currency at that value would lower the gross reserves needed for twelve months of public payments and import-scaled sales from USD 4.841 billion to USD 3.789 billion. If only currency and deposits were available throughout the year, the observed USD 8.167 billion portfolio would leave USD 1.975 billion uncovered.
+
+Suppose external financing available to public payers, including the Treasury, covered half of each scheduled net outflow in the required currency when due. The NBG would need to supply USD 436.69 million less over the year. With gold excluded and securities at reported values, the gross threshold for public payments and sales would fall to USD 4.404 billion. Either timely financing on these terms or full access to gold would allow the no-purchases portfolio to meet the public schedule alone.
+
+The USD 5 billion portfolio could cover public payments and scaled sales with either a 5 percent discount on securities or a separate USD 100 million bank claim. I allocate about four-fifths of each additional reserve dollar to securities and the rest to currency and deposits, using the observed September proportions (National Bank of Georgia 2026f, sec. I.A). With the discount, the portfolio would deliver USD 3,336.90 million, enough for the year’s public payments and sales plus USD 20.29 million of bank support.
+
+On the assumed calendar, paying the full bank claim in month one would leave all payments covered through month eleven and USD 79.71 million uncovered in month twelve. Each additional dollar of reserves would yield about 96 cents for settlement, so meeting all three uses would require USD 5.083 billion in gross reserves (Figure 2, panel A, and Table C3). The size of an eligible bank claim and the probability of this joint stress remain unidentified.
+
+#### 4.4 Protection before September
+
+I repeat the twelve-month test at each of the 21 month-ends from January 2025 through September 2026. Each test uses the public payments scheduled at that date and scales pandemic-era dollar sales by average merchandise imports in the two preceding months relative to the January–February 2020 average. I count currency, deposits, and securities at their reported values and assume no further purchases or external financing during the test (Figure 2, panel B).
+
+The first shortfall occurs in the test starting at end-February 2025. The monthly disclosures imply zero minimum gross purchases in January and February (National Bank of Georgia 2026e, table FEX). All policies subject to the monthly caps would therefore have entered the February test with USD 3.129 billion available against USD 3.268 billion of payments and sales. The USD 138.53 million gap would have arisen in February 2026, the final month of that test.
+
+In the end-June 2025 test, the shortfall would have been USD 948.77 million under suspension and USD 534.97 million under the proportional policy, which retains 46.84 percent of each month’s minimum purchases and reaches USD 5 billion in September 2026. Full purchases would have left USD 65.41 million uncovered. The USD 469.56 million reduction relative to the proportional policy is the largest across the 21 starting dates.
+
+The full purchase path, which ends at the observed USD 8.167 billion, would have eliminated eight of the proportional policy’s 12 shortfalls and narrowed three. All 11 improvements precede September 2026, when both portfolios would have covered the stress in full. Both policies would have met scheduled public payments alone at every date. Adjacent tests cover eleven of the same calendar months and restart the assumed sales sequence. Summing the reductions would count the same reserve assets repeatedly against alternative starting dates for a disruption.[^earlier-coverage]
+
+[^earlier-coverage]: The calculations use the [payment requirements at each month-end](../reports/r7_synthesis/reserve_stresses.csv) and the [liquid reserve balances under each purchase policy](../reports/r7_frontier/monthly.csv).
+
+#### 4.5 Acquisition timing at a common terminal stock
+
+I hold gross reserves on September 30, 2026, at USD 5 billion and keep the March 2026 sale. I construct the schedules retrospectively using realized monthly net flows and dollar yields. Each month’s minimum gross purchases in Section 2.1 serve as a cap in the simulation. The records do not reveal how much the NBG could have bought. I assume market participants learn each month’s purchases by month-end.
+
+The earliest schedule buys up to each cap from the first eligible month forward. The latest works backward from September. Both stop once purchases and reinvested interest reach the target, taking a fraction of the final allocation if needed. The proportional schedule buys 46.84 percent of each cap. At every starting date the earliest schedule maximizes the balance available for settlement and the latest minimizes it (Appendix C.4). Every permitted schedule therefore leaves shortfalls in at least four and at most eighteen of the 21 tests. Table 2 shows both bounds and the proportional case.
+
+**Table 2. Purchase timing at USD 5 billion of gross reserves in September 2026**
+
+| Purchase schedule | Gross purchases (USD billion) | September exchange rate (GEL per USD) | Net interest expense (GEL million) | Month-ends with a shortfall (of 21) |
+|---|---:|---:|---:|---:|
+| Earliest | 2.681 | 2.4287 | 24.41 | 4 |
+| Proportional | 2.726 | 2.4694 | 14.01 | 12 |
+| Latest | 2.769 | 2.5108 | 5.46 | 18 |
+
+*Notes.* All entries use the central calibration. Net interest expense is cumulative lari funding interest less dollar interest income valued at each simulated month-end exchange rate. Half the opening lari principal bears each schedule’s simulated policy rate. I calculate differences before rounding. Each month-end from January 2025 through September 2026 starts a separate twelve-month test of scheduled public payments and import-scaled dollar sales with no outside financing.
+
+*Sources.* Monthly purchase limits use National Bank of Georgia (2026e, table FEX). Dollar interest uses the monthly mean Secured Overnight Financing Rate (Federal Reserve Bank of New York 2026). Payment schedules and imports are as in Figure 2. [Results by purchase schedule](../reports/study_audit_2026_11_25/checks.json) · [Schedule construction and interest calculations](../replication/package/code/reserves.py)
+
+All three portfolios would have covered the September stress with USD 3.476 billion available for settlement. The earliest schedule finishes buying in February 2026, two months before the latest begins. The additional months of dollar interest let it reach the target with about USD 88 million less in purchases. Under the assumed ten-month half-life, more of the depreciation from early purchases has dissipated by September, leaving the lari strongest under that schedule.
+
+Under the reference stress, the earliest USD 5 billion schedule matches the shortfall under full purchases at every starting date. Reducing only the final purchase in February 2026 brings the terminal stock down to approximately USD 4,841.02 million with no change in the shortfalls. Any smaller stock would leave a gap in the September test. The four tests starting in February, April, May, and June 2025 still show shortfalls. With 10 percent more emergency sales, the USD 5 billion portfolio falls USD 85.34 million short in September. Full purchases cover the larger call (Appendix C.4).
+
+With half of lari financing remunerated at the policy rate, buying at the earliest dates raises the NBG’s net interest expense by GEL 18.94 million relative to buying at the latest dates. Earlier purchases also earn more dollar interest. The two schedules cost the same in net interest when approximately 46.22 percent of financing earns the policy rate. Below that threshold the additional dollar income exceeds the extra financing expense (Appendix C.5).
+
+#### 4.6 Comparison with the IMF reserve-adequacy benchmark
+
+At end-2025, the NBG held USD 6.159 billion in gross reserves (National Bank of Georgia 2026d, table OIR). I reconstruct the IMF’s Assessing Reserve Adequacy (ARA) metric using floating-rate weights of 5 percent each on annual exports and broad money, 30 percent on external debt due within a year, and 15 percent on remaining portfolio and other investment liabilities (International Monetary Fund 2016, para. 19). With lari broad money (M2), reserves cover 96.70 percent of the metric. Including foreign-currency deposits (M3) raises the denominator from USD 6.370 billion to USD 6.792 billion and lowers coverage to 90.68 percent.[^ara-components]
+
+Both reconstructions fall below the IMF’s indicative precautionary range of 100–150 percent (International Monetary Fund 2016, Annex I). The IMF staff report gives 100 percent for end-2025 (International Monetary Fund 2026b, table 1), and the NBG reports 104.8 percent (National Bank of Georgia 2026a, p. 47). Appendix A.3 compares the denominators. At the same date, USD 4.680 billion in liquid reserves at reported values would have covered USD 3.575 billion of scheduled public payments and import-scaled dollar sales over twelve months without outside financing (Section 4.4). The quarterly export and external liability series in this vintage end in June 2026, leaving September’s USD 8.167 billion in gross reserves without a matching ARA denominator.[^ara-cash]
+
+At an assumed 10 percent probability of a sudden stop in foreign financing, Cangul and Abel (2026, paras. 3–4, 12–13) obtain an optimum near 130 percent of ARA by weighing consumption insurance against the cost of reserves. Their extended model gives 145–150 percent after allowing for lower sovereign borrowing costs, smaller crisis losses through lower private dollarization, and liquidity for intervention. The authors treat the intervention allowance of up to 10 percent of ARA as an upper bound because the same shocks can also trigger reserve use in a crisis.
+
+Appendix A.4 checks the spread, dollarization, and crisis-loss equations in Annex I. The available information on the Georgian calibration, the bounds on reserve holdings, and the adjustment for overlapping shocks is insufficient to reproduce the combined welfare optimum.[^ara-model]
+
+[^ara-components]: The export and money series come from National Bank of Georgia (2026b, table BOP-6, row 8, and 2026h, table M2.1). I measure short-term debt by scheduled external principal excluding intercompany debt (World Bank and International Monetary Fund 2026, table 4) and subtract that amount from portfolio and other investment liabilities to avoid double counting (National Bank of Georgia 2026i, table IIP-6). Cangul and Abel (2026, para. 1) report 100 percent coverage at end-2025. Exact reconciliation requires their component vintages and adjustments. [Reconstructed components](../reports/r2_2026_11_11/ara_components.csv) · [Published ratios by source and vintage](../reports/r2_2026_11_11/ara_vintage_concordance.csv)
+
+[^ara-cash]: The [month-end stress calculations](../reports/r7_synthesis/reserve_stresses.csv) give the assets and payment requirements. The [date-matched reserve ratios](../reports/r7_synthesis/ara_comparison.csv) identify the quarter-ends with a reconstructed denominator.
+
+[^ara-model]: With the spread measured in percentage points, the authors’ calibration implies a decline of about 50 basis points as reserves rise from 10 to 20 percent of GDP (Cangul and Abel 2026, Annex I, p. 11, n. 1). [Calculations from the published equations](../reports/r2_2026_11_11/model_equation_checks.csv) · [Inputs needed to reproduce the optimum](../reports/r2_2026_11_11/model_target_status.csv)
+
+### 5. What would justify the cost of additional reserves?
+
+#### 5.1 The NBG’s incremental interest account
+
+The NBG’s audited 2025 accounts report GEL 401.87 million in interest on its entire reserve portfolio and GEL 129.33 million in interest expense on monetary policy operations (National Bank of Georgia 2026a, financial statements, p. 6). The contribution of the new purchases to either total is unknown.
+
+I value each month’s minimum gross purchases at the observed month-end exchange rate and retain the March 2026 sale under both policies. The monthly mean US Secured Overnight Financing Rate serves as the assumed dollar yield from the month after purchase. I reinvest the interest in dollars and value each accrual in lari at that month’s closing rate.
+
+Paying the policy rate on half the outstanding lari principal and zero on the rest would have cost the NBG GEL 28.68 million in net interest over the episode (Table 3, panel A). For full purchases relative to suspension, net interest expense turns positive above a remunerated share of about 46.39 percent, the ratio of reserve interest to lari interest at full remuneration. The 46.22 percent threshold in Section 4.5 compares early and late purchases at a common terminal stock.
+
+**Table 3. Financing costs and required insurance benefits**
+
+*Panel A. Incremental NBG interest, full purchases relative to suspension, January 2025–September 2026*
+
+| Assumed lari financing | Lari interest paid or forgone (GEL million) | Interest on dollar assets (GEL million) | Net interest cost (GEL million) |
+|---|---:|---:|---:|
+| Unremunerated balances | 0.00 | 368.49 | −368.49 |
+| Half remunerated at the policy rate | 397.17 | 368.49 | 28.68 |
+| All remunerated at the policy rate | 794.33 | 368.49 | 425.85 |
+| Half displaces NBG refinancing loans | 389.63 | 368.49 | 21.14 |
+
+*Panel B. National insurance benefit of full purchases relative to suspension*
+
+| Reduction in annual crisis risk (percentage points) | Annual risk with full purchases (percent) | Expected loss averted (GEL million) | Benefit less opportunity cost (GEL million) |
+|---:|---:|---:|---:|
+| 1.00 | 9.00 | 244.24 | −399.94 |
+| **2.55** | **7.45** | **644.18** | **0.00** |
+| 3.00 | 7.00 | 764.74 | 120.56 |
+
+*Panel C. Break-even for full purchases relative to the proportional USD 5 billion policy*
+
+| Annual return above the reserve yield (percentage points) | Additional opportunity cost (GEL million) | Required reduction in annual crisis risk (percentage points) | Break-even annual risk with full purchases (percent) |
+|---:|---:|---:|---:|
+| 0.50 | 171.21 | 0.71 | 9.29 |
+| **1.00** | **342.42** | **1.39** | **8.61** |
+| 2.00 | 684.85 | 2.70 | 7.30 |
+
+*Notes.* Panel A reports nominal, undiscounted amounts. Paid interest uses the observed month-end policy rate on the remunerated share of the opening lari principal. Forgone loan interest uses the central simulated policy rate under suspension (Section 3.2). In both half-share cases the remaining lari bear zero interest. Net cost equals interest paid or forgone less reserve interest income, calculated before rounding.
+
+Annual crisis risk, conditional on no earlier crisis, is assumed to be 10 percent under suspension in panel B and under the proportional USD 5 billion policy in panel C. The insurance benefit equals the reduction in expected discounted loss, assuming the first crisis between October 2026 and September 2031 costs USD 3.81 billion. Panel B assumes an alternative annual return one percentage point above the reserve yield, implying a cost of GEL 644.18 million from acquisition through September 2031. Panel C varies this spread. Both panels report present values in December 2024 lari under the central calibration with a 3 percent real discount rate. Calculations use unrounded inputs.
+
+*Sources.* The National Bank of Georgia reports market transactions (2026e, table FEX), exchange rates (2025b and 2026c, table ExRD), and policy rates (2026j). The Federal Reserve Bank of New York (2026) supplies the dollar reference rate. Panels B and C use the consumer price series of the National Statistics Office of Georgia (2026) and the 2025 GDP benchmark from the International Monetary Fund (2026b, table 1). [Monthly balances and interest](../reports/r7_synthesis/monthly_accounts.csv) · [Funding and revaluation calculations](../reports/r7_synthesis/funding_accounts.csv) · [Insurance benefits and break-even calculations](../reports/r7_synthesis/resource_frontier.csv) · [Break-even calculations by reserve policy](../reports/r7_frontier/insurance_hurdles.csv)
+
+Auction terms imply GEL 11.52 million in accrued interest on all listed NBG certificates of deposit over the episode (National Bank of Georgia 2026k, table CDA). Banks could also hold the lari in settlement balances or borrow less from the NBG. If half the proceeds displaced refinancing loans, the NBG would have incurred a net interest expense of GEL 21.14 million under the central calibration and earned net interest of GEL 8.52 million under the aggressive calibration (Appendix C.5). The marginal funding mix remains unknown.
+
+At the September closing rate of 2.6051 GEL per dollar, the acquired dollars and reinvested earnings would have been worth GEL 424.58 million less than at their acquisition and accrual rates. Including this revaluation brings the modeled loss under half remuneration to GEL 453.26 million.
+
+On consolidation, the NBG’s 2025 interest income of GEL 137.5 million from the government cancels against the corresponding Treasury expense (National Bank of Georgia 2026a, financial statements, note 26). Interest paid to resident banks remains a public expense and can be a transfer within Georgia.
+
+#### 5.2 The national opportunity cost and the first crisis loss
+
+Suppose Georgia could have invested the dollars abroad as the NBG acquired them, earning a net annual return one percentage point above the reserve yield after adjustment for risk and maturity. The return available at the scale of the purchases is unknown. To compare full purchases with suspension, I apply one-twelfth of the assumed spread to the additional dollars held at the start of each month, including reinvested interest. The difference reaches USD 5.958 billion in the September 2026 simulation. I assume the same subsequent net purchases under both policies and hold this difference fixed through September 2031, implying a forgone return of USD 59.6 million a year.
+
+I convert dollar flows to lari at the simulated exchange rate under suspension and deflate them by the consumer price index under that policy. I use the September 2026 exchange rate and price level for subsequent flows. At an assumed annual real discount rate of 3 percent, the central calibration gives a total opportunity cost of GEL 644.18 million in December 2024 purchasing power. The five years after September 2026 account for GEL 561.76 million, or 87.2 percent of the total. GEL 82.42 million accrues during acquisition.[^national-cost]
+
+I assume the first crisis would cost Georgia USD 3.81 billion in September 2026 dollars. This amount equals 10 percent of the USD 38.1 billion reported for Georgia’s 2025 nominal GDP (International Monetary Fund 2026b, table 1). If $p$ is a policy’s constant annual crisis probability conditional on no earlier crisis, the first crisis occurs in year $j$ with probability $p(1-p)^{j-1}$. I count the loss once, at the end of that year. For the break-even calculations, I hold the loss at the first crisis fixed across policies and credit reserves only for reducing the probability of that crisis over the five years.
+
+Section 4 identifies payments that additional reserves could cover during acquisition. The reference case assigns zero additional crisis benefit to that period and zero residual resource gain to higher holdings after September 2031.
+
+[^national-cost]: Appendix C.6 derives the opportunity cost and shows how it varies with the purchase schedule. The model maintains the difference in holdings even after a crisis. The stipulated loss includes any net cost of drawing down and replenishing reserves.
+
+#### 5.3 Break-even for the full purchase policy
+
+Suppose the annual probability of a crisis under suspension is 10 percent, conditional on no earlier crisis. Using the first-crisis probabilities in Section 5.2, I obtain an expected discounted loss of GEL 2,960.6 million over the five years through September 2031, in December 2024 purchasing power. To cover the GEL 644.2 million forgone return, full purchases would have to lower that loss to GEL 2,316.4 million. The annual probability that yields this present value is 7.45 percent, a reduction of 2.55 percentage points (Table 3, panel B).
+
+If full purchases reduced annual risk by one percentage point, the insurance benefit would fall GEL 399.9 million short of the opportunity cost. A three-point reduction would yield a surplus of GEL 120.6 million. Halving the assumed loss at the first crisis raises the break-even reduction to 4.86 percentage points, so even a three-point decline would leave a shortfall (Appendix C.7).
+
+#### 5.4 Break-even for holdings above USD 5 billion
+
+The proportional USD 5 billion policy retains 46.84 percent of each month’s minimum purchases. In the simulation, the remaining purchases and their reinvested earnings add USD 3.167 billion, bringing September 2026 gross reserves to the observed USD 8.167 billion. Valued at the exchange rates and prices under suspension, the additional holdings account for 53.16 percent of the forgone return in Section 5.2. At an annual return spread of one percentage point, their cost is GEL 342.42 million in December 2024 purchasing power.
+
+Suppose annual crisis risk is 10 percent under the proportional USD 5 billion policy. To cover the additional cost, full purchases would have to reduce the expected discounted loss over the five years through September 2031 from GEL 2,960.57 million to GEL 2,618.15 million. The corresponding annual risk is 8.61 percent, a reduction of 1.39 percentage points (Table 3, panel C).
+
+The two calculations start from separate 10 percent probabilities. The 2.55-point threshold in Section 5.3 applies to the whole purchase program relative to suspension. The 1.39-point threshold applies to the increment above proportional buying. Adding them would count that increment twice. The payment tests measure the shortfalls that reserves could cover. They do not measure the change in crisis probability.
+
+#### 5.5 Sovereign financing and overlapping benefits
+
+On January 22, 2026, Georgia priced a five-year USD 500 million Eurobond at a yield of 5.375 percent (Ministry of Finance of Georgia 2026a, p. 4). Only reserves accumulated before pricing enter the comparison. January trade dates are undisclosed, so I use the end-December 2025 gap of USD 2.468 billion between observed gross reserves and simulated holdings under suspension.
+
+With the benchmark yield fixed, the spread calibration of Cangul and Abel (2026, Annex I, pp. 10–11) implies a yield 32.99 basis points higher under suspension. Repricing the same coupons and principal at that yield lowers gross issue proceeds by USD 7.04 million. The difference falls to USD 3.54 million at half the assumed sensitivity of sovereign spreads to reserves and to zero if spreads are unresponsive (Appendix C.8, Table C8). The issue alone cannot identify that sensitivity.
+
+Reserves can cover a payment that would otherwise require emergency borrowing or go unpaid. The cost of replacement financing and the crisis loss averted offer two ways to value the same liquidity. Investors may already price that protection into the bond. Adding these valuations risks double counting. Section 3.5 covers only selected household expenditures and receipts. The net effect on national welfare remains unidentified.
+
+### 6. Conclusion
+
+#### 6.1 Did purchases restrain further appreciation?
+
+The lari appreciated by 7.74 percent in dollars per lari from December 2024 to September 2026. The central simulation puts the September exchange rate without purchases at 2.3558 GEL per dollar against the observed 2.6051. At that rate, one lari buys 10.58 percent more dollars than it did in September. This comparison assumes that dollar purchases initially weaken the lari (Figure 1).
+
+Private inflows can strengthen the lari and induce the NBG to buy dollars at the same time. The auction and monthly comparisons cannot isolate changes in purchases independent of those inflows. The Georgian evidence therefore leaves the direction of the causal effect unresolved (Sections 3.1 and 3.4).
+
+#### 6.2 When were additional reserves worth their cost?
+
+How much protection did reserves above USD 5 billion add? The answer depends on how the NBG would have reached USD 5 billion. For any schedule reaching that stock within the monthly caps, between four and eighteen of the 21 tests show a shortfall. Full purchases reduce the shortfall at eleven dates relative to proportional buying and at none relative to the earliest schedule (Table 2 and Appendix C.4).
+
+These comparisons assume access to deposits and securities at reported values, no outside financing, and a repeat of pandemic-era dollar sales scaled to imports. If only currency and deposits were available, even the observed USD 8.167 billion would fall short in September. With securities available, a larger call can still distinguish portfolios that cover the same payments under the reference stress (Section 4.3).
+
+Suppose the risk-adjusted return abroad exceeds the reserve yield by one percentage point a year, the real discount rate is 3 percent, and the loss at the first crisis is fixed at USD 3.81 billion. If the only benefit of reserves is to reduce crisis probability, full purchases break even over the five years through September 2031 at annual risk reductions of 2.55 percentage points relative to suspension and 1.39 points relative to proportional buying at USD 5 billion. Each comparison assumes 10 percent annual risk under its own starting policy (Table 3).
+
+Reserves could also reduce the severity of a crisis. Choosing the welfare-maximizing stock requires evidence on that channel, the effect on crisis probability, and the return Georgia forgoes on the next dollar of reserves.
+
+### Acknowledgments and declarations
+
+*Authorship.* I am the sole author of this paper and conducted the research independently.
+
+*Funding.* This research was self-funded.
+
+*Competing interests.* I have no competing interests to declare.
+
+*Use of artificial intelligence.* I used OpenAI’s Codex to help draft the manuscript, write the code for the analysis, verify sources, and replicate the numerical results. I take full academic responsibility for the research and the manuscript.
+
+*Data and code availability.* [Version 1.0.0-rc.2 of the replication package](../replication/package/README.md) covers the main exhibits of the December 12, 2026 draft. The [source register](../replication/package/data/sources.csv) and [calculation guide](../replication/RESULT_MAP.md) identify the inputs and methods. Appendices A.1, C.4, and C.5 derive the additional results on offsetting trades, purchase timing, and financing costs in this draft. The household calculations use weighted group estimates. The underlying survey interviews and the two financial series prepared separately from provider records are excluded.
+
+### References
+
+Abel, Will. 2024. “Georgia: Drivers of Inflation and Monetary Policy.” In *Georgia: Selected Issues*, 3–11. IMF Country Report 24/136. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798400275081.002).
+
+Abel, Will, Rebecca Huang, Marcin Kolasa, and Jesper Linde. 2025. “Foreign Exchange Intervention in Georgia: An Application of the Integrated Policy Framework.” In *Georgia: Selected Issues*, 4–18. IMF Country Report 25/217. International Monetary Fund. [Report DOI](https://doi.org/10.5089/9798229021029.002).
+
+Adler, Gustavo, Noemie Lisack, and Rui C. Mano. 2015. “Unveiling the Effects of Foreign Exchange Intervention: A Panel Approach.” IMF Working Paper 15/130. International Monetary Fund. [DOI](https://doi.org/10.5089/9781513514864.001).
+
+Board of Governors of the Federal Reserve System. 2026. “Foreign Exchange Rates—H.10.” Nominal Broad Dollar Index, daily observations. Retrieved November 9, 2026. [Daily index](https://www.federalreserve.gov/releases/h10/summary/jrxwtfb_nb.htm).
+
+Cangul, Mehmet, and Will Abel. 2026. “Reserve Adequacy in Georgia: How Much Is Enough?” IMF Selected Issues Paper 2026/051. International Monetary Fund. [DOI](https://doi.org/10.5089/9798229051323.018).
+
+Cboe Global Markets. 2026. “Historical Data for Cboe VIX Index and Other Volatility Indices.” VIX daily closing values. Retrieved November 9, 2026. [Historical data](https://www.cboe.com/tradable-products/vix/vix-historical-data) · [Daily observations](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv).
+
+Cinelli, Carlos, and Chad Hazlett. 2020. “Making Sense of Sensitivity: Extending Omitted Variable Bias.” *Journal of the Royal Statistical Society, Series B (Statistical Methodology)* 82 (1): 39–67. [DOI](https://doi.org/10.1111/rssb.12348).
+
+Federal Reserve Bank of New York. 2026. “Secured Overnight Financing Rate Data.” Daily US dollar rate, January 2025–September 2026. Retrieved November 9, 2026. [Reference-rate data](https://www.newyorkfed.org/markets/reference-rates/sofr).
+
+International Monetary Fund. 2009. “IMF Executive Board Completes Fourth Review Under the Stand-by Arrangement for Georgia and Modifies Performance Criterion.” Press Release 09/456, December 11. Accessed December 18, 2026. [Board decision](https://www.imf.org/en/news/articles/2015/09/14/01/49/pr09456).
+
+International Monetary Fund. 2016. *Guidance Note on the Assessment of Reserve Adequacy and Related Considerations*. IMF Policy Paper, para. 19 and Annex I. Accessed December 9, 2026. [Guidance note](https://www.imf.org/external/np/pp/eng/2016/060316.pdf#page=14).
+
+International Monetary Fund. 2026a. *Assessing Reserve Adequacy*. IMF DataMapper, April 2026 edition, Georgia, reserves relative to the ARA metric, series Reserves_ARA, 2025 observation. Retrieved November 9, 2026. [DataMapper](https://www.imf.org/external/datamapper/datasets/ARA) · [Dated extract](../data/derived/episode_2026_11_09/imf_ara_published.csv).
+
+International Monetary Fund. 2026b. *Georgia: 2026 Article IV Consultation—Press Release; Staff Report; and Statement by the Executive Director for Georgia*. IMF Country Report 26/133, table 1, p. 24. [DOI](https://doi.org/10.5089/9798229048385.002) · [Staff report, table 1](https://www.imf.org/-/media/files/publications/cr/2026/english/1geoea2026001.pdf#page=28).
+
+International Monetary Fund. n.d. “Georgia: Projected Payments to the IMF” and “Transactions with the Fund, Disbursements and Repayments Detail, Georgia.” Member Financial Data. Principal schedules at seven dates from December 2009 to December 2021 and subsequent repayments and drawings. Accessed December 18, 2026. [Historical schedules and transaction sources](../reports/buffer_validation/source_locks.json) · [IMF transactions for 2010](https://www.imf.org/external/np/fin/Tad/extrans2.aspx?acctType1=GRASDA&extrans_flag=Y&memberKey1=335&valueDate=2010&yearType=C).
+
+Ministry of Finance of Georgia. 2011. *U.S.$500,000,000 6.875% Notes due 2021*. Prospectus, April 8, cover and conditions 4–5. Accessed December 18, 2026. [Issue prospectus](https://www.rns-pdf.londonstockexchange.com/rns/6239E_-2011-4-8.pdf).
+
+Ministry of Finance of Georgia. 2021. *Public Debt of Georgia*. Statistical Bulletin 16, June, table 6, p. 13. Public Debt Management Department. Accessed December 18, 2026. [External debt service by creditor type](https://mof.ge/images/File/2021/biuletenebi/N16_ENG.pdf#page=13).
+
+Ministry of Finance of Georgia. 2026a. *Monthly Debt Report*. February, pp. 3–4. Retrieved November 15, 2026. [Issue terms](https://mof.ge/files/download/%E1%83%9B%E1%83%97%E1%83%90%E1%83%95%E1%83%A0%E1%83%9D%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%A7%E1%83%9D%E1%83%95%E1%83%94%E1%83%9A%E1%83%97%E1%83%95%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98%20%20%E1%83%97%E1%83%94%E1%83%91%E1%83%94%E1%83%A0%E1%83%95%E1%83%90%E1%83%9A%E1%83%98.pdf/5fa2c4d8-f0de-4e3e-ae50-4f1845f47124#page=6).
+
+Ministry of Finance of Georgia. 2026b. *U.S.$500,000,000 5.125% Notes due 2031*. Offering circular, January 26, cover and “Overview.” Retrieved November 15, 2026. [Offering circular](https://mof.ge/files/download/%E1%83%A1%E1%83%90%E1%83%A5%E1%83%90%E1%83%A0%E1%83%97%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%20%E1%83%94%E1%83%95%E1%83%A0%E1%83%9D%E1%83%9D%E1%83%91%E1%83%9A%E1%83%98%E1%83%92%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98%20%20%20%E1%83%A8%E1%83%94%E1%83%97%E1%83%90%E1%83%95%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%9E%E1%83%98%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98.pdf/484a187c-7dd5-4b50-b8fe-f33940dc7ca1#page=2).
+
+National Bank of Georgia. 2018–24. *Monetary Policy Report*. Quarterly issues, February 2018–October 2024. Retrieved November 18, 2026. [Report archive](https://nbg.gov.ge/en/publications/monetary-policy-reports) · [Issue dates and page references](../data/r3_rate_sources.json).
+
+National Bank of Georgia. 2021. *Monetary Policy Operations Manual*. Updated September 24. Retrieved December 17, 2026. [Manual](https://nbg.gov.ge/fm/%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%94%E1%83%A2%E1%83%90%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9E%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/%E1%83%93%E1%83%9D%E1%83%99%E1%83%A3%E1%83%9B%E1%83%94%E1%83%9C%E1%83%A2%E1%83%94%E1%83%91%E1%83%98/mp-manual-final-eng221021.pdf?v=7s9g9).
+
+National Bank of Georgia. 2024a. “Foreign Exchange Auction Results of the National Bank of Georgia.” October 8. Retrieved December 2, 2026. [Auction result](https://nbg.gov.ge/en/media/news/foreign-exchange-auction-results-of-the-national-bank-of-georgia).
+
+National Bank of Georgia. 2024b. “Foreign Exchange Auctions.” Table FXA, dated auction results, March 2009–October 2024. Retrieved November 9, 2026. [Auction workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-auctionseng.xlsx).
+
+National Bank of Georgia. 2025a. “NBG Boosts International Reserves by USD 1.3 Billion Since Start of 2025.” August 25. Retrieved November 10, 2026. [Monthly BMatch disclosure](https://nbg.gov.ge/en/media/news/nbg-boosts-international-reserves-by-usd-1-3-billion-since-start-of-2025).
+
+National Bank of Georgia. 2025b. “Official Daily Exchange Rates (2001–2025).” Table ExRD, US dollar series, 2001–2025 worksheet for historical comparisons and 2024 and 2025 worksheets for the December 2024 opening rate and 2025 month-ends. Retrieved November 9, 2026. [Historical exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/exratesyearseng.xlsx).
+
+National Bank of Georgia. 2026a. *Annual Report 2025*. “International Reserves Management” and audited financial statements, p. 6, notes 8 (“Monetary Gold”), 23 (“Debt Securities Issued”), 26 (“Related Party Transactions”) and 27 (“Liabilities Related to Financing Activities”). Retrieved November 9, 2026. [Annual report](https://nbg.gov.ge/fm/%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90%E1%83%AA%E1%83%98%E1%83%94%E1%83%91%E1%83%98/%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%94%E1%83%91%E1%83%98/%E1%83%AC%E1%83%9A%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%90%E1%83%9C%E1%83%92%E1%83%90%E1%83%A0%E1%83%98%E1%83%A8%E1%83%98/2025/annual-eng-2025.pdf?v=ghprb).
+
+National Bank of Georgia. 2026b. “Balance of Payments (BPM-6).” Table BOP-6, short presentation, rows 8 (exports of goods and services) and 39 (reserve assets), and detailed presentation, rows 377–379 (reserve income) and 838 (monetary gold transactions). Annual 2025 and quarterly observations through June 2026. Retrieved November 9, 2026. [Balance-of-payments workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/bopbpm6eng.xlsx).
+
+National Bank of Georgia. 2026c. “Official Daily Exchange Rates.” Table ExRD, US dollar series, January–September 2026 month-end observations. Retrieved November 9, 2026. [Daily exchange-rate workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/exchange_rates/eng/official-daily-exchange-rateseng.xlsx).
+
+National Bank of Georgia. 2026d. “Official Reserve Assets.” Table OIR, month-end reserve assets and monetary gold, December 2024–September 2026. Retrieved November 9, 2026. [Official reserve assets workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/templatesection-ieng.xlsx).
+
+National Bank of Georgia. 2026e. “Transactions with US Dollar and Euro at the Foreign Exchange Market.” Table FEX, monthly US dollar buy and sell worksheets, November 2015–September 2026. Retrieved November 9, 2026. [Foreign exchange market workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/foreign_exchange_market/eng/fx-market-usd-euroeng.xlsx).
+
+National Bank of Georgia. 2026f. “International Reserves and Foreign Currency Liquidity Template.” Table RT, sections I.A and II.1, December 2024–September 2026. Retrieved November 9, 2026. [Reserve liquidity workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/reporting-form-r1.xlsx) · [Reported workbook cells](../data/derived/episode_2026_11_09/reserve_liquidity_cells.csv).
+
+National Bank of Georgia. 2026g. “Foreign Trade by Countries.” Table FTC, total monthly merchandise imports, January–February 2020 and November 2024–August 2026. Retrieved November 9, 2026. [Foreign trade workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/foreign-trade-by-country-eng.xlsx) · [Monthly trade observations](../data/derived/episode_2026_11_09/trade_monthly.csv).
+
+National Bank of Georgia. 2026h. “Money Aggregates and Monetary Ratios.” Table M2.1, Monetary Ratios worksheet, row 366, December 31, 2025. Retrieved November 9, 2026. [Monetary aggregates workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/monetary_statistics/eng/money-aggregates-and-monetary-ratioseng.xlsx).
+
+National Bank of Georgia. 2026i. “International Investment Position (BPM-6).” Table IIP-6, portfolio and other investment liabilities (rows 211 and 254) and banks’ short-term external assets and liabilities (rows 48, 80, and 261), December 31, 2025. Retrieved November 9, 2026. [Investment position workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/external_sector/eng/iip-bpm6-eng.xlsx).
+
+National Bank of Georgia. 2026j. “Monetary Policy Rate and Committee Decisions.” Decisions from January 2018 through September 2026 and rates in force at month-end from January 2020. November 2026 data vintage. Committee decisions accessed December 10, 2026. [Committee decisions](https://nbg.gov.ge/en/monetary-policy/committee-decisions) · [Dated policy-rate observations](../archive/legacy/reports/nbg_policy_decisions_2008_onward.csv).
+
+National Bank of Georgia. 2026k. “Auctions of Certificates of Deposit.” Table CDA, issue and maturity dates, settlement amounts, and face values for issues outstanding during January 2025–September 2026. Retrieved November 9, 2026. [Auction workbook](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A2%E1%83%98%E1%83%A1%E1%83%A2%E1%83%98%E1%83%99%E1%83%90/financial_markets/eng/cd-auctionseng.xlsx) · [Monthly interest on listed certificates](../reports/r4_2026_11_12/monthly_exposures.csv).
+
+National Bank of Georgia. n.d. “Foreign Exchange Rate.” Official exchange rate methodology. Retrieved November 9, 2026. [Methodology](https://nbg.gov.ge/en/page/foreign-exchange-market).
+
+National Statistics Office of Georgia. 2025a. “Household Incomes and Expenditures Survey, 2024.” Household schedule, family size, purchase diary, expenditure and income files. Transfers from abroad are item 6 in the household income file. Retrieved December 6, 2026. [Survey microdata](https://www.geostat.ge/media/71164/2024.zip) · [Variable definitions, pp. 1–2, 4–5 and 13](https://www.geostat.ge/media/62847/Description-of-IHS-database-variables---Eng.pdf).
+
+National Statistics Office of Georgia. 2025b. “Households Incomes and Expenditures.” Survey metadata, May 30, secs. 3.4–3.7, 13.2, 18.1 and 18.5. Accessed December 21, 2026. [Survey design and definitions](https://www.geostat.ge/media/70867/0701_300525_EN.PDF).
+
+National Statistics Office of Georgia. 2025c. *Statistical Yearbook of Georgia 2025*. Tbilisi, tables 4.2 and 4.5, pp. 52 and 55. Accessed December 21, 2026. [Household income](https://www.geostat.ge/media/76141/Yearbook_2025.pdf#page=52) · [Household expenditure](https://www.geostat.ge/media/76141/Yearbook_2025.pdf#page=55).
+
+National Statistics Office of Georgia. 2026. “Consumer Price Indices in Georgia (Previous Month = 100).” Georgia worksheet, national all-items and category series, October 2026 vintage. Series page accessed December 6, 2026. [Consumer price series](https://www.geostat.ge/en/modules/categories/26/cpi-inflation) · [Monthly all-items observations used in the paper](../data/derived/r3_policy_feedback/episode_headline_relatives.csv).
+
+World Bank. 2026. “GDP (current US$) – Georgia.” *World Development Indicators*, series NY.GDP.MKTP.CD, 2020–24 observations. Retrieved November 16, 2026. [GDP series](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GE).
+
+World Bank and International Monetary Fund. 2026. *Quarterly External Debt Statistics*. Special Data Dissemination Standard, Georgia, 2025Q4. Table 4, principal due within one year by sector, and supplementary short-term remaining maturity series DT.DOR.DSTC.CD.RM.AR.US. Retrieved November 11, 2026. [Database and table definitions](https://www.worldbank.org/en/programs/debt-statistics/qeds).
+
+### Appendix A. Measurement and the IMF comparison
+
+#### A.1 Data sources, definitions, and measurement conventions
+
+I match the NBG’s US dollar worksheets by calendar month. For February 2025, the worksheet for commercial banks’ purchases lists February 28 and the worksheet for their sales lists February 1 (National Bank of Georgia 2026e, table FEX, row 118). Neither date identifies when a trade occurred or settled.
+
+Let $P_t$ and $S_t$ denote the NBG’s gross purchases and sales outside auctions in month $t$, in millions of US dollars. I obtain the NBG’s net purchases $n_t=P_t-S_t$ by reversing the sign of the banks’ reported net purchases from the NBG outside auctions (National Bank of Georgia 2026e, table FEX, purchase worksheet, column D, rows 117–137). Let $h_t$ denote the smaller of the two gross flows. The pairs consistent with $n_t$ are
+
+$$
+\text{(A1)}\qquad
+P_t=\max\{n_t,0\}+h_t,\qquad S_t=\max\{-n_t,0\}+h_t,\qquad h_t\geq 0.
+$$
+
+The net flow leaves $h_t$ unidentified. For example, the zero net flows in January and February 2025 permit equal positive purchases and sales in either month. The reference simulation sets $h_t=0$ throughout. Table 1, panel A, sums the monthly minima because netting across months would offset the March 2026 sale against purchases in other months.
+
+I use the official rate in lari per dollar valid on each month’s last calendar day, starting December 31, 2024 (National Bank of Georgia 2025b, 2026c, table ExRD). This observed rate serves as a proxy for the undisclosed execution prices.
+
+I convert month-end gross reserves from thousands to millions of US dollars (National Bank of Georgia 2026d, table OIR). For each quarter through June 2026, I measure the stock change between successive quarter-ends and sum monthly net purchases. In the balance of payments, a positive entry for reserve assets denotes a net acquisition (National Bank of Georgia 2026b, table BOP-6, row 39).
+
+The IMF comparison uses gross reserves. For the baseline payment test in Section 4, I add currency, deposits, and securities at reported values (National Bank of Georgia 2026f, table RT, sec. I.A). A negative balance on other reserve assets reduces this sum. A positive balance adds nothing. The test assumes conversion into the payment currency by the due date.
+
+*Offsetting purchases and sales.* Suppose $h_t=h$ in (A1) each month. Observed net purchases are unchanged. Complete suspension now removes an extra $h$ million dollars per month while all sales continue. Let $A_t^S$ be usable assets at month-end $t$ under the reference suspension, in millions of dollars. With the common dollar yields in (C4), each dollar removed in month $j$ would be worth $f_j/f_t$ at the end of month $t\geq j$. The largest constant $h$ consistent with nonnegative usable balances at all month-ends is
+
+$$
+\text{(A1a)}\qquad
+h_{\max}=\min_{1\leq t\leq T}\frac{A_t^S f_t}{\sum_{j=1}^{t} f_j}.
+$$
+
+At $h=25$, suspension removes USD 6,344.35 million in purchases over 21 months. Usable assets in September fall from USD 684.78 million to USD 142.75 million. September sets the limit at approximately USD 31.58 million of additional purchases and the same amount of sales each month. This limit applies to the ability to continue sales under suspension with a zero operating floor and no outside financing. Actual two-way turnover remains unobserved. [Monthly balances and limits on offsetting trades](../reports/r7_synthesis/monthly_accounts.csv)
+
+#### A.2 Stock–flow reconciliation and residual discrepancies
+
+In the first quarter of 2025, the NBG bought USD 101.70 million net in the domestic market while gross reserves fell by USD 137.77 million (Table A1). For quarter $q$, let $M_q$ denote net market purchases, $T_q$ net acquisitions of reserve assets in the balance of payments, and $\Delta R_q$ the change in gross reserves, all in millions of US dollars. I decompose the gap between reserve growth and net purchases as
+
+$$
+\text{(A2)}\qquad
+\Delta R_q-M_q
+=\underbrace{(T_q-M_q)}_{\text{transaction residual}}
++\underbrace{(\Delta R_q-T_q)}_{\text{stock–flow residual}}.
+$$
+
+The first residual includes government flows and any differences in timing or coverage between the two transaction series. The second combines valuation effects, other changes in volume, and revisions. In 2025Q1, the negative transaction residual more than offset both market purchases and the positive stock–flow residual.
+
+**Table A1. Net market purchases and changes in gross reserves, 2025Q1–2026Q3**
+
+| Quarter | Net purchases $M_q$ (USD million) | Reserve transactions $T_q$ (USD million) | Stock change $\Delta R_q$ (USD million) | $T_q-M_q$ (USD million) | $\Delta R_q-T_q$ (USD million) |
+|---|---:|---:|---:|---:|---:|
+| 2025Q1 | 101.70 | −283.46 | −137.77 | −385.16 | 145.70 |
+| 2025Q2 | 777.75 | 272.74 | 377.66 | −505.01 | 104.92 |
+| 2025Q3 | 716.50 | 616.35 | 738.68 | −100.15 | 122.33 |
+| 2025Q4 | 836.55 | 602.14 | 732.15 | −234.41 | 130.01 |
+| 2026Q1 | 499.65 | 147.55 | 157.31 | −352.10 | 9.76 |
+| 2026Q2 | 1,578.73 | 969.33 | 806.31 | −609.40 | −163.01 |
+| 2026Q3 | 1,292.27 | — | 1,044.02 | — | — |
+
+*Notes.* Differences use unrounded amounts. In 2026Q3, reserve growth fell short of net purchases by USD 248.25 million. Dashes mark entries that cannot be determined without that quarter’s balance of payments.
+
+*Sources.* Market purchases come from National Bank of Georgia (2026e, table FEX), reserve transactions from the balance of payments (2026b, table BOP-6, row 39), and stocks from the official reserve assets series (2026d, table OIR).[^quarterly-reserves]
+
+[^quarterly-reserves]: The [quarterly reconciliation](../reports/r1_2026_11_10/reserve_flow_bridge.csv) runs through June 2026. The [monthly stock changes and net purchases](../reports/r1_2026_11_10/monthly_reserve_bridge.csv) extend through September.
+
+For 2025, reserve transactions fell short of market purchases by USD 1,224.73 million. The NBG’s approximate government flows imply a net outflow of USD 1,270.7 million (National Bank of Georgia 2026a, p. 48). The spending figure is too imprecise to establish the sign of the remainder in Table 1. Holding other entries fixed, spending of about USD 1.554 billion would eliminate the USD 46 million remainder and still round to the reported USD 1.6 billion.
+
+The balance of payments separately reports USD 153.30 million of interest on reserve assets as primary income in 2025 (National Bank of Georgia 2026b, detailed presentation, rows 377–379). This portfolio total does not identify earnings on that year’s purchases.
+
+For monetary gold, the balance of payments reports zero net transactions in each quarter of 2025 (National Bank of Georgia 2026b, detailed presentation, row 838). I therefore subtract the rise in the statistical gold stock, USD 403.583 million, from the USD 502.957 million stock–flow residual. The accounts do not identify how much of the remaining USD 99.374 million reflects exchange-rate movements. Using the audited increase instead would raise the remainder by USD 0.402 million because the two sources value the opening stock differently (National Bank of Georgia 2026a, financial statements, note 8, and 2026d, table OIR).
+
+In 2026Q2, net acquisitions of monetary gold totaled USD 100.00 million while the value of the NBG’s gold holdings fell by USD 43.52 million (National Bank of Georgia 2026b, detailed presentation, row 838, and 2026d, table OIR, rows 370 and 373). Gold thus accounted for USD 143.52 million of the USD 163.01 million by which reserve transactions exceeded reserve growth.
+
+#### A.3 Reconstruction of the IMF reserve-adequacy denominators
+
+The two reconstructions in Table A2 differ only in the definition of broad money. Let $X$ denote exports of goods and services during 2025, $B$ broad money, $L$ portfolio and other investment liabilities, and $D$ principal due within one year on those liabilities. I measure stocks at December 31, 2025, and express all amounts in millions of US dollars. I apply the IMF’s weights for floating exchange rates (International Monetary Fund 2016, para. 19) to obtain the denominator
+
+$$
+\text{(A3)}\qquad
+A(B)=0.05X+0.05B+0.30D+0.15(L-D).
+$$
+
+Subtracting $D$ from $L$ prevents the same principal from receiving both weights. At fixed $L$, moving USD 100 million of principal inside the one-year horizon raises the denominator by USD 15 million.
+
+I use scheduled principal payments to approximate short-term debt by remaining maturity. For 2025Q4, the supplementary maturity series records zero for Georgia, while the sector schedules sum to USD 7,811.56 million, matching the published total due within a year (World Bank and International Monetary Fund 2026, table 4 and supplementary series). Excluding USD 375.15 million of intercompany lending classified as direct investment leaves USD 7,436.41 million in $D$. Portfolio liabilities were USD 2,968.74 million and other investment liabilities USD 21,675.29 million (National Bank of Georgia 2026i, table IIP-6, rows 211 and 254). The 15 percent weight therefore applies to USD 17,207.62 million.
+
+**Table A2. Contributions to Georgia’s reserve-adequacy denominator at end-2025**
+
+| Component | Amount (USD million) | Weight (%) | With M2 (USD million) | With M3 (USD million) |
+|---|---:|---:|---:|---:|
+| Annual exports | 18,204.47 | 5 | 910.22 | 910.22 |
+| Lari broad money (M2) | 12,950.17 | 5 | 647.51 | — |
+| Broad money including foreign-currency deposits (M3) | 21,401.89 | 5 | — | 1,070.09 |
+| Principal due within one year | 7,436.41 | 30 | 2,230.92 | 2,230.92 |
+| Remaining liabilities | 17,207.62 | 15 | 2,581.14 | 2,581.14 |
+| **Denominator** | | | **6,369.80** | **6,792.38** |
+
+*Notes.* A dash marks the excluded monetary aggregate. I convert M2 (GEL 34,902.00 million) and M3 (GEL 57,680.22 million) at the closing rate of 2.6951 lari per dollar. Totals and differences use unrounded inputs.
+
+*Sources.* Exports come from National Bank of Georgia (2026b, table BOP-6, row 8), monetary aggregates from its monetary statistics (2026h, table M2.1, row 366), and the exchange rate from its daily series (2025b, table ExRD). I combine the NBG’s international investment position (2026i, table IIP-6) with the debt schedule from the World Bank and International Monetary Fund (2026, table 4).[^ara-schedule]
+
+[^ara-schedule]: The [sector schedules](../reports/r2_2026_11_11/one_year_principal.csv) and [weighted components](../reports/r2_2026_11_11/ara_components.csv) give the inputs to Table A2.
+
+Dividing gross reserves of USD 6,159.28 million (National Bank of Georgia 2026d, table OIR) by $A(B)$ gives coverage of 96.70 percent with M2 and 90.68 percent with M3. Including foreign-currency deposits raises the denominator by USD 422.59 million and lowers coverage by 6.02 percentage points.
+
+The April 2026 IMF DataMapper figure of 94.85 percent lies between the two reconstructions (International Monetary Fund 2026a). The IMF staff report gives 100 percent (International Monetary Fund 2026b, table 1), and the NBG reports 104.8 percent (National Bank of Georgia 2026a, p. 47). Holding gross reserves fixed, the latter two ratios imply denominators about USD 211 million and USD 493 million below the M2 denominator, respectively. The choice between M2 and M3 alone cannot account for either figure.
+
+The treatment of banks’ own liquidity can move coverage across 100 percent. At end-2025, banks held USD 2,499.01 million in short-term external assets comprising currency, deposits, and debt securities, against USD 3,875.57 million in short-term external deposit liabilities (National Bank of Georgia 2026i, table IIP-6, rows 48, 80, and 261). In a sensitivity test, I deduct the amount banks can use to meet these liabilities from the exposure weighted at 30 percent and leave the other components unchanged. At the same level of gross reserves, M3 coverage would rise to 95.98 percent if banks could use half those assets and to 101.93 percent if they could use all of them.[^ara-banks]
+
+[^ara-banks]: The [published ratios](../reports/r2_2026_11_11/ara_vintage_concordance.csv) do not establish whether either institution applied the adjustment in this [sensitivity calculation](../reports/r2_2026_11_11/bank_buffer_sensitivity.csv).
+
+#### A.4 Checks on the published reserve optimization equations
+
+At a 10 percent probability of a sudden stop, Cangul and Abel (2026, paras. 3 and 13) report optimal reserves of about 130 percent of ARA in the baseline model and 145–150 percent in the extended model. I normalize output to one and express rates as fractions.
+
+*Baseline.* I measure reserves $x$, private external debt $b$, and the crisis loss before reserve use $g$ as shares of GDP. Let $\pi$ denote the crisis probability, $\tau$ the term premium on debt issued to finance reserves, and $\sigma$ the coefficient of relative risk aversion. Using the price factor in footnote 2, I interpret the baseline reserve ratio $x_0$ in Cangul and Abel (2026, para. 3) as
+
+$$
+\text{(A4)}\qquad
+x_0=b+g-1+\left[1+\frac{\tau}{\pi(1-\tau-\pi)}\right]^{-1/\sigma}.
+$$
+
+The baseline reserve ratio rises one for one with private external debt. The principal schedule in Table A2 cannot substitute for $b$ because it includes public debt and covers only the next twelve months. Reproducing the baseline requires the authors’ joint calibration of $b$, $g$, $\tau$, and $\sigma$ and the ARA denominator used to convert $x_0$ into coverage.
+
+*Borrowing costs.* Write the sovereign spread as $s(x)=s_0-k\ln(1+x)$, where $s_0$ is the spread at zero reserves. Consistent with the authors’ numerical example, I express the coefficient of 5.75 percentage points as $k=0.0575$ (Cangul and Abel 2026, Annex I, pp. 10–11 and n. 1). An increase in reserves from 10 to 20 percent of GDP then lowers the model spread by $575\ln(1.20/1.10)\simeq 50.03$ basis points. The bond calculation in Section 5.5 uses this slope.
+
+In the borrowing cost model (Cangul and Abel 2026, Annex I, p. 10), the crisis loss is fixed. Consumption is $c_N=1-xs(x)$ in normal times and $c_C=1-g+x$ in a crisis. With positive consumption in both states and marginal utility $u'(c)=c^{-\sigma}$, differentiating expected utility $(1-\pi)u(c_N)+\pi u(c_C)$ gives the interior condition
+
+$$
+\text{(A5)}\qquad
+\frac{\pi}{1-\pi}\left(\frac{c_N}{c_C}\right)^\sigma
+=s(x)-\frac{kx}{1+x}.
+$$
+
+The last term captures the reduction in the cost of financing existing reserves. If reserves are unbounded and the spread has no floor, $s(x)$ eventually becomes negative and consumption grows without bound in both states. The objective then has no finite maximizer. The bounds used in the numerical exercise are unknown.
+
+*The numerical condition.* Cangul and Abel (2026, Annex I, p. 11) use $m/x$ in place of the marginal utility ratio in (A5), where $m$ is a fixed consumption loss relative to GDP. They also introduce a constant $\rho$ in marginal cost. For $x>0$, the cost intercept required to solve that equation is
+
+$$
+\text{(A6)}\qquad
+\rho+s_0=H(x)\equiv\frac{\pi m}{(1-\pi)x}
++k\left[\ln(1+x)+\frac{x}{1+x}\right].
+$$
+
+The substitution changes the marginal benefit of reserves. As $x$ approaches zero, $m/x$ diverges for $m>0$, while the marginal utility ratio stays finite for $g<1$. For illustration, I hold the consumption loss at 10 percent of GDP ($m=0.10$) and set $\pi=0.10$. The minimum of $H$ is 635.52 basis points at reserves of 39.66 percent of GDP.[^ara-minimum] Equation (A6) has no positive solution below this cost intercept, one at the threshold, and two above it. Solving (A6) alone cannot establish a welfare maximum.
+
+[^ara-minimum]: For $x>0$, $x^2H'(x)=kx^2(2+x)/(1+x)^2-\pi m/(1-\pi)$ increases strictly from a negative value to infinity. Hence $H$ has a unique minimum. Equation (A6) gives $H(x)\to\infty$ both as $x\downarrow 0$ and as $x\to\infty$.
+
+*Dollarization.* Cangul and Abel (2026, Annex I, p. 12) specify the private dollarization share $d(x)$ and the crisis loss relative to GDP $\ell(x)$ as
+
+$$
+\text{(A7)}\qquad
+d(x)=0.60-0.10\ln(1+x),\qquad
+\ell(x)=0.10[1+0.50d(x)].
+$$
+
+In this model, higher reserves reduce the crisis loss through lower dollarization. Dividing the end-2025 reserves in Appendix A.3 by nominal GDP of USD 38.1 billion (International Monetary Fund 2026b, table 1) gives $x=0.1617$ after rounding. Using the unrounded ratio, I obtain implied private dollarization of 58.50 percent and a crisis loss of 12.93 percent of GDP.
+
+Since $\ell'(x)=-0.005/(1+x)$, the marginal reduction in expected losses would offset a normal-state carrying rate of $-\pi\ell'(x)/(1-\pi)$ over the same horizon. At $\pi=0.10$ this benefit alone amounts to 4.78 basis points. The combined condition adds this positive term to marginal cost, although the authors describe a cost reduction (Cangul and Abel 2026, Annex I, p. 12). I cannot determine which sign the authors used in their calculations.
+
+*Combined optimum.* The authors compare reserve drawdowns with and without intervention in 10,000 simulations over twenty years (Cangul and Abel 2026, paras. 10–13). Shocks that prompt intervention may also trigger crisis withdrawals. Reproducing the combined range requires the implemented objective and bounds, the simulated drawdowns, and the treatment of overlapping shocks. I could not independently reproduce the baseline or the extended optimum.
+
+### Appendix B. Exchange-rate and monetary transmission
+
+#### B.1 Auction selection and matching
+
+From March 2009 through October 2024, the NBG bought dollars at 159 auctions and sold them at 187. Only four purchase auctions took place after 2019, all in 2022 (National Bank of Georgia 2024b, table FXA). I exclude all dates with a listed cash auction from the comparison group. The NBG may still have traded outside auctions on comparison dates.
+
+Let $E_t$ denote the official rate in lari per dollar valid on calendar day $t$, including rates carried forward over nontrading days. For each purchase date $t$ and horizon $h$ in calendar days, I consider comparison dates $c$ on the same weekday in the same year, 14–91 days earlier, with $c+h<t$. For each date $s$, I calculate $100\ln(E_s/E_{s-j})$ for $j=7,28$. I choose the comparison date that minimizes the Euclidean distance between these two returns at $t$ and their counterparts at $c$. I break ties in favor of the more recent date and allow reuse. The return gap for each pair, in log percentage points, is
+
+$$
+\text{(B1)}\qquad
+g_h(t,c)=100\ln\!\left(\frac{E_{t+h}}{E_t}\right)
+-100\ln\!\left(\frac{E_{c+h}}{E_c}\right).
+$$
+
+A positive gap means the lari depreciated more or appreciated less after the purchase. Over seven days, the lari price of a dollar fell by an average of 0.029 log percentage points after purchases and 0.189 after comparison dates, giving a gap of 0.160 (Table B1).
+
+**Table B1. Matched exchange-rate changes following NBG purchase auctions, 2009–24**
+
+| Horizon (days) | Pairs | Mean distance (log pp) | Mean gap (log pp) | Median gap (log pp) | Pairs without another auction | Mean gap in subset (log pp) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 155 | 0.876 | −0.010 | 0.041 | 131 | 0.002 |
+| 7 | 155 | 0.876 | 0.160 | 0.089 | 26 | −0.128 |
+| 28 | 150 | 1.114 | 0.754 | 0.340 | 8 | 2.937 |
+| 84 | 121 | 2.384 | 3.432 | 2.424 | 0 | — |
+
+*Notes.* Each pair receives equal weight. The last two columns exclude pairs with a purchase or sale auction in $(t,t+h]$ or $(c,c+h]$. A dash indicates an empty sample. Log pp denotes log percentage points.
+
+*Sources.* I match dated auction results (National Bank of Georgia 2024b, table FXA) to daily official rates (2025b, table ExRD).[^auction-matches]
+
+[^auction-matches]: The [pair records](../reports/r3_fx_response/auction_pairs.csv) include unmatched purchases. The 155 seven-day pairs use 136 distinct comparison dates. The [summary statistics](../reports/r3_fx_response/auction_comparison.csv) also report results separately for 2009–19 and 2020–24.
+
+Excluding later auctions reverses the sign of the seven-day gap and more than doubles the difference in prior appreciation. Across all 155 pairs, the lari appreciated 0.314 log percentage points more in the week before purchases than in the corresponding comparison weeks. The difference widens to 0.802 points among the 26 retained pairs. The exclusion conditions on subsequent policy decisions that may themselves respond to exchange-rate pressure.
+
+Under the NBG’s published convention, the official rate takes effect the day after calculation (National Bank of Georgia n.d.). An auction on the final day thus occurs after the NBG has set that day’s rate. If I exclude pairs only for auctions on days 1–6 of either week, 39 pairs remain and the mean gap is −0.024 log percentage points.
+
+In 68 of the original 155 pairs, the comparison return overlaps the 28-day history used to select the match. I repeat the matching with the comparison week ending by the start of that history ($c+7\leq t-28$). With no restriction on later auctions, the mean gap falls to 0.078 log percentage points across 150 pairs.[^auction-timing]
+
+[^auction-timing]: I added the two [timing checks](../reports/r3_fx_response/audit_diagnostics.json) after estimation. The [original design](../research/R3_FX_RESPONSE_DESIGN.md) also compares returns from day −28 to day −7. Each such return is the difference between the two matching variables, so this comparison supplies no independent test of parallel trends.
+
+At 84 days, only a comparison date exactly 91 days before the purchase can qualify. Every pair includes another auction. The larger mean gap at this horizon therefore cannot establish how long a purchase effect lasts. The comparison leaves private order flow unobserved and gives each purchase the same weight regardless of size. It cannot identify the exchange-rate response per dollar purchased outside auctions in 2025–26.
+
+#### B.2 Monthly exchange-rate regressions
+
+I combine the NBG’s auction and nonauction trades from November 2015 through December 2024, excluding options and swaps. Let $q_t$ denote net purchases in month $t$ in units of USD 100 million. I enter net buying $q_t^+=\max(q_t,0)$ and net selling $q_t^-=\max(-q_t,0)$ separately. A month with equal purchases and sales enters with both variables equal to zero.[^monthly-timing]
+
+[^monthly-timing]: Three auctions appear in the banks’ monthly totals one month after their auction dates (National Bank of Georgia 2024b, table FXA, rows 272, 328, and 335, and 2026e, table FEX). In a supplementary check, assigning these trades to their auction months changes the contemporaneous purchase coefficient in the full sample from −0.59 to −0.68 (standard error 0.52). The [monthly reconciliation](../reports/r3_fx_response/auction_reconciliation.csv) identifies the offsets. Individual settlement dates remain unverified.
+
+Let $e_t$ equal 100 times the log of the official GEL-per-dollar rate valid on the last calendar day of month $t$. For each horizon $h\geq 0$ in Table B2, I estimate by ordinary least squares
+
+$$
+\text{(B2)}\qquad
+e_{t+h}-e_{t-1}
+=\alpha_h+\beta_h q_t^+ + \gamma_h q_t^- + \delta_h q_{t-1}
++\phi_h \Delta e_{t-1}+u_{t,h}.
+$$
+
+The slopes $\beta_h$ and $\gamma_h$ relate net buying and net selling, respectively, to cumulative depreciation over $h+1$ months. At $h=12$, the change includes the purchase month and the following twelve months. Each regression includes an intercept $\alpha_h$ and controls for the previous month’s signed flow and return, $\Delta e_{t-1}=e_{t-1}-e_{t-2}$. To check whether purchases followed appreciation, I use that return as the outcome in a separate regression and drop it from the controls.
+
+**Table B2. Cumulative changes in GEL per dollar associated with net purchases, 2016–24 (log percentage points per USD 100 million)**
+
+| Horizon (months) | Jan. 2016 | $N$ | Jan. 2020 | $N$ | Feb. 2020 with global controls | $N$ |
+|---|---:|---:|---:|---:|---:|---:|
+| Prior month | −0.87 (0.50) | 108 | −0.28 (0.46) | 60 | −0.24 (0.49) | 59 |
+| 0 | −0.59 (0.52) | 108 | −0.37 (0.54) | 60 | −0.07 (0.60) | 59 |
+| 1 | −0.05 (0.69) | 107 | 0.02 (0.72) | 59 | 0.17 (0.64) | 58 |
+| 3 | −0.74 (1.08) | 105 | 0.37 (0.98) | 57 | 0.67 (0.76) | 56 |
+| 6 | −0.87 (1.11) | 102 | 0.98 (1.17) | 54 | 0.76 (1.03) | 53 |
+| 12 | −1.43 (2.05) | 96 | 1.97 (2.49) | 48 | 1.98 (1.67) | 47 |
+| 18 | −2.16 (3.05) | 90 | 4.09 (3.07) | 42 | 4.26 (1.93) | 41 |
+
+*Notes.* Dates indicate the first month $t$ in each sample. $N$ counts months $t$ for which the return ends by December 2024. Positive coefficients indicate greater depreciation or less appreciation. The last specification adds 100 times the log change in the monthly mean of the nominal broad dollar index and the monthly mean closing value of the Cboe Volatility Index (VIX), both for month $t$. Standard errors in parentheses allow for heteroskedasticity and serial correlation. I use Bartlett weights through lag $h+1$ (one lag for the prior month) and multiply the covariance matrix by $N/(N-k)$ for $k$ fitted coefficients.
+
+*Sources.* National Bank of Georgia (2025b, table ExRD, and 2026e, table FEX), Board of Governors of the Federal Reserve System (2026, H.10), and Cboe Global Markets (2026). The [regression results](../reports/r3_fx_response/monthly_projections.csv) include both slopes and counts of net buying and selling months.
+
+The negative coefficient for the prior month is consistent with purchases following appreciation, although the estimate is imprecise. In the full sample, the contemporaneous slope is −0.59 for net buying and 0.93 for net selling (standard error 0.70). Both signs could arise if the NBG bought dollars when private inflows strengthened the lari and sold dollars when outflows weakened it, provided the bank offset only part of the pressure.
+
+To assess sensitivity to unobserved flows at $h=0$, I follow Cinelli and Hazlett (2020, sec. 4.3.1) and consider a single omitted factor with equal partial $R^2$ values for net buying and the exchange-rate change. In the full sample, a factor that raises purchases and strengthens the lari could account for the entire negative coefficient if it explained 9.7 percent of the residual variation in each variable. The threshold falls to 1.5 percent in the specification with global controls. The data leave the actual contribution of private inflows unknown.[^monthly-selection]
+
+[^monthly-selection]: I residualize net buying on all other regressors and the exchange-rate change on all regressors, including net buying.
+
+At $h=18$, the coefficient with global controls is 4.26, compared with −2.16 in the full sample. Only 17 of the 41 months in the shorter sample recorded net buying. I omit each calendar year from 2020 through 2023 in turn, dropping observations by the year of $t$ and keeping the original return windows. The [four estimates](../reports/r3_fx_response/audit_diagnostics.json) range from 2.24 to 4.81. The returns overlap and include subsequent interventions. Neither the sign nor the persistence of the causal response follows from these estimates.
+
+#### B.3 Model validation and rejected specifications
+
+Models with opposite assumptions about the effect of purchases passed the same prediction test. The primary model failed a separate stability test. I set the [criteria](../research/R3_REOPEN_DESIGN_2026_11_16.md) after examining historical outcomes but before fitting this model.
+
+*Joint model.* Let $i_t$ denote the month-end policy rate in percent and $f_t$ net purchases as a percentage of annual dollar GDP, with the denominator fixed at its 2024 value from 2025 onward (World Bank 2026). Let $z_t$ contain a constant and the global controls in Appendix B.2. Using the scaled log exchange rate $e_t$ defined there, set $x_t=(z_t',i_{t-1},\Delta e_{t-1},f_{t-1})'$ and $w_t=(z_t',i_t,i_{t-1})'$. With innovations denoted by $u_t^i$, $u_t^e$, and $u_t^f$, the unrestricted system is
+
+$$
+\text{(B3)}\qquad
+\begin{aligned}
+i_t &= a'x_t+u_t^i,\\
+e_t &= \rho e_{t-1}+\sum_{j=0}^{3} b_j f_{t-j}+c'w_t+u_t^e,\\
+f_t &= d'x_t+\lambda i_t+\theta\Delta e_t+u_t^f.
+\end{aligned}
+$$
+
+The exchange rate and intervention are jointly determined. I treat the policy rate as predetermined relative to the exchange-rate innovation. For the primary specification, I adopt the estimates of Adler, Lisack, and Mano (2015, table A11, column 4). Expressing depreciation as positive gives $\rho=0.971$ and $(b_0,b_1,b_2,b_3)=(1.913,-0.119,0.026,-0.154)$. I estimate the remaining coefficients over April 2020–December 2024. The estimate $\hat\theta=-0.079$ relies on an assumed zero partial correlation between the exchange-rate and intervention innovations.[^joint-fit]
+
+[^joint-fit]: After estimating $a$ and $c$ by least squares, I partial out $x_t$ and $i_t$ from the exchange-rate residual, $f_t$, and $\Delta e_t$. Denoting the resulting residuals by tildes, $\hat\theta=\sum_t\tilde u_t^e\tilde f_t/\sum_t\tilde u_t^e\widetilde{\Delta e}_t$. I then regress $f_t-\hat\theta\Delta e_t$ on $x_t$ and $i_t$. [Coefficient estimates](../reports/r3_reopen_2026_11_16/coefficients.csv) · [Residual diagnostics](../reports/r3_reopen_2026_11_16/residual_diagnostics.csv)
+
+*Prediction and suspension.* For each month of 2023–24, I refit the system through the preceding month, use realized global conditions, and set innovations to zero. The primary specification’s root mean squared error (RMSE) was 1.836 log percentage points, against 1.782 for an unchanged rate. All seven specifications did worse than no change, yet all fell within the prespecified tolerance of 1.20 times the benchmark error (Table B3).
+
+For January 2025–September 2026, I recover innovations from observed outcomes, so reproducing the observed path provides no independent test. I treat positive monthly net purchases as the entire purchase leg. Under suspension I retain those innovations and allow sales and policy rates to adjust. Whenever the rule calls for a purchase, I set $f_t=0$ and recompute the exchange rate. The primary simulation yields March 2026 sales of USD 60.40 million against observed net sales of USD 16.20 million.
+
+**Table B3. Prediction errors and simulated exchange rates under the rejected model**
+
+| Specification | RMSE relative to no change | Simulated September 2026 rate (GEL per USD) |
+|---|---:|---:|
+| Column 4 (primary) | 1.0307 | 1.8503 |
+| Column 4, 2025 GDP | 1.0307 | 1.9164 |
+| Column 1 | 1.0283 | 1.9081 |
+| Column 7 | 1.0295 | 1.8494 |
+| Column 10 | 1.0329 | 1.8077 |
+| Zero direct effect | 1.0338 | 2.4807 |
+| Reversed direct effect | 1.0804 | 3.2710 |
+
+*Notes.* The RMSE ratio uses 24 one-month predictions. The alternative GDP scale applies only to the simulation. The last two rows set all four $b_j$ to zero or reverse their signs, retain $\rho$, and refit the other coefficients. Lagged intervention still enters the policy-rate rule. The simulated rates fall on both sides of the observed September rate of 2.6051 GEL per dollar.
+
+*Sources.* Column numbers refer to Adler, Lisack, and Mano (2015, table A11). The alternative denominator is USD 38.1 billion (International Monetary Fund 2026b, table 1). The [predictions](../reports/r3_reopen_2026_11_16/hindcasts.csv) and [simulations](../reports/r3_reopen_2026_11_16/candidate_paths.csv) use the series in Table B2, annual GDP (World Bank 2026), and NBG rates and transactions (National Bank of Georgia 2026c, 2026e, 2026j).
+
+*Stability and reserves.* I resample the 57 monthly observations by drawing overlapping six-month blocks with replacement, preserving each row’s original lags and holding the external coefficients fixed. I require the largest absolute eigenvalue of the unrestricted transition matrix to be below one and reserves excluding gold and special drawing rights to remain nonnegative throughout the simulation. The original fit satisfies both conditions (0.983 and a minimum of USD 639.80 million).[^reserve-test]
+
+[^reserve-test]: I adjust reported reserves (National Bank of Georgia 2026d, table OIR) by the cumulative difference in net purchases, suspension less observed, with the opening difference earning the monthly mean secured overnight financing rate (Federal Reserve Bank of New York 2026).
+
+For this experiment alone, I required at least 90 percent of the [199 refits](../reports/r3_reopen_2026_11_16/bootstrap.csv) to pass. Only 157 were stable, fewer than the 180 required. Eight of those violated the reserve constraint, leaving 149 (74.9 percent). Percentiles from those 149 would exclude the failed refits and ignore uncertainty about the external coefficients. I exclude all seven paths from Figure 1 and the welfare calculations.
+
+*Separate policy-rate test.* Using 56 meetings in 2018–24, I regress the announced rate change on a constant, the prior rate, actual and forecast inflation relative to the 3 percent target, and forecast real GDP growth (National Bank of Georgia 2018–24, 2026j).[^meeting-vintages] I fit the rule through 2022 (40 meetings) and update it after each decision. For the 16 decisions in 2023–24 the RMSE was 0.288 percentage points, against 0.306 for no change and 0.280 for repeating the last change.
+
+[^meeting-vintages]: I use the latest report dated one to four months before each meeting. I read annual inflation for the last completed quarter and the central projection four quarters ahead from the report’s chart. Growth refers to the report’s calendar year. [Test criteria](../research/R3_RATE_RULE_DESIGN.md) · [Meeting data](../reports/r3_rate_rule/meetings.csv) · [Prediction errors](../reports/r3_rate_rule/scores.csv) · [Coefficient estimates](../reports/r3_rate_rule/coefficients.csv)
+
+The implied coefficient on the lagged policy rate in levels was 1.036 through 2022, above the stability threshold of one. Omitting 2021 from the full sample changed the coefficient on forecast inflation from 0.037 to −0.007. I required stability and a positive inflation response across samples. The rule failed both criteria. Section 3.2 therefore uses a calibrated policy response.
+
+#### B.4 Calibration of intervention effects
+
+I hold the policy rate on its observed path to isolate the direct exchange-rate response assumed in Section 3.2. Let $E_t$ and $E_t^S$ denote the observed and simulated month-end rates in GEL per dollar, respectively, with suspension beginning in January 2025 ($t=1$). Let $P_t^{\min}$ denote minimum gross purchases from equation (A1) and $G$ nominal GDP in 2024, both in millions of US dollars. I assume that a purchase of 1 percent of $G$ depreciates the lari by $\beta$ log percentage points on impact. With a half-life of $H$ months, the response at lag $h$ is $w_h=\beta\,2^{-h/H}$. The two rates coincide in December 2024. For each subsequent month, the simulated gap in log percentage points is
+
+$$
+\text{(B4)}\qquad
+d_t=100\ln\!\left(\frac{E_t^S}{E_t}\right)
+=-\sum_{h=0}^{t-1}w_h\,\frac{100P_{t-h}^{\min}}{G}.
+$$
+
+Positive weights imply a stronger lari under suspension whenever the sum includes a purchase. In March 2026 the minimum purchase is zero and both policies retain the sale. The gap narrows solely because earlier effects decay. Purchases in May–August 2026 account for 39.34 percent of minimum purchases over the episode but 51.72 percent of the September 2026 log gap under the central calibration.
+
+**Table B4. Simulated September 2026 exchange rates under suspension with no policy-rate response**
+
+| Calibration | Impact (log pp) | Half-life (months) | Gap (log pp) | GEL per USD | Gain in USD per lari (%) |
+|---|---:|---:|---:|---:|---:|
+| Conservative | 0.47825 | 3 | −2.659 | 2.5367 | 2.69 |
+| Central | 0.9565 | 10 | −10.388 | 2.3481 | 10.95 |
+| Aggressive | 1.913 | 20 | −25.593 | 2.0169 | 29.17 |
+| Central, shorter half-life | 0.9565 | 3 | −5.318 | 2.4702 | 5.46 |
+| Central, 2025 GDP | 0.9565 | 10 | −9.322 | 2.3732 | 9.77 |
+| Published lag coefficients | 1.913 | — | −23.479 | 2.0600 | 26.46 |
+
+*Notes.* Impact measures depreciation in log percentage points (log pp) per purchase of 1 percent of annual GDP. The log gap is suspension less observed. The gain in dollars per lari is $100[\exp(-d_t/100)-1]$ relative to the observed rate of 2.6051. The last row uses the distributed lags in equation (B3). The dash indicates that no half-life is imposed. Figure 1 allows the policy rate to respond.
+
+*Sources.* I use NBG transactions and exchange rates (National Bank of Georgia 2026e, table FEX, and 2025b, 2026c, table ExRD). The denominator is USD 34.19 billion (World Bank 2026), except in the fifth row, which uses USD 38.1 billion (International Monetary Fund 2026b, table 1). [Monthly calculations](../reports/r3_fixed_rate/monthly.csv) · [Alternative paths](../reports/r3_fixed_rate/sensitivities.csv) · [September results](../reports/r3_fixed_rate/endpoints.csv)
+
+The aggressive calibration in Table B4 transfers the impact and half-life reported by Adler, Lisack, and Mano (2015, p. 5 and table A11, column 4). Their intervention proxy is the change in central bank net foreign assets divided by trend dollar GDP. For Georgia I scale monthly transactions by a fixed annual denominator. I assume smaller impacts and shorter half-lives in the first two rows. The Georgian regressions in Appendix B.2 do not identify either adjustment.
+
+At the same initial impact, the geometric approximation implies slower decay over the first three months. Three months after a purchase of 1 percent of GDP, the aggressive response is 1.724 log percentage points, compared with 1.510 using the published lags.[^direct-lags] The corresponding September gains in Table B4 are 29.17 and 26.46 percent. This comparison uses only the exchange-rate coefficients from (B3). Sales and interest rates remain common to both paths.
+
+[^direct-lags]: Using the rounded coefficients in (B3), I set $w_0=b_0$ and $w_h=\rho w_{h-1}+b_h$ for $h\geq1$, with $b_h=0$ after month three. Counting the purchase month as lag zero, the [resulting weights](../reports/r3_reopen_2026_11_16/external_kernels.csv) first fall below half the initial response at lag 19. The aggressive calibration uses the authors’ reported 20 months.
+
+The largest [monthly net purchase](../data/derived/r3_fx_response/monthly.csv) relative to annual GDP in 2020–24 was 1.05 percent in April 2023. Seven episode months exceeded that share on the 2024 denominator, reaching 1.85 percent in May 2026. The cross-country proxy reached 3.77 percent (Adler, Lisack, and Mano 2015, table 1). That maximum cannot establish whether the marginal effect of a purchase remains constant after several months of large purchases in Georgia.
+
+#### B.5 Inflation and monetary policy feedback
+
+When appreciation lowers forecast inflation, the prospect of monetary easing offsets part of the appreciation. Let $\tilde d_t$ denote the gap in log GEL per dollar when policy responds, in log percentage points. Let $r_t$ and $\pi_t$ denote the gaps in the annual policy rate and twelve-month headline inflation, in percentage points. Gaps are zero through December 2024. I subtract the observed path from the simulated path under suspension. For future months I compare the two conditional forecasts.
+
+I use one-year interest parity to translate expected rate differences into an adjustment to the direct effect $d_t$ in (B4). Holding the foreign rate, terminal currency value and additional risk premium common gives
+
+$$
+\text{(B5)}\qquad
+\tilde d_t=d_t-\frac{1}{12}\sum_{j=0}^{11}\mathbb E_t r_{t+j}.
+$$
+
+A rate gap of −1 percentage point for six months and zero thereafter raises the quote by 0.5 log percentage points relative to (B4). Market expectations $\mathbb E_t$ incorporate purchases through month-end.
+
+For any monthly series $z$, let $A_W(z)_t=W^{-2}\sum_{a=1}^{W}\sum_{b=0}^{W-1}z_{t-a-b}$. These triangular weights imply a mean lag of $W$ months. I assume mean lags of 21 months for exchange-rate pass-through and 18 months for the effect of interest rates through domestic demand. With coefficients $\kappa$ and $\eta$, respectively, the inflation gap is
+
+$$
+\text{(B6)}\qquad
+\pi_t=\kappa\left[A_{21}(\tilde d)_t-A_{21}(\tilde d)_{t-12}\right]-\eta A_{18}(r)_t.
+$$
+
+Even a permanent appreciation ceases to affect annual inflation once both price levels in the twelve-month comparison fully reflect it.
+
+I adapt the NBG’s forecast rule (National Bank of Georgia 2021, pp. 18–19), holding the inflation target, neutral rate, output gap and discretionary shocks common. Let $\phi$ denote the assumed long-run response to forecast inflation. At a meeting $m$ months after the previous decision, the rule places weight $a_m=0.75^{m/3}$ on the previous rate gap, so that
+
+$$
+\text{(B7)}\qquad
+r_t=a_m r_{t-1}+(1-a_m)\phi\,\mathbb E_{t-1}\pi_{t+12}.
+$$
+
+I assume the committee observes purchases through the preceding month. Between meetings $r_t=r_{t-1}$. I solve (B5)–(B7) jointly as each month’s purchases become known, allowing past effects to decay and setting future purchase surprises to zero.[^feedback-calendar]
+
+[^feedback-calendar]: I use the 14 meeting dates in the episode (National Bank of Georgia 2026j). After September 2026 I assume meetings in February, March, May, June, July, September, October and December. Extending each projection from 180 to 300 months changes no reported digit.
+
+Abel (2024, para. 10 and figure 11) estimates that a tightening of 100 basis points lowers Georgian inflation by about 0.8 percentage points at its peak around the eighth quarter. He attributes roughly half the decline to the exchange rate. I impose the same initial tightening in January 2025 and multiply the rate gap by $a_m$ at each subsequent meeting. Setting $\eta=0.97396$ then yields a decline of 0.4 percentage points through domestic demand alone at month 24. When I instead allow later decisions to respond to inflation, the total decline in the central simulation peaks at 0.294 percentage points in month 21, well below Abel’s estimate.
+
+Abel, Huang, Kolasa, and Linde (2025, para. 19, n. 2 and figure 13) estimate pass-through from a depreciation driven by risk sentiment. The NBG reports weaker pass-through from appreciation (National Bank of Georgia 2021, para. 117). Neither source identifies pass-through under suspension. I scale an isolated January 2025 shock to raise dollars per lari by 10 percent on impact, including the policy response. The direct effect decays at the half-life in Table B4. I choose $\kappa$ to match each assumed two-year inflation response in Table B5 and retain it when holding rates fixed.
+
+**Table B5. Calibration and simulated September 2026 outcomes under suspension**
+
+| Quantity | Conservative | Central | Aggressive |
+|---|---:|---:|---:|
+| Assumed inflation decline at month 24 (pp) | 0.00 | 0.25 | 0.50 |
+| Calibrated exchange-rate coefficient $\kappa$ | 0.00000 | 0.15528 | 0.26371 |
+| Assumed policy response $\phi$ | 1.1 | 1.5 | 2.0 |
+| Annual inflation (%) | 5.57 | 5.40 | 4.98 |
+| Policy rate (%) | 8.25 | 7.98 | 6.88 |
+| Effect of expected rates $\tilde d_t-d_t$ (log pp) | 0.000 | 0.328 | 1.715 |
+| Month-end GEL per dollar | 2.5367 | 2.3558 | 2.0517 |
+
+*Notes.* The last four rows simulate suspension of minimum purchases with sales unchanged and lari liquidity supplied at the simulated rate. The observed policy rate was 8.25 percent and the quote was 2.6051. Compounding twelve monthly price relatives gives annual inflation of 5.57 percent.
+
+*Sources.* National Bank of Georgia (2026c, table ExRD, 2026e, table FEX, and 2026j) and National Statistics Office of Georgia (2026, Georgia worksheet, row 5). [Calibration](../reports/r3_policy_feedback/calibration.csv) · [Monthly forecasts and outcomes](../reports/r3_policy_feedback/monthly.csv) · [Impulse responses](../reports/r3_policy_feedback/impulses.csv)
+
+At the September 9, 2026 meeting, the central forecast of inflation twelve months ahead is 0.358 percentage points below baseline. With $m=2$ since the July decision, (B7) gives a rate gap of −0.275 percentage points. By month-end, expected easing raises the simulated quote from 2.3481 to 2.3558. The simulated September inflation gap of −0.166 percentage points combines a contribution of −0.190 from appreciation and +0.024 from domestic demand. Appendix D.3 derives the corresponding price-level difference.
+
+#### B.6 Sensitivity and reversal conditions
+
+Under the central assumptions about persistence and monetary transmission, the sign of the September gain follows from the assumed sign of the purchase effect. Equations (B4)–(B7) are linear in the gaps. Multiplying the central impact $\beta$ by $c$ therefore scales the log exchange-rate gap, inflation gap and policy-rate gap by $c$ in every month.
+
+Let $T$ denote September 2026 and $D=-\tilde d_T=10.0601$ the central appreciation in log percentage points. To isolate the reversal threshold, I add a depreciation of $u$ log percentage points to the simulated quote at the September close, holding the policy path for each $c$ fixed. The percentage gain in dollars per lari relative to the observed quote is
+
+$$
+\text{(B8)}\qquad
+g_T(c,u)=100\left[\exp\!\left(\frac{cD-u}{100}\right)-1\right].
+$$
+
+The gain vanishes at $u=cD$ and becomes negative above that threshold. With $u=0$, halving and doubling the impact alone give gains of 5.16 and 22.29 percent, respectively. Reversing the sign ($c=-1$) reverses the log gap exactly. Converting back to percentages turns the central gain of 10.58 percent into a loss of 9.57 percent. An anticipated change in the currency premium could also affect earlier exchange rates and policy decisions. Its size remains unidentified.
+
+*Diminishing marginal effects.* I also allow the marginal effect of purchases to fall as net buying accumulates. Let $N_t^j$ denote net purchases on the observed path ($j=O$) or under suspension ($j=S$). I measure purchases and nominal GDP $G_t$ in millions of dollars, using each year’s GDP through 2024 and 2024 GDP thereafter. Starting from zero in December 2019, I accumulate net purchases as $s_t^j=2^{-1/10}s_{t-1}^j+100N_t^j/G_t$. The two paths coincide through December 2024.
+
+The largest absolute value of $s_t^O$ in 2020–24 was $K=4.66$ percent of GDP, attained during net selling in January 2021. I impose the same threshold on purchases and sales. The direct gap becomes
+
+$$
+\text{(B9)}\qquad
+d_t=\beta\left[f(s_t^S)-f(s_t^O)\right],\qquad
+f(s)=
+\begin{cases}
+s & |s|\le K,\\
+\operatorname{sgn}(s)K[1+\ln(|s|/K)] & |s|>K.
+\end{cases}
+$$
+
+Beyond $K$ the marginal effect falls to $K/|s|$ of its initial value. The weighted sum of observed net purchases first exceeds $K$ in December 2025. By September 2026, $s_T^O=10.81$, so the marginal effect is 43 percent of its initial value under (B9). Historical transactions determine $K$. I assume the rate at which the marginal effect declines beyond it.
+
+Table B6 varies the direct effect of purchases in the first four alternatives. The remaining ten retain the central direct effect and vary price adjustment or monetary transmission. Across these ten alternatives the September gain ranges from 10.37 to 10.95 percent.
+
+**Table B6. Sensitivity of the simulated lari, inflation and policy rate under suspension**
+
+| Change from central calibration | GEL per USD | September gain (%) | Mean gain (%) | Inflation gap (pp) | Policy-rate gap (pp) |
+|---|---:|---:|---:|---:|---:|
+| Central calibration | 2.3558 | 10.58 | 4.70 | −0.166 | −0.275 |
+| Zero purchase effect | 2.6051 | 0.00 | 0.00 | 0.000 | 0.000 |
+| Reversed purchase effect | 2.8808 | −9.57 | −4.40 | 0.166 | 0.275 |
+| Three-month half-life | 2.4734 | 5.32 | 2.77 | −0.110 | −0.135 |
+| Diminishing marginal effect | 2.4058 | 8.29 | 4.27 | −0.161 | −0.260 |
+| No pass-through to prices | 2.3481 | 10.95 | 4.85 | 0.000 | 0.000 |
+| Omit the parity term in (B5) | 2.3481 | 10.95 | 4.85 | −0.171 | −0.284 |
+| Six-month parity horizon | 2.3518 | 10.77 | 4.79 | −0.169 | −0.280 |
+| Twenty-four-month parity horizon | 2.3577 | 10.49 | 4.64 | −0.163 | −0.273 |
+| Faster pass-through, unchanged $\kappa$ | 2.3561 | 10.57 | 4.67 | −0.321 | −0.385 |
+| Faster pass-through, recalibrated $\kappa$ | 2.3602 | 10.37 | 4.58 | −0.482 | −0.580 |
+| No domestic demand effect ($\eta=0$) | 2.3595 | 10.41 | 4.65 | −0.188 | −0.363 |
+| Double the coefficient $\eta$ | 2.3537 | 10.68 | 4.74 | −0.150 | −0.220 |
+| Policy response $\phi=1.1$ | 2.3543 | 10.65 | 4.73 | −0.173 | −0.218 |
+| Policy response $\phi=2.0$ | 2.3572 | 10.52 | 4.67 | −0.159 | −0.335 |
+
+*Notes.* All columns refer to September 2026 except the mean gain, which weights the 21 month-ends equally. Gains are relative to observed dollars per lari at each date. The last two columns give suspension less observed, in percentage points. Each row removes minimum purchases, retains sales and sets $u=0$. Expectations and liquidity provision follow Appendix B.5. The parity horizon changes the number of expected rates in (B5), keeping the divisor at twelve. Faster pass-through reduces the mean exchange-rate lag in (B6) from 21 to 15 months. Recalibrating $\kappa$ from 0.15528 to 0.23808 preserves the two-year inflation response in Table B5.
+
+*Sources.* National Bank of Georgia (2025b and 2026c, table ExRD, 2026e, table FEX, and 2026j) and World Bank (2026, series NY.GDP.MKTP.CD). [Net purchases and GDP](../reports/r3_reopen_2026_11_16/model_panel.csv) · [Central results](../reports/r3_policy_feedback/endpoints.csv) · [Alternative assumptions](../reports/r3_policy_feedback/sensitivities.csv) · [Reversal thresholds](../reports/r7_synthesis/fx_reversals.csv)
+
+Two distinct restrictions produce the same September quote of 2.3481. Without pass-through to prices, the inflation forecast and the policy rate remain unchanged. When I omit only the parity term in (B5), the committee sets the rate 0.284 percentage points below the observed rate, but expected easing no longer affects the quote.
+
+### Appendix C. Reserve liquidity and financing
+
+**Part I. Reserve liquidity**
+
+#### C.1 Payment obligations and liquidity requirements
+
+The public payment schedule aggregates foreign currency obligations across payers (National Bank of Georgia 2026f, sec. II.1). I assume the NBG meets its own commitments and covers any Treasury shortfall. A Treasury payment from an account abroad requires no draw on reserves. For a payment from a Treasury deposit at the NBG, I charge reserves once, at settlement. The account used for each payment is unknown.
+
+I measure all amounts in millions of US dollars. Let $u_m$ denote net payments from reserves in month $m$ after the opening date, with outflows positive. Outside financing offsets a payment only to the extent available in the required currency by the due date. In the stress tests, I add discretionary net sales and any eligible bank claims that those sales leave uncovered.
+
+Let $A$ denote the value of opening assets that can be converted into the required currencies in time for settlement. Write cumulative net payments as $C_k=\sum_{m=1}^{k}u_m$, with $C_0=0$. With a zero operating floor, the minimum opening balance $L_H$ and shortfall $S_H$ over $H$ months are
+
+$$
+\text{(C1)}\qquad
+L_H=\max_{0\leq k\leq H} C_k,\qquad
+S_H=\max\{0,L_H-A\},\qquad H\in\{1,3,12\}.
+$$
+
+A later receipt cannot cover an earlier payment. The first shortfall occurs in the earliest month with $C_k>A$. Netting within a maturity interval can conceal a larger need before the interval ends.
+
+At end-September 2026, currency, deposits and securities totaled USD 6,642.53 million. After deducting USD 0.023 million for the negative balance on other reserve assets, I obtain USD 6,642.51 million. I exclude gold, special drawing rights and the IMF reserve position. Minimum purchases and reinvested interest together account for USD 5,957.73 million under the assumptions in Section 2.3, leaving USD 684.78 million under suspension (Table C1).
+
+**Table C1. Scheduled public payments and simulated balances under suspension as of September 30, 2026 (USD million)**
+
+| Residual maturity | Principal | Interest | Net payment | Cumulative net payments | Balance under suspension |
+|---|---:|---:|---:|---:|---:|
+| Up to 1 month | 38.16 | 25.35 | 63.50 | 63.50 | 621.28 |
+| Over 1 to 3 months | 137.65 | 31.90 | 169.55 | 233.05 | 451.73 |
+| Over 3 to 12 months | 428.61 | 211.73 | 640.33 | 873.38 | −188.60 |
+
+*Notes.* I reverse the sign of reported outflows and assign each interval’s net payment to its last month. Principal and interest are components of the payment. The last column gives $A-C_k$ with no outside financing, sales or bank support. A negative entry denotes a shortfall. Calculations use unrounded values.
+
+*Sources.* National Bank of Georgia (2026f, table RT, September 2026, sec. I.A, cells D23, D25 and D35, and sec. II.1, cells E54–G56). [Reported cells](../data/derived/episode_2026_11_09/reserve_liquidity_cells.csv) · [Cumulative schedules](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Simulated holdings](../reports/r7_synthesis/monthly_accounts.csv)
+
+With the import-scaled sales in Section 4.2, the first simulated shortfall under suspension is USD 148.69 million in February 2027. Moving public payments from months 1, 3 and 12 to months 1, 2 and 4 brings the first shortfall forward to January 2027 and raises it to USD 639.51 million. Cumulative net payments rise throughout the year under both calendars, so each requires the same [opening balance for twelve months](../reports/r7_synthesis/reserve_stresses.csv) of USD 3,316.61 million.
+
+#### C.2 Historical validation of payment schedules
+
+I test whether allowing for receipts in (C1) reduces the opening balance needed to repay IMF principal. I selected seven quarters before calculating the errors, including 2018Q3 as a comparison quarter. I use the IMF’s expectations-based schedule for Georgia as of each preceding quarter-end because the obligations-based series returned no observations. Each schedule extends beyond twelve months. The dates when the IMF first published these versions are unknown, so the comparison is retrospective.[^historical-sample]
+
+[^historical-sample]: The [selection criteria](../research/HISTORICAL_BUFFER_VALIDATION.md) exclude the 2008, 2009 and 2020 episodes used to develop the payment tests. The [schedule coverage](../reports/buffer_validation/schedule_coverage.csv) distinguishes periods with no principal due from missing schedules.
+
+I apply (C1) on transaction dates in special drawing rights (SDR), assuming zero initial cash outside reserves. At each quarter-end I count only receipts already approved for Georgia, usable for repayment and documented to arrive on a specified date. None met all three conditions. The rule therefore required the same opening balance as holding gross scheduled principal in every quarter (Table C2).
+
+**Table C2. Three-month IMF principal payments and conditional liquidity requirements (SDR million)**
+
+| Quarter | Scheduled principal | Principal repaid | IMF drawings | Peak need with drawings |
+|---|---:|---:|---:|---:|
+| 2010Q1 | 4.0500 | 4.0500 | 144.6 | 3.1500 |
+| 2012Q1 | 25.2625 | 25.2625 | 0.0 | 25.2625 |
+| 2013Q1 | 53.4125 | 53.4125 | 0.0 | 53.4125 |
+| 2014Q1 | 57.5250 | 57.5250 | 0.0 | 57.5250 |
+| 2018Q3 | 10.0000 | 10.0000 | 0.0 | 10.0000 |
+| 2021Q2 | 0.0000 | 0.0000 | 78.0 | 0.0000 |
+| 2022Q1 | 0.0000 | 0.0000 | 0.0 | 0.0000 |
+
+*Notes.* Principal excludes interest and charges. The final column gives the largest cumulative excess of repayments over drawings, floored at zero, assuming each drawing was fully usable upon receipt. With no access to drawings, the required balance equals principal repaid.
+
+*Sources.* International Monetary Fund (n.d., Georgia, projected payments and transactions with the Fund). [Dated payments and drawings](../reports/buffer_validation/imf_events.csv) · [Financing available at each opening](../reports/buffer_validation/origins.csv) · [Comparisons at all horizons](../reports/buffer_validation/imf_scores.csv)
+
+Only in 2010Q1 did the timing of receipts lower the three-month requirement. The IMF authorized immediate access to SDR 47.3 million in December 2009 without specifying a payment date (International Monetary Fund 2009, para. 2). Georgia repaid SDR 0.90 million on January 22 and SDR 2.25 million on January 25 before drawing the funds on January 28. A second drawing of SDR 97.3 million followed the final repayment of SDR 0.90 million on March 22 (International Monetary Fund n.d., 2010 transactions). If the January drawing was available for the March payment, the requirement peaked in January at SDR 3.15 million. Both rules placed the peak two months later and overstated it by SDR 0.90 million.[^historical-errors]
+
+[^historical-errors]: Scheduled and paid principal totals agree over one, three and twelve months at all seven openings. These horizons overlap. Omitting any one quarter leaves the two rules [tied on uncovered payments and excess balances](../reports/buffer_validation/leave_one_out.csv).
+
+A separate check uses Georgia’s dollar bond due April 12, 2021. The USD 500 million principal and final semiannual coupon at an annual rate of 6.875 percent imply a payment of USD 517.1875 million (Ministry of Finance of Georgia 2011, conditions 4–5). The Ministry reported USD 517.2 million in external securities debt service for 2021Q2 (Ministry of Finance of Georgia 2021, table 6). The amounts agree at the reported precision. The quarterly total identifies neither the settlement account nor the amount the NBG supplied.
+
+#### C.3 Asset accessibility and simultaneous claims
+
+The NBG’s reported gross reserves at September 30, 2026, were $R_1=8{,}166.92$ million US dollars. Holdings of currency, deposits and securities totaled $F=6{,}642.53$ million. The securities share was $s=0.7981$ (National Bank of Georgia 2026f, sec. I.A). The data do not trace individual purchases to assets. For each dollar by which gross reserves $R$ fall below $R_1$, I subtract $s$ dollars from securities and $1-s$ from currency and deposits. The lower bound under simulated suspension is $R_0=2{,}209.19$ million (Appendix C.1).
+
+Let $h$ denote the fraction of the reported value of securities unavailable for settlement and $G$ the proceeds from gold conversion. I set $G$ to zero or, if the entire stock can be converted at its reported value by the first payment date, to USD 1,051.84 million. I retain the signed balance on other reserve assets, $O=-0.023$, and exclude SDRs and the IMF reserve position. The usable opening balance is
+
+$$
+\text{(C2)}\qquad
+A(R)=(1-hs)\bigl[F-(R_1-R)\bigr]+G+O.
+$$
+
+Each additional dollar of gross reserves supplies $1-hs$ dollars for settlement. If $A(R_1)<L_{12}$, even full purchases cannot cover the payments in (C1). Otherwise, the smallest gross stock that covers them is
+
+$$
+\text{(C3)}\qquad
+R^*=\max\left\{R_0,\ R_1+\frac{L_{12}-A(R_1)}{1-hs}\right\}.
+$$
+
+Access to gold raises the opening balance. Timely external financing reduces the amount due from reserves. In Table C3, I apply the financing share to each positive net public payment when due. A Treasury deposit at the NBG provides no such relief.
+
+I add claims due in the same month before testing coverage. For each solvent bank, I count only the part of a payment left uncovered by its own liquid foreign currency, replacement funding and dollars bought at NBG auctions for that payment. Support cannot exceed the realizable value of eligible collateral. The USD 100 million claim in month one is illustrative. Aggregate data do not identify how much banks could draw.
+
+**Table C3. Conditional twelve-month reserve requirements at September 30, 2026 (USD million)**
+
+| Assumption | Required $L_{12}$ | Usable $A(5000)$ | $A(5000)-L_{12}$ | Minimum gross $R^*$ |
+|---|---:|---:|---:|---:|
+| Reference case | 3,316.61 | 3,475.59 | 158.98 | 4,841.02 |
+| Gold convertible at reported value | 3,316.61 | 4,527.43 | 1,210.82 | 3,789.18 |
+| Half of public payments financed externally | 2,879.92 | 3,475.59 | 595.67 | 4,404.33 |
+| USD 100 million bank claim | 3,416.61 | 3,475.59 | 58.98 | 4,941.02 |
+| 5 percent discount on securities | 3,316.61 | 3,336.90 | 20.29 | 4,978.87 |
+| Both discount and bank claim | 3,416.61 | 3,336.90 | −79.71 | 5,083.03 |
+| Only currency and deposits accessible | 3,316.61 | 701.74 | −2,614.87 | — |
+
+*Notes.* All cases combine the public schedule in Table C1 with import-scaled sales (Section 4.2), assuming no further purchases and a zero operating floor. Unless indicated, securities settle at reported value and there is no gold conversion, outside financing or bank support. The middle two columns evaluate a simulated USD 5 billion portfolio. A negative difference denotes a shortfall. The dash indicates that no stock in the purchase range suffices.
+
+*Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, September 2026, sec. I.A, cells D21, D23, D25, D33 and D35, and sec. II.1, cells E54–G54, and 2026g, table FTC). [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Public payments](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Monthly sales](../reports/minimum_reserve_buffer/scenario_events.csv) · [Gross thresholds](../reports/r7_frontier/coverage_thresholds.csv) · [Joint stress](../reports/study_audit_2026_11_25/checks.json)
+
+Under the joint stress, USD 671.26 million remains after month eleven. The final public payment of USD 640.33 million and the last month’s sales of USD 110.64 million together exceed this balance by USD 79.71 million. Since $1-hs$ is approximately 0.9601, closing the gap requires USD 83.03 million in additional gross reserves.
+
+#### C.4 Reserve accumulation paths and acquisition timing
+
+The schedules in Table 2 all retain the March 2026 sale and end September 2026 with USD 5 billion in gross reserves. Let $x_t$ denote purchases in millions of US dollars in month $t$, from January 2025 ($t=1$) through September 2026 ($t=T$). I restrict purchases to $0\leq x_t\leq P_t^{\min}$. This restriction uses the lower bound on actual gross purchases in (A1) as a cap on simulated purchases. The NBG’s maximum feasible purchases remain unidentified.
+
+Let $y_t$ denote the monthly mean Secured Overnight Financing Rate, expressed as an annual percentage. Write $f_t$ for the September value of one dollar bought in month $t$ and $V_t$ for the September value of buying the full amount allowed each month through $t$. Interest accrues from the month after purchase, so
+
+$$
+\text{(C4)}\qquad
+f_t=\prod_{j=t+1}^{T}(1+y_j/1200),\qquad
+V_t=\sum_{j=1}^{t} f_j P_j^{\min}.
+$$
+
+A September purchase earns no interest before the measurement date, so $f_T=1$. Subtracting the September stock under suspension from the target gives the required value of purchases and reinvested interest, $K=5{,}000-R_0=2{,}790.81$ million. Since $V_T=5{,}957.73$ million, the proportional schedule retains a fraction $K/V_T$ of each month’s limit, or 46.84 percent.
+
+Let $B_t$ be the balance of purchases and accrued interest at the end of month $t$. Later purchases can contribute at most $V_T-V_t$ toward the target. Hence
+
+$$
+\text{(C5)}\qquad
+\max\{0,K-(V_T-V_t)\}
+\leq f_tB_t=\sum_{j=1}^{t}f_jx_j
+\leq\min\{K,V_t\}.
+$$
+
+The latest schedule attains the lower bound at every date. It buys USD 231.43 million in April 2026 and the full amount thereafter. The earliest schedule attains the upper bound by buying the full amount through January 2026 and USD 162.35 million in February.
+
+For each month-end test in Section 4.4, I add $B_t$ to usable assets under suspension. Since $f_t>0$, the earliest schedule minimizes the shortfall at every opening and the latest maximizes it. With these purchase limits and yields, every schedule reaching the target produces shortfalls in at least four and at most eighteen of the 21 tests (Table 2). The largest shortfall occurs at a different opening under each schedule (Table C4).
+
+**Table C4. Simulated accumulation and largest twelve-month shortfall for schedules reaching USD 5 billion in September 2026**
+
+| Schedule | Purchases (USD million) | Reinvested interest (USD million) | Largest shortfall (USD million) | Test opening |
+|---|---:|---:|---:|---|
+| Earliest | 2,681.40 | 109.42 | 172.59 | May 2025 |
+| Proportional | 2,725.99 | 64.82 | 534.97 | June 2025 |
+| Latest | 2,769.13 | 21.68 | 1,363.25 | December 2025 |
+
+*Notes.* Purchases and interest sum to $K$ before rounding. Each test covers scheduled public payments and import-scaled sales under the assumptions in Section 4.4. The last column dates the start of the test with the largest shortfall.
+
+*Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, secs. I.A and II.1, and 2026g, table FTC) and Federal Reserve Bank of New York (2026, daily rates). [Monthly purchase limits](../reports/r1_2026_11_10/gross_flow_accounting_bounds.csv) · [Dollar earnings and balances](../reports/r7_synthesis/monthly_accounts.csv) · [Payment requirements](../reports/r7_synthesis/reserve_stresses.csv) · [Schedule comparisons](../reports/study_audit_2026_11_25/checks.json)
+
+The four shortfalls under the earliest schedule arise in tests starting in February, April, May and June 2025. At all four openings the NBG would still have held the same assets as under full purchases. Both schedules cover the remaining seventeen tests. Under the joint stress in Table C3, however, the September 2026 shortfall would be USD 79.71 million under the earliest schedule and zero under full purchases.
+
+*The smallest stock that matches full purchases.* Let $\ell_t$ be the twelve-month requirement in (C1) for the test starting at month-end $t$. Let $A_t^S$ denote usable assets under suspension as in (A1a). The reference test treats each extra dollar as usable. To match the shortfall under full purchases, a schedule must cover the part of $\ell_t$ that exceeds $A_t^S$, up to the balance $V_t/f_t$ provided by full purchases. Expressed in September dollars, the minimum terminal stock across all admissible schedules is
+
+$$
+\text{(C5a)}\qquad
+R_{\mathrm{match}}=R_0+\max_{1\leq t\leq T}
+\min\left\{V_t,\ f_t\max\{0,\ell_t-A_t^S\}\right\}.
+$$
+
+For any target $R_0+K$, (C5) bounds the September value of the balance at date $t$ by $\min\{K,V_t\}$. A smaller $K$ than the maximum in (C5a) fails at a date attaining that maximum. Buying as early as possible attains the upper bound at every date simultaneously. This proves that the stated minimum is attainable. September 2026 binds at a gross stock of approximately USD 4,841.02 million. The next highest requirement, for August 2026, is USD 4,802.62 million in September terms. The two earliest schedules differ only in February 2026, their last purchase month. The USD 5 billion schedule buys USD 162.35 million that month. The minimum matching schedule buys USD 6.71 million. Both amounts are rounded after solving for the respective targets. The minimum preserves the four shortfalls under full purchases. It does not eliminate them.
+
+*Larger emergency sales.* Multiply the sales sequence at every opening by the same factor $\lambda\geq1$. Hold the public schedule, asset values, and funding assumptions fixed. All monthly net drains in this test are nonnegative, so the twelve-month requirement is $U_t+\lambda X_t$, where $U_t$ and $X_t$ are scheduled net public payments and reference sales. Write $A_t^E$ and $A_t^F$ for usable assets under the earliest USD 5 billion schedule and full purchases. At openings with equal assets the shortfalls coincide for any sales volume. At the other openings both policies cover the reference requirement. The largest multiplier preserving equality at all openings is therefore
+
+$$
+\text{(C5b)}\qquad
+\lambda^*=\min_{t:\,A_t^E<A_t^F}\frac{A_t^E-U_t}{X_t}.
+$$
+
+At the binding September opening, the earliest USD 5 billion portfolio has USD 158.98 million left after covering the public schedule and USD 2,443.23 million of sales. That margin permits an increase of approximately 6.51 percent in sales. At a 10 percent increase, the earliest schedule has eight shortfalls and full purchases have six. In September the respective shortfalls are USD 85.34 million and zero. This exercise changes only emergency sales. Table C3 separately varies asset access and bank claims. [Monthly reserve balances](../reports/r7_synthesis/monthly_accounts.csv) · [Payment schedules and assumed sales](../reports/r7_synthesis/reserve_stresses.csv)
+
+**Part II. Financing and welfare calculations**
+
+#### C.5 Lari financing, reserve income and revaluation
+
+Panel A of Table 3 compares full purchases with suspension. The March 2026 sale cancels in the comparison. Let $B_t$ be the dollar balance in Appendix C.4 with $x_t=P_t^{\min}$ and $D_t$ the cumulative lari cost of acquiring those dollars. Both start at zero and are measured in millions. With $E_t$ the observed month-end exchange rate in lari per dollar and $y_t$ the assumed annual dollar yield in percent,
+
+$$
+\text{(C6)}\qquad
+B_t=(1+y_t/1200)B_{t-1}+x_t,\qquad
+D_t=D_{t-1}+E_tx_t.
+$$
+
+Interest accrues on opening balances. I reinvest dollar earnings and hold lari principal at acquisition cost. Let $I$ denote interest on the acquired dollars valued at each accrual date, and $F(i)$ the cost of financing the entire lari principal at annual rates $i_t$ in percent. In millions of nominal lari,
+
+$$
+\text{(C7)}\qquad
+I=\sum_{t=1}^{T}E_t B_{t-1}\frac{y_t}{1200},\qquad
+F(i)=\sum_{t=1}^{T}D_{t-1}\frac{i_t}{1200}.
+$$
+
+I assume a constant share $a$ of the lari either earns the observed policy rate or displaces NBG loans to banks. In the latter case, $i_t$ is the simulated policy rate under suspension (Appendix B.5). The remaining balances earn zero. Net interest expense $aF(i)-I$ vanishes at $a=I/F(i)$. The actual share is unknown.[^certificate-interest]
+
+Only dollars held at the start of a month are subject to that month’s exchange-rate change. Summing (C6) in lari gives the cumulative revaluation $M$,
+
+$$
+\text{(C8)}\qquad
+M=\sum_{t=1}^{T} B_{t-1}(E_t-E_{t-1})
+=E_TB_T-D_T-I.
+$$
+
+At the September 2026 close, the USD 5,957.73 million balance is worth GEL 15,520.49 million, including reinvested interest. The revaluation loss of GEL 424.58 million exceeds reserve income of GEL 368.49 million. The difference of GEL 56.09 million equals the shortfall relative to the acquisition cost of GEL 15,576.58 million. The NBG’s cost including revaluation is therefore $D_T+aF(i)-E_TB_T$ (Table C5).
+
+**Table C5. Conditional NBG financing costs and break-even values, January 2025–September 2026**
+
+| Financing assumption | Share for zero net interest (%) | Net interest cost (GEL million) | Cost including revaluation (GEL million) | Break-even closing rate (GEL per USD) |
+|---|---:|---:|---:|---:|
+| Interest paid at the observed policy rate | 46.39 | 28.68 | 453.26 | 2.6812 |
+| Displaced lending, conservative | 46.39 | 28.68 | 453.26 | 2.6812 |
+| Displaced lending, central | 47.29 | 21.14 | 445.72 | 2.6799 |
+| Displaced lending, aggressive | 51.18 | −8.52 | 416.05 | 2.6749 |
+
+*Notes.* The last three columns set $a=0.5$. Costs are undiscounted. A negative cost denotes income. The closing rate that equates asset value to principal plus financing expense is $[D_T+aF(i)]/B_T$, holding purchase prices, interest accruals and policy rates fixed.
+
+*Sources.* National Bank of Georgia (2025b and 2026c, table ExRD, 2026e, table FEX, and 2026j) and Federal Reserve Bank of New York (2026, daily rates). [Simulated policy rates](../reports/r3_policy_feedback/monthly.csv) · [Monthly balances and accruals](../reports/r7_synthesis/monthly_accounts.csv) · [Financing and revaluation](../reports/r7_synthesis/funding_accounts.csv)
+
+Under the aggressive calibration, lower policy rates under suspension reduce forgone lending income. Displacing loans with half the lari then yields net interest income of GEL 8.52 million. Even in this case the observed closing rate of 2.6051 is below the break-even rate of 2.6749. The NBG’s valuation loss alone cannot establish a national resource cost.
+
+*Financing early and late purchases.* For each schedule in Table 2 I replace $x_t$, $E_t$, and $i_t$ in (C6)–(C7) with that schedule’s purchases, simulated exchange rates, and simulated policy rates. Write $F_E,I_E$ for full remuneration expense and dollar interest income in lari under the earliest schedule, and $F_L,I_L$ for the corresponding amounts under the latest. Varying the common remunerated share $a$ leaves each schedule and its policy path fixed. The difference in cumulative net interest expense, in millions of nominal lari, is
+
+$$
+\text{(C8a)}\qquad
+\Delta N(a)=a(F_E-F_L)-(I_E-I_L)
+\simeq 500.6404a-231.3764.
+$$
+
+The extra dollar income offsets the extra lari expense at $a=(I_E-I_L)/(F_E-F_L)$, or 46.22 percent. At 40 percent the earliest schedule costs GEL 31.12 million less than the latest. At 50 percent it costs GEL 18.94 million more, using unrounded entries. The 46.39 percent in Table C5 instead solves $aF(i)=I$ for the full purchase path at observed policy rates. [Schedule construction and interest calculations](../replication/package/code/reserves.py) · [Monthly purchase amounts and yields](../reports/r7_synthesis/monthly_accounts.csv)
+
+[^certificate-interest]: I accrue the discount on each listed certificate of deposit at a constant effective rate from issue through the day before maturity (National Bank of Georgia 2026k, table CDA). For 2025, the [reconstructed interest](../reports/r4_2026_11_12/cd_reconciliation.csv) rounds to the audited GEL 4.772 million. The reconstructed year-end carrying amount of GEL 59.361 million exceeds the reported GEL 59.350 million by GEL 0.011 million (National Bank of Georgia 2026a, financial statements, notes 23 and 27). The discrepancy remains unexplained.
+
+#### C.6 The national opportunity cost of reserve accumulation
+
+Let $\sigma$ denote the annual return on an alternative foreign investment less the reserve yield, net of differences in risk and maturity. Whether Georgia could have earned a positive spread on the amounts purchased is unknown. I apply the assumed spread to the difference in dollar holdings between policies. Interest paid to residents and the revaluation of existing assets in Appendix C.5 do not enter this external return.
+
+I value each policy at the exchange rate $E_t^S$ in lari per dollar and the consumer price index $J_t^S$ under suspension. The exchange rate incorporates monetary feedback (Appendix B.5). The index follows observed prices through December 2024, when it equals one. Let $\pi_t^O$ denote observed twelve-month inflation in percent and $\pi_t$ the simulated gap in percentage points from (B6). Write $Q_t$ for the December 2024 value in lari of a dollar received in month $t$. With an annual real discount rate $d$,
+
+$$
+\text{(C9)}\qquad
+J_t^S=J_{t-12}^S\left(1+\frac{\pi_t^O+\pi_t}{100}\right),\qquad
+Q_t=\frac{E_t^S}{J_t^S(1+d)^{t/12}}.
+$$
+
+Under the central calibration, the simulated September 2026 exchange rate of 2.3558 lari per dollar and price index of 1.0865 imply $Q_T=2.0589$ at a 3 percent discount rate.
+
+Let $b_t$ denote additional holdings in millions of dollars at the end of month $t$, including reinvested reserve income. For full purchases relative to suspension, $b_t=B_t$ in (C6). From January 2025 ($t=1$) through September 2026 ($T=21$), I value the forgone return on opening balances at each month-end. I then hold the balance difference, exchange rate and price level fixed and count the annual return each September for $n$ years. With $\sigma$ and $d$ in decimals, the present value in millions of December 2024 lari is
+
+$$
+\text{(C10)}\qquad
+\mathcal{C}(b)=
+\frac{\sigma}{12}\sum_{t=1}^{T}Q_tb_{t-1}
++\sigma Q_T b_T\sum_{j=1}^{n}(1+d)^{-j}.
+$$
+
+The five years after acquisition account for 87.2 percent of the reference cost (Table C6). I assign no residual gain or loss to the principal at the end of the comparison. If the alternative earns the reserve yield, both terms vanish.
+
+**Table C6. Forgone external returns under full purchases relative to suspension (millions of December 2024 lari)**
+
+| Assumption | January 2025–September 2026 | After September 2026 | Total |
+|---|---:|---:|---:|
+| Reference case | 82.42 | 561.76 | 644.18 |
+| Conservative calibration | 86.47 | 603.90 | 690.37 |
+| Aggressive calibration | 75.61 | 491.35 | 566.97 |
+| Zero real discount rate | 85.63 | 645.88 | 731.51 |
+| 5 percent real discount rate | 80.40 | 513.49 | 593.89 |
+| Hold through September 2027 | 82.42 | 119.09 | 201.51 |
+| Hold through September 2029 | 82.42 | 346.97 | 429.39 |
+| Hold through September 2036 | 82.42 | 1,046.34 | 1,128.76 |
+
+*Notes.* All rows assume an annual return spread of one percentage point. The reference case uses the central calibration, a 3 percent real discount rate and five years of additional holdings through September 2031. Other rows vary the calibration, discount rate or holding period as indicated. Totals use unrounded amounts.
+
+*Sources.* National Statistics Office of Georgia (2026, national all-items index), National Bank of Georgia (2025b and 2026c, table ExRD, and 2026e, table FEX) and Federal Reserve Bank of New York (2026, daily rates). [Monthly balances, exchange rates and prices](../reports/r7_synthesis/monthly_accounts.csv) · [Present values by calibration and horizon](../reports/r7_synthesis/resource_frontier.csv) · [Costs by purchase policy](../reports/r7_frontier/insurance_hurdles.csv)
+
+The proportional USD 5 billion policy retains the same fraction $\theta=K/V_T$ of purchases each month (Appendix C.4). The dollars acquired under this policy, including reinvested interest, therefore total $\theta B_t$ at every date. At common prices, the cost of moving from that policy to full purchases is $(1-\theta)\mathcal{C}(B)$, or GEL 342.42 million in the reference case.
+
+The earliest and latest schedules in Table C4 also reach USD 5 billion. Only the acquisition term in (C10) differs between them. The earliest schedule holds more dollars during acquisition, leaving a smaller difference from full purchases. The incremental cost of full purchases is GEL 315.27 million relative to the earliest schedule and GEL 368.68 million relative to the latest.
+
+#### C.7 First-crisis losses and break-even probabilities
+
+Let $p$ denote the annual probability of a crisis conditional on no earlier crisis since September 30, 2026. I hold $p$ constant within each policy. The probability that the first crisis occurs in year $j$ is $p(1-p)^{j-1}$. I assign both policies the same loss $\ell$ in millions of September 2026 dollars. The loss includes later consequences of the crisis and any net cost of replenishing reserves. I count the loss once, at the end of year $j$. Using $Q_T$ from (C9), its expected present value over $n$ years in millions of December 2024 lari is
+
+$$
+\text{(C11)}\qquad
+\mathcal{L}_n(p)=Q_T\ell\sum_{j=1}^{n}\frac{p(1-p)^{j-1}}{(1+d)^j}.
+$$
+
+At $d=0$, the sum in (C11) equals the probability of at least one crisis, $1-(1-p)^n$. An annual risk of 10 percent implies a five-year risk of 40.95 percent.
+
+Let $p_0$ denote annual risk under the comparison policy. Full purchases break even at the annual probability $p^*$ for which the reduction in expected loss equals the additional opportunity cost in (C10).
+
+$$
+\text{(C12)}\qquad
+\mathcal{L}_n(p_0)-\mathcal{L}_n(p^*)=\mathcal{C}(b),
+\qquad 0\leq p^*\leq p_0.
+$$
+
+Higher annual risk raises the probability of a first crisis by every date. For a positive loss and a nonnegative discount rate, expected discounted loss therefore increases strictly with $p$. The solution is unique if $0\leq\mathcal{C}(b)\leq\mathcal{L}_n(p_0)$. Setting $p^*=0$ gives the maximum insurance benefit. Under the reference assumptions, this benefit falls short of GEL 644.18 million if annual risk under suspension is below about 1.86 percent.
+
+**Table C7. Break-even reductions in annual crisis probability under full purchases (percentage points)**
+
+| Comparison policy | Starting risk $p_0$ (%) | Loss of 5% of GDP | Loss of 10% of GDP | Loss of 20% of GDP |
+|---|---:|---:|---:|---:|
+| Suspension | 5 | 4.03 | 2.10 | 1.07 |
+| Suspension | 10 | 4.86 | 2.55 | 1.31 |
+| Suspension | 20 | 7.14 | 3.86 | 2.01 |
+| Proportional USD 5 billion | 5 | 2.22 | 1.14 | 0.57 |
+| Proportional USD 5 billion | 10 | 2.70 | 1.39 | 0.71 |
+| Proportional USD 5 billion | 20 | 4.08 | 2.14 | 1.09 |
+
+*Notes.* Entries are $100(p_0-p^*)$. Each row assigns $p_0$ to the indicated policy. I use the central calibration, a one-percentage-point annual return spread, a 3 percent real discount rate and five years through September 2031. The loss shares use a fixed 2025 GDP benchmark. Starting risks and loss shares are assumptions.
+
+*Sources.* International Monetary Fund (2026b, table 1, p. 24) reports 2025 nominal GDP of USD 38.1 billion. [Risk and loss assumptions](../research/r6_assumptions.json) · [Full purchase costs and insurance benefits](../reports/r7_synthesis/resource_frontier.csv) · [Incremental costs by policy](../reports/r7_frontier/insurance_hurdles.csv)
+
+With a starting annual risk of 10 percent and a loss of USD 3.81 billion, full purchases would have to lower five-year risk from 40.95 to 32.09 percent relative to suspension. Relative to the proportional policy, a decline from 40.95 to 36.25 percent would cover the smaller cost of GEL 342.42 million. I calculate these probabilities before rounding the annual thresholds in Table C7. The actual risk reduction remains unidentified.
+
+For a fixed annual reduction $\delta$, the decline in cumulative risk through year $j$ is $(1-p_0+\delta)^j-(1-p_0)^j$. For $j>1$, this difference shrinks as $p_0$ rises. A higher starting risk thus requires a larger annual reduction to avert the same expected loss.
+
+At the reference risk and loss, the required annual reduction relative to suspension is 2.54 percentage points under the conservative calibration, 2.55 under the central calibration and 2.57 under the aggressive calibration. Dividing (C12) by $Q_T$ cancels the common conversion factor on crisis losses and returns after September 2026. Only the acquisition term depends on the relative values $Q_t/Q_T$.
+
+#### C.8 Sovereign bond pricing and the financing channel
+
+On January 22, 2026, Georgia priced its five-year Eurobond at a spread of 151.9 basis points over a benchmark yield of 3.856 percent. Relative to the April 2021 issue, the benchmark rose 305.5 basis points and the spread narrowed 55.5 basis points, raising the reoffer yield by 250 basis points to 5.375 percent (Ministry of Finance of Georgia 2026a, pp. 3–4). The two issues cannot isolate the effect of reserves on the spread from changes in fiscal prospects or investors’ appetite for risk.
+
+I use the last month-end before pricing because the timing of January purchases is unknown. In USD millions, observed gross reserves at end-December 2025 were $R^O=6{,}159.28$. The simulated balance under suspension was $R^S=3{,}691.34$. The difference comprises USD 2,432.50 million in minimum purchases and USD 35.44 million in reinvested interest under (C6).
+
+Let $\lambda$ denote the fraction of the calibrated slope $k$ in Appendix A.4 that applies to this issue. I scale reserves by 2025 nominal GDP $Y$ in USD millions. With the benchmark and other determinants of the spread fixed, adding the implied spread change to the observed yield $y^O$ gives the yield under suspension $y_\lambda^S$. Both yields are annual rates in decimals.
+
+$$
+\text{(C13)}\qquad
+y_\lambda^S=y^O+\lambda k\ln\!\left(\frac{Y+R^O}{Y+R^S}\right),
+\qquad y^O=0.05375,\quad k=0.0575,\quad Y=38{,}100.
+$$
+
+A positive value of $\lambda$ therefore implies a higher yield under suspension.
+
+The bond settled on January 28, 2026. The 5.125 percent annual coupon on USD 500 million implies ten semiannual payments of USD 12.8125 million, with principal due on January 28, 2031 (Ministry of Finance of Georgia 2026b, cover and “Overview”). Let $j$ count half-years from settlement. Discounting the payments at yield $y$ gives gross proceeds $P(y)$. The gain $\Delta P_\lambda$ measures additional proceeds relative to suspension, in USD millions.
+
+$$
+\text{(C14)}\qquad
+P(y)=\sum_{j=1}^{10}\frac{12.8125}{(1+y/2)^j}+\frac{500}{(1+y/2)^{10}},
+\qquad \Delta P_\lambda=P(y^O)-P(y_\lambda^S).
+$$
+
+At the reported yield, (C14) gives 98.916516 per USD 100 of principal, which rounds to the quoted price of 98.917. I use (C14) for both prices. Any gain accrues once at settlement. Coupon payments and the terms of outstanding debt remain unchanged.
+
+For the financing comparison, I assume that lari liabilities fund the entire December reserve difference. I hold both balances and the exchange rate fixed for five years from settlement. Reserves earn the Secured Overnight Financing Rate of December 31, 2025 ($u=0.0387$). A share $a$ of funding pays the December 18 auction rate on 91-day NBG certificates of deposit ($f=0.0809$). The remainder pays no interest. I hold both rates fixed and discount net interest at the end of each year $t$ at the observed bond yield. The break-even funding share $a_\lambda^*$ equates the present value of net payments to the proceeds gain.
+
+$$
+\text{(C15)}\qquad
+(R^O-R^S)(a_\lambda^* f-u)\sum_{t=1}^{5}(1+y^O/2)^{-2t}=\Delta P_\lambda.
+$$
+
+At zero sensitivity, the break-even share is simply $u/f$. Even the full slope raises that share by only 0.82 percentage points (Table C8).
+
+**Table C8. Conditional proceeds from the January 2026 issue and break-even funding shares**
+
+| Share of slope (%) | Yield increase (basis points) | Yield (%) | Gross proceeds (USD million) | Proceeds gain (USD million) | Break-even funding share (%) |
+|---|---:|---:|---:|---:|---:|
+| 0 | 0.00 | 5.375 | 494.58 | 0.00 | 47.84 |
+| 50 | 16.50 | 5.540 | 491.05 | 3.54 | 48.25 |
+| 100 | 32.99 | 5.705 | 487.54 | 7.04 | 48.66 |
+
+*Notes.* Each row assumes a fraction of the calibrated slope. Yields and gross proceeds refer to suspension. Yield increases are relative to the observed yield. Gains use unrounded proceeds before fees. The actual share of funding remunerated at the certificate rate is unknown.
+
+*Sources.* National Bank of Georgia (2026d, table OIR, 2026e, table FEX, and 2026k, table CDA), Federal Reserve Bank of New York (2026, daily rates), International Monetary Fund (2026b, table 1, p. 24) and Cangul and Abel (2026, Annex I, pp. 10–11). [Issue terms](../research/r6_bond_terms.json) · [Monthly reserve paths](../reports/r7_synthesis/monthly_accounts.csv) · [Interest rates](../reports/r4_2026_11_12/conditional_carry.csv) · [Issue proceeds and funding shares](../reports/r7_synthesis/bond_channel.csv)
+
+If half the funding paid the certificate rate, the present value of interest expense less reserve income would be USD 18.47 million. Even at the full calibrated slope, the issue would leave USD 11.43 million uncovered. This financing shortfall is distinct from the forgone external returns in Appendix C.6. I exclude the proceeds gain from the insurance calculation in Appendix C.7 because the spread may already reflect the protection that reserves provide.
+
+### Appendix D. Household exposure
+
+**Part I. Measurement of household exposure**
+
+#### D.1 Survey data, sampling and weighting
+
+The 2024 Household Incomes and Expenditures Survey measures consumption and transfers before the purchase episode (National Statistics Office of Georgia 2025a). I use these amounts as the baseline for the simulations in Section 3.5.
+
+The survey covers private households in Georgia outside the occupied territories. The National Statistics Office of Georgia (Geostat) samples enumeration areas within strata and then household addresses within each selected area. It schedules two consecutive quarterly interviews and repeats them in the same quarters the following year. In 2024, Geostat completed 13,105 interviews with 7,667 distinct households. The response rate was 75.8 percent (National Statistics Office of Georgia 2025b, secs. 3.6–3.7, 13.2 and 18.1).
+
+For household-quarter $i$, let $x_i$ denote monthly consumption or transfers from abroad in lari and $w_i$ the household weight Geostat assigns by stratum and panel (National Statistics Office of Georgia 2025b, sec. 18.5). Pooling the four quarters, I estimate the monthly mean per household in group $g$ as
+
+$$
+\text{(D1)}\qquad
+\bar{x}_g=\frac{\sum_{i\in g} w_i x_i}{\sum_{i\in g} w_i}.
+$$
+
+I form weighted quintiles by ranking household-quarters on total cash and noncash consumption per equivalent adult. Geostat’s equivalence scale with exponent 0.6 enters only the ranking. I report means per household.
+
+I assign recipient status to the household-quarter. Of 544 households reporting a transfer from abroad, 172 reported none in another quarter. The 764 interviews with positive receipts account for 6.53 percent of total survey weight. Monthly transfers average GEL 930.94 among recipients and GEL 60.83 across all households. The national averages for transfers and for monthly consumption (GEL 1,306.00 per household) match the published figures at the reported precision (National Statistics Office of Georgia 2025c, tables 4.2 and 4.5).[^survey-weights]
+
+[^survey-weights]: I cluster survey standard errors by household to allow for repeated interviews. These errors condition on group membership. They omit clustering by enumeration area and uncertainty about the simulated responses of prices and the exchange rate. [Survey counts](../reports/r5_2026_11_13/survey_validation.csv) · [Group weights and means](../reports/r5_2026_11_13/groups.csv) · [Published benchmarks](../reports/r5_2026_11_13/geostat_checks.csv)
+
+#### D.2 Consumption baskets and price matching
+
+I match 75.33 percent of household consumption at 2024 survey prices to nine categories of the national consumer price index (CPI). Seven direct matches account for 60.20 percent of consumption (Table D1).
+
+The survey combines food, beverages and tobacco in one expenditure item. I use the purchase diary to separate food, nonalcoholic beverages and alcoholic beverages. I subtract the three diary amounts from the combined item and leave the residual unmatched. For the 337 household-quarters without a diary purchase, I retain the full combined amount in the residual. Clothing and footwear, health, transport and education complete the seven direct matches.
+
+Two matches are approximate. I assign household goods to the CPI category for furnishings, household equipment and routine maintenance. I match the survey item labeled fuel and electricity to the housing and utilities index. The item’s weighted mean agrees with the yearbook’s broader housing total of GEL 140.7 per month, although the two descriptions differ (National Statistics Office of Georgia 2025a, variable definitions, p. 4, and 2025c, table 4.5).
+
+Let $\bar C_g$ denote mean monthly consumption in group $g$ and $\bar b_{gj}$ mean spending on category $j$, both calculated with (D1) in lari at survey prices. For a set of categories $\mathcal M$, matched spending $B_g$ and the unmatched share $u_g$ satisfy
+
+$$
+\text{(D2)}\qquad
+B_g=\sum_{j\in\mathcal M}\bar b_{gj},
+\qquad u_g=1-\frac{B_g}{\bar C_g}.
+$$
+
+With nine matches, unmatched consumption averages GEL 322.15 per household per month. The residual from the combined item accounts for GEL 40.02, other cash consumption for GEL 188.72 and noncash consumption for GEL 93.40.
+
+**Table D1. Monthly household consumption and coverage of price matches, 2024**
+
+| Household group | Total consumption (GEL) | Matched spending, nine categories (GEL) | Noncash consumption (GEL) | Unmatched, nine categories (%) | Unmatched, seven categories (%) |
+|---|---:|---:|---:|---:|---:|
+| All households | 1,306.00 | 983.85 | 93.40 | 24.67 | 39.80 |
+| Lowest quintile | 488.55 | 369.73 | 48.78 | 24.32 | 39.29 |
+| Second quintile | 827.06 | 625.63 | 80.69 | 24.36 | 38.76 |
+| Third quintile | 1,182.29 | 896.60 | 99.90 | 24.16 | 38.15 |
+| Fourth quintile | 1,550.82 | 1,179.41 | 112.37 | 23.95 | 38.84 |
+| Highest quintile | 2,481.44 | 1,848.00 | 125.27 | 25.53 | 41.64 |
+| Urban | 1,382.44 | 1,080.64 | 26.56 | 21.83 | 37.75 |
+| Rural | 1,175.44 | 818.54 | 207.58 | 30.36 | 43.94 |
+| With transfers from abroad | 1,563.16 | 1,182.31 | 83.29 | 24.36 | 40.28 |
+| Without transfers from abroad | 1,288.02 | 969.98 | 94.11 | 24.69 | 39.76 |
+
+*Notes.* Amounts are weighted monthly means per household at survey prices. Both percentages use weighted total consumption as the denominator. The seven-category calculation treats both approximate matches as unmatched. The same household-quarter enters one row each for quintile, residence and transfer status (Appendix D.1). Amounts are rounded independently.
+
+*Sources.* National Statistics Office of Georgia (2025a, purchase diary and expenditure file, 2025c, table 4.5, and 2026, Georgia worksheet). [Category matches](../reports/r5_2026_11_13/crosswalk.csv) · [Spending by category](../reports/r5_2026_11_13/category_exposures.csv) · [Group estimates](../reports/r5_2026_11_13/groups.csv)
+
+The nine categories cover a smaller share of total consumption in rural than in urban areas. Noncash consumption averages GEL 207.58 per month in rural households and GEL 26.56 in urban households. Restricting the denominator to cash consumption reverses the ranking. Coverage rises to 84.57 percent in rural areas and 79.70 percent in urban areas. The price response of unmatched consumption to appreciation remains unknown.
+
+**Part II. Conditional household incidence**
+
+#### D.3 Exchange-rate transmission to household expenditure
+
+To price the same basket under both policies, I convert the twelve-month inflation gap $\pi_t$ in (B6) into a price-level ratio. Let $J_t^S$ and $J_t^O$ denote the simulated CPI under suspension and the observed CPI, respectively. Dividing the first identity in (C9) by its observed counterpart gives
+
+$$
+\text{(D3)}\qquad
+R_t\equiv\frac{J_t^S}{J_t^O}
+=R_{t-12}\left(1+\frac{\pi_t}{100+\pi_t^O}\right),
+\qquad R_t=1\ \text{through December 2024}.
+$$
+
+Observed inflation $\pi_t^O$ is in percent and $\pi_t$ in percentage points. The central simulation puts the September 2025 price level 0.0097 percent below its observed value. A year later, simulated inflation is 5.402 percent against an observed 5.568 percent. Carrying forward the earlier price difference gives $R_t=0.998330$ in September 2026, a price level 0.167 percent below the observed level.[^household-prices]
+
+Let $R_{jt}$ be the corresponding price ratio for category $j$. Holding quantities fixed, I calculate the saving under suspension on the nine categories in (D2). In lari per household per month at 2024 survey prices, the saving for group $g$ is
+
+$$
+\text{(D4)}\qquad
+S_{gt}=\sum_{j\in\mathcal M}\bar b_{gj}(1-R_{jt})
+=B_g(1-R_t)\quad\text{if }R_{jt}=R_t\text{ for all }j.
+$$
+
+Section 3.5 assumes the same proportional price change in every matched category. Differences in savings across groups then reflect only differences in matched spending. In September 2026 the central simulation implies a mean saving of GEL 1.64 across all households and GEL 1.97 among transfer recipients. With no retail price response, both savings are zero.
+
+The historical regressions offer little basis for assigning category-specific responses. For food, the estimated slope of monthly inflation on negative changes in log GEL per dollar is −0.080 contemporaneously, −0.355 at a one-month lag and 0.154 at three months. These separate estimates for 2020–24 cannot be summed to obtain a cumulative response or attributed to NBG purchases.[^household-slopes]
+
+As a sensitivity test, I hold the central exchange-rate path fixed and set $1-R_{jt}=0.25(1-E_t^S/E_t)$ for each matched category. The simulated September 2026 rate in lari per dollar is 9.57 percent below the observed rate. A quarter of that difference implies a retail price decline of 2.39 percent, raising monthly savings to GEL 23.54 across all households and GEL 28.29 among recipients. This assumption applies only to the basket calculation. The 0.25 percentage points in Table B5 refer to annual inflation after two years.
+
+[^household-prices]: I compound the [monthly CPI relatives](../data/derived/r3_policy_feedback/episode_headline_relatives.csv) from the National Statistics Office of Georgia (2026, Georgia worksheet, row 5). [Inflation paths](../reports/r3_policy_feedback/monthly.csv) · [Monthly price ratios](../reports/r7_synthesis/monthly_accounts.csv) · [Survey expenditures by category](../reports/r5_2026_11_13/category_exposures.csv)
+
+[^household-slopes]: For each category and lag, I regress monthly log price growth on $\min(x,0)$ and $\max(x,0)$, where $x$ is the log change in the monthly mean official GEL per dollar rate at that lag. I control for the log change in the monthly mean broad dollar index at the same lag, one lag of category inflation and calendar-month effects. All log changes are multiplied by 100. The reported coefficient multiplies $\min(x,0)$. Sources are National Statistics Office of Georgia (2026, Georgia worksheet), National Bank of Georgia (2025b, table ExRD) and Board of Governors of the Federal Reserve System (2026, H.10). [Estimates for all nine categories](../reports/r5_2026_11_13/price_diagnostics.csv)
+
+#### D.4 Foreign transfers and break-even currency exposure
+
+A sender who targets a fixed lari amount can offset appreciation by sending more dollars. At the central simulated rate for September 2026, USD 110.58 would deliver the same lari amount as USD 100 at the observed rate, before fees.
+
+Geostat reports the lari value of transfers from abroad, including gifts in kind (National Statistics Office of Georgia 2025a, income file, item 6, and 2025b, sec. 3.4). Let $T_g$ denote mean monthly receipts per household in group $g$ from (D1). I assume that a fraction $f_g$ of the group’s weighted receipts by value remains fixed in dollars and the rest in lari. At full exposure, even gifts in kind retain their dollar value by assumption. The survey does not identify $f_g$.
+
+Let $E_t$ and $E_t^S$ denote the observed month-end rate and the rate under suspension in lari per dollar. I subtract the loss on receipts from the basket saving in (D4). The resulting gain from suspension on these two channels, $\Delta_{gt}$, is measured in lari per household per month at 2024 survey values.
+
+$$
+\text{(D5)}\qquad
+\Delta_{gt}(f_g)=S_{gt}-f_g T_g\left(1-\frac{E_t^S}{E_t}\right),
+\qquad 0\leq f_g\leq 1.
+$$
+
+When the lari is stronger under suspension, the group’s gain falls as the share of receipts fixed in dollars rises. Setting (D5) to zero gives the break-even share
+
+$$
+\text{(D6)}\qquad
+f_{gt}^*=\frac{S_{gt}}{T_g(1-E_t^S/E_t)},
+\qquad T_g>0,\quad E_t^S<E_t.
+$$
+
+If the threshold exceeds one, the saving covers the loss even at full exposure. If receipts are zero or the exchange rate is unchanged, only the basket saving remains.
+
+For recipients, the central September 2026 simulation implies a gain of GEL 1.97 at zero exposure and a loss of GEL 87.12 at full exposure. The two effects offset each other when receipts worth GEL 20.64 out of the monthly mean of GEL 930.94 remain fixed in dollars. The resulting threshold of 2.22 percent is a share of transfer value. It does not reveal what fraction of households would lose.[^transfer-threshold]
+
+Under the alternative retail price response in Appendix D.3, the proportional exchange-rate change cancels from (D6). The required share rises to $0.25 B_g/T_g$, or 31.75 percent for recipients. Both thresholds cover only matched consumption and transfers from abroad.
+
+[^transfer-threshold]: I calculate the balance before rounding the basket saving and the full-exposure conversion loss of GEL 89.10. [Weighted survey means](../reports/r5_2026_11_13/groups.csv) · [Exchange rates and price ratios](../reports/r7_synthesis/monthly_accounts.csv) · [Monthly balances by group](../reports/r7_synthesis/household_incidence.csv)
+
+#### D.5 Distributional differences, sensitivity and identification limits
+
+Under the central calibration, suspending purchases reduces the monthly cost of the matched basket by GEL 0.62 in the lowest consumption quintile and GEL 3.09 in the highest (Table D2). Across all five quintiles, these savings range from 0.124 to 0.127 percent of total consumption. Combining (D2) and (D4) gives $S_{gt}/\bar C_g=(1-u_g)(1-R_t)$. With the same price response in every matched category, the smaller proportional saving in rural areas reflects lower coverage of rural consumption (Table D1).
+
+**Table D2. Monthly gains from suspending purchases under the central calibration, September 2026**
+
+| Household group | Basket saving (GEL) | Saving as a share of consumption (%) | Transfer loss (GEL) | Net gain (GEL) | Break-even share (%) |
+|---|---:|---:|---:|---:|---:|
+| All households | 1.64 | 0.126 | 5.82 (0.47) | −4.18 | 28.23 |
+| Lowest quintile | 0.62 | 0.126 | 2.24 (0.41) | −1.62 | 27.58 |
+| Second quintile | 1.05 | 0.126 | 2.55 (0.33) | −1.51 | 40.92 |
+| Third quintile | 1.50 | 0.127 | 4.99 (0.80) | −3.49 | 30.01 |
+| Fourth quintile | 1.97 | 0.127 | 6.57 (1.03) | −4.60 | 29.98 |
+| Highest quintile | 3.09 | 0.124 | 12.75 (1.65) | −9.67 | 24.20 |
+| Urban | 1.81 | 0.131 | 6.47 (0.68) | −4.67 | 27.88 |
+| Rural | 1.37 | 0.116 | 4.71 (0.52) | −3.34 | 29.04 |
+| With transfers from abroad | 1.97 | 0.126 | 89.10 (4.64) | −87.12 | 2.22 |
+| Without transfers from abroad | 1.62 | 0.126 | 0.00 | 1.62 | — |
+
+*Notes.* Amounts are weighted means per household at 2024 survey values. Basket saving equals the gain at zero dollar exposure. The transfer loss and net gain assume that all receipts from abroad retain their dollar value. Net gain equals basket saving less transfer loss before rounding. Parentheses give household-clustered standard errors for the transfer loss. The last column gives the share of receipts fixed in dollars that sets the group mean gain to zero in (D6). The dash denotes a group with no receipts.
+
+*Sources.* National Statistics Office of Georgia (2025a, household expenditure and income files, and 2026, Georgia worksheet) and National Bank of Georgia (2026c, table ExRD). [Group weights and means](../reports/r5_2026_11_13/groups.csv) · [Matched expenditure](../reports/r5_2026_11_13/category_exposures.csv) · [Group results](../reports/r7_synthesis/household_incidence.csv)
+
+Interviews with positive transfers account for 6.53 percent of the survey weight and all reported receipts from abroad. Households without transfers also benefit from lower prices. When between 2.22 and 28.23 percent of transfer value remains fixed in dollars, the central simulation therefore implies a mean loss for recipients and a mean gain across all households.
+
+**Table D3. Simulated monthly gains from suspension by retail price response and dollar exposure, September 2026**
+
+| Household group | Calibration | CPI, $f_g=0$ (GEL) | CPI, $f_g=1$ (GEL) | Alternative, $f_g=0$ (GEL) | Alternative, $f_g=1$ (GEL) |
+|---|---|---:|---:|---:|---:|
+| All households | Conservative | 0.00 | −1.60 | 6.45 | 4.86 (0.14) |
+| All households | Central | 1.64 | −4.18 | 23.54 | 17.72 (0.52) |
+| All households | Aggressive | 5.83 | −7.10 | 52.25 | 39.32 (1.16) |
+| Recipients | Conservative | 0.00 | −24.43 | 7.76 | −16.67 (1.16) |
+| Recipients | Central | 1.97 | −87.12 | 28.29 | −60.81 (4.23) |
+| Recipients | Aggressive | 7.00 | −190.74 | 62.78 | −134.96 (9.39) |
+
+*Notes.* Each entry is the group mean in (D5), in lari per household at 2024 survey values. Positive values favor suspension. The share of receipts fixed in dollars is $f_g$. The CPI columns apply the simulated change in the national price level to each matched category. The alternative columns apply one quarter of the proportional change in lari per dollar, holding the exchange-rate path fixed within each row. Parentheses give household-clustered standard errors for the last column.
+
+*Sources.* Table B5 and National Statistics Office of Georgia (2025a, household expenditure and income files). [Monthly price and exchange-rate paths](../reports/r7_synthesis/monthly_accounts.csv) · [Survey estimates](../reports/r5_2026_11_13/groups.csv) · [Balances and sampling errors](../reports/r7_synthesis/household_incidence.csv)
+
+At full dollar exposure, the alternative retail price response reverses the sign of the national mean in all three calibrations (Table D3). Recipients would still lose on average in each case. With the central exchange-rate path, the national mean shifts from a loss of GEL 4.18 to a gain of GEL 17.72, while the mean loss among recipients falls from GEL 87.12 to GEL 60.81. Applying the survey weights in (D1) to the alternative gives a contribution of GEL 21.69 from households without transfers, offset in part by a loss of GEL 3.97 from recipients.
+
+The standard errors measure sampling variation conditional on the assumed responses. I report no standard error for the net gain under the CPI response because the available aggregates omit the covariance between matched spending and transfers at survey prices. Sampling errors cannot resolve uncertainty about how senders or retailers would respond to suspension.
+
+The calculation holds quantities fixed and omits changes in the prices of unmatched items, labor income and other household receipts. The Georgian evidence also leaves the causal effect of purchases on the lari unresolved (Section 3.1). These comparisons cannot establish whether the NBG’s purchases reduced household purchasing power or how many households gained.
