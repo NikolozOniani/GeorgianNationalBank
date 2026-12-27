@@ -399,19 +399,23 @@ Reserves can meet a payment that would otherwise require emergency borrowing or 
 
 #### 6.1 Did purchases restrain further appreciation?
 
-The lari appreciated by 7.74 percent in dollars per lari from December 2024 to September 2026. The central simulation puts the September exchange rate without purchases at 2.3558 GEL per dollar against the observed 2.6051. At that rate, one lari buys 10.58 percent more dollars than it did in September. This comparison assumes that dollar purchases initially weaken the lari (Figure 1).
+The lari appreciated by 7.74 percent against the dollar from December 2024 to September 2026. All three principal simulations imply that the NBG’s purchases restrained further appreciation. In the central simulation, the September 2026 rate under suspension is 2.3558 GEL per dollar. One lari buys 10.58 percent more dollars than at the observed rate of 2.6051 (Figure 1).
 
-Private inflows can strengthen the lari and induce the NBG to buy dollars at the same time. The auction and monthly comparisons cannot isolate changes in purchases independent of those inflows. The Georgian evidence therefore leaves the direction of the causal effect unresolved (Sections 3.1 and 3.4).
+The simulations agree on direction because all three assume that purchases initially weaken the lari (Section 3.4). Private dollar inflows can both strengthen the lari and prompt the NBG to buy. The Georgian auction and monthly data cannot isolate the effect of purchases from that of the inflows (Section 3.1).
 
 #### 6.2 When were additional reserves worth their cost?
 
-How much protection did reserves above USD 5 billion add? The answer depends on how the NBG would have reached USD 5 billion. For any schedule reaching that stock within the monthly caps, between four and eighteen of the 21 tests show a shortfall. Full purchases reduce the shortfall at eleven dates relative to proportional buying and at none relative to the earliest schedule (Table 2 and Appendix C.4).
+Under suspension, liquid reserves at the end of September 2026 would have fallen USD 188.60 million short of scheduled net public payments over the next twelve months. With USD 5 billion in gross reserves, the NBG could have met those payments and repeated pandemic-era dollar sales scaled to imports. The test assumes timely access to deposits and securities at reported values, no new purchases, and no outside financing (Section 4.2).
 
-These comparisons assume access to deposits and securities at reported values, no outside financing, and a repeat of pandemic-era dollar sales scaled to imports. If only currency and deposits were available, even the observed USD 8.167 billion would fall short in September. With securities available, a larger call can still distinguish portfolios that cover the same payments under the reference stress (Section 4.3).
+Buying early can substitute for a larger September portfolio. Across all schedules that reach USD 5 billion within the monthly purchase limits, four to eighteen of the 21 reference tests show shortfalls. Full purchases eliminate eight shortfalls and narrow three relative to proportional buying. The earliest USD 5 billion schedule matches full purchases at every date (Table 2 and Figure 2).
 
-Suppose the risk-adjusted return abroad exceeds the reserve yield by one percentage point a year, the real discount rate is 3 percent, and the loss at the first crisis is fixed at USD 3.81 billion. If the only benefit of reserves is to reduce crisis probability, full purchases break even over the five years through September 2031 at annual risk reductions of 2.55 percentage points relative to suspension and 1.39 points relative to proportional buying at USD 5 billion. Each comparison assumes 10 percent annual risk under its own starting policy (Table 3).
+With 10 percent more emergency sales, the USD 5 billion portfolio falls USD 85.34 million short in the September test. The observed USD 8.167 billion covers the full amount. If only currency and deposits are available, even the larger portfolio falls short under the original stress (Section 4.3 and Appendix C.4).
 
-Reserves could also reduce the severity of a crisis. Choosing the welfare-maximizing stock requires evidence on that channel, the effect on crisis probability, and the return Georgia forgoes on the next dollar of reserves.
+Suppose the risk-adjusted return abroad exceeds the reserve yield by one percentage point a year, the real discount rate is 3 percent, and the first crisis costs USD 3.81 billion. I count only the benefit of lower crisis risk over the five years through September 2031.
+
+Full purchases break even if they lower annual crisis risk by 2.55 percentage points from an assumed 10 percent under suspension. For the additional USD 3.167 billion, the required reduction is 1.39 points from an assumed 10 percent under proportional buying at USD 5 billion (Table 3).
+
+With early purchases, the smallest September stock that matches the full portfolio’s payment coverage across all 21 reference tests is about USD 4.841 billion (Appendix C.4). The tests leave the actual change in crisis risk unresolved. The welfare-maximizing stock depends on how much each additional dollar reduces the probability or severity of a crisis and what Georgia could earn on it elsewhere.
 
 ### Acknowledgments and declarations
 
