@@ -2,7 +2,7 @@
   "version": "1.0.0-rc.2",
   "manuscript_commit": "8050e98692cc615292c9120b056d9c662badd1cc",
   "files": {
-    "README.md": "49ea8deca3aed58d6a17211fbd3a0a491ec130472f592d0f69d89a13735de47a",
+    "README.md": "d961d7a697a15154d4beedf634f3e07cb2930d2181ffd3af567d38e3c0ca1257",
     "code/README.md": "7e9492b10f36b4db715911221fd55fe53cf36db1ba962822daca55f7741b627a",
     "code/evidence.py": "73b1e750d72176b3e286724e5dc31a5a561ba17c598ad25d4f996299ea5028c6",
     "code/exhibits.py": "5df2dd04a65a65fff05b14a91d9e98c0b279f8effa0cc213052e67d67131ffee",

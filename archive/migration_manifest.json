@@ -885,7 +885,12 @@
     {
       "original_path": "reports/reserve_readiness/Assessment_and_Design.md",
       "current_path": "archive/legacy/reports/reserve_readiness/Assessment_and_Design.md",
-      "disposition": "archived_unchanged",
+      "disposition": "archived_title_updated",
+      "title_update": {
+        "date": "2026-12-27",
+        "sha256": "ec1a21f9bb977e6bd54872173ddca686ac70cbbafbeb020f1875947a73e1bcce",
+        "bytes": 20707
+      },
       "sha256": "4c01a618c44c4fc66877d71ddff1ed6755a0c92e9f06bbe5037c1fc75a9c6d72",
       "bytes": 20718,
       "historical_url": "https://github.com/NikolozOniani/GeorgianNationalBank/blob/46fdde7dd8cb673378154c099b72e8c40060b684/reports/reserve_readiness/Assessment_and_Design.md"

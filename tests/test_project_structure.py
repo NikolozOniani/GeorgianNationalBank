@@ -11,8 +11,17 @@ spec.loader.exec_module(checks)
 
 
 class ProjectTests(unittest.TestCase):
-    def test_retained_evidence_matches_original_hashes(self):
-        self.assertEqual(checks.archive_check(), {'archived_unchanged': 120, 'git_history_only': 24, 'root_configuration': 2})
+    def test_retained_evidence_matches_registered_hashes(self):
+        self.assertEqual(checks.archive_check(), {
+            'archived_unchanged': 119, 'archived_title_updated': 1,
+            'git_history_only': 24, 'root_configuration': 2,
+        })
+        manifest = json.loads((ROOT / 'archive/migration_manifest.json').read_text())
+        report, = (r for r in manifest['files'] if r['disposition'] == 'archived_title_updated')
+        self.assertEqual(report['original_path'], 'reports/reserve_readiness/Assessment_and_Design.md')
+        self.assertEqual(report['sha256'], '4c01a618c44c4fc66877d71ddff1ed6755a0c92e9f06bbe5037c1fc75a9c6d72')
+        title = json.loads((ROOT / 'study.json').read_text())['title']
+        self.assertIn(f'**Project:** {title}.', (ROOT / report['current_path']).read_text())
 
     def test_authoritative_identity_sources_and_links(self):
         self.assertEqual(checks.documentation_check()['requirements'], 18)

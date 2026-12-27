@@ -1,6 +1,6 @@
 # R0 analysis registration, version 1
 
-**Study:** The Economics of Reserve Accumulation in Georgia: An Independent Assessment of Costs, Benefits, and Optimal Reserve Adequacy
+**Study:** The Economics of Reserve Accumulation in Georgia: Exchange-Rate Effects, Purchase Timing, and Liquidity Insurance
 
 **Author:** Nikoloz Oniani
 

@@ -1,6 +1,6 @@
 # Replication package
 
-**The Economics of Reserve Accumulation in Georgia: An Independent Assessment of Costs, Benefits, and Optimal Reserve Adequacy**
+**The Economics of Reserve Accumulation in Georgia: Exchange-Rate Effects, Purchase Timing, and Liquidity Insurance**
 
 Nikoloz Oniani
 

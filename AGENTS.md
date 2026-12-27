@@ -2,7 +2,7 @@
 
 The authoritative study identity is in `study.json`; the sole research protocol is `research/PROTOCOL.md`.
 
-Title: The Economics of Reserve Accumulation in Georgia: An Independent Assessment of Costs, Benefits, and Optimal Reserve Adequacy
+Title: The Economics of Reserve Accumulation in Georgia: Exchange-Rate Effects, Purchase Timing, and Liquidity Insurance
 
 Author: Nikoloz Oniani
 

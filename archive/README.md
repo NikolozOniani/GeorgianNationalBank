@@ -6,7 +6,8 @@ The only active study is defined by [the research protocol](../research/PROTOCOL
 
 The [migration manifest](migration_manifest.json) records all **146 original tracked files**, their SHA-256, byte count, old location, current location or historical recovery link:
 
-- **120 files** retained unchanged in `legacy/`, including every tracked CSV/JSON dataset, source manifest, numerical script, figure and Phase 1 package.
+- **119 files** retained unchanged in `legacy/`, including every tracked CSV/JSON dataset, source manifest, numerical script, figure and Phase 1 package.
+- **1 report** with a title change only. On 27 December 2026, the study title in the [design assessment](legacy/reports/reserve_readiness/Assessment_and_Design.md) was updated. The manifest keeps the original digest and byte count alongside those of the retitled copy in `title_update`.
 - **24 files** retired from the checked-out tree and recoverable from the baseline commit: superseded manuscripts, speeches/advocacy prose, their navigation/review materials, PDFs, document renderers and mixed editorial validators. No Git history was rewritten.
 - **2 root configuration files** retained at the root; ignore rules were extended for the relocated raw cache, while attributes still protect CSV bytes and binary files.
 

@@ -1,6 +1,6 @@
 # Research audit and publication-readiness assessment
 
-*The Economics of Reserve Accumulation in Georgia: An Independent Assessment of Costs, Benefits, and Optimal Reserve Adequacy* · Study author Nikoloz Oniani
+*The Economics of Reserve Accumulation in Georgia: Exchange-Rate Effects, Purchase Timing, and Liquidity Insurance* · Study author Nikoloz Oniani
 
 **Version reviewed** [3033989257582a7a2a226a2e3e8569f964eb1017](https://github.com/NikolozOniani/GeorgianNationalBank/tree/3033989257582a7a2a226a2e3e8569f964eb1017) · **25 November 2026**
 

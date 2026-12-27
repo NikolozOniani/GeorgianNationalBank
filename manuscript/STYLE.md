@@ -1,6 +1,6 @@
 # Editorial standard for the reserve-accumulation paper
 
-Use this sheet when writing or reviewing *The Economics of Reserve Accumulation in Georgia: An Independent Assessment of Costs, Benefits, and Optimal Reserve Adequacy*, by Nikoloz Oniani. The [research protocol](../research/PROTOCOL.md) defines the economic question. The [manuscript structure](STRUCTURE.md) gives each section its purpose. This sheet governs the prose, citations, exhibits and presentation of the author’s review copy.
+Use this sheet when writing or reviewing *The Economics of Reserve Accumulation in Georgia: Exchange-Rate Effects, Purchase Timing, and Liquidity Insurance*, by Nikoloz Oniani. The [research protocol](../research/PROTOCOL.md) defines the economic question. The [manuscript structure](STRUCTURE.md) gives each section its purpose. This sheet governs the prose, citations, exhibits and presentation of the author’s review copy.
 
 ## 1. Which conventions apply
 

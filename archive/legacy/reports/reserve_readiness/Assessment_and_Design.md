@@ -1,6 +1,6 @@
 # Evidence adequacy and empirical design
 
-**Project:** The Economics of Reserve Accumulation in Georgia: An Independent Assessment of Costs, Benefits, and Optimal Reserve Adequacy.
+**Project:** The Economics of Reserve Accumulation in Georgia: Exchange-Rate Effects, Purchase Timing, and Liquidity Insurance.
 
 **Author:** Nikoloz Oniani. **Assessment date:** 8 November 2026. **Audited baseline:** `54988b512af3a8373c5e80d1daaa12ba1fbae5f1`.
 

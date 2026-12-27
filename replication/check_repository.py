@@ -29,9 +29,10 @@ def archive_check():
     for row in manifest['files']:
         state = row['disposition']
         counts[state] = counts.get(state, 0) + 1
-        if state == 'archived_unchanged':
+        if state in {'archived_unchanged', 'archived_title_updated'}:
             p = ROOT / row['current_path']
-            if not p.is_file() or digest(p) != row['sha256']:
+            expected = row['title_update'] if state == 'archived_title_updated' else row
+            if not p.is_file() or p.stat().st_size != expected['bytes'] or digest(p) != expected['sha256']:
                 failures.append(row['current_path'])
         elif state == 'git_history_only':
             p = LEGACY / row['original_path']
