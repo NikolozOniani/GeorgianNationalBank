@@ -691,11 +691,15 @@ Since $\ell'(x)=-0.005/(1+x)$, lower expected crisis losses would offset a norma
 
 ### Appendix B. Exchange-rate and monetary transmission
 
-#### B.1 Auction selection and matching
+#### B.1 Exchange-rate changes around purchase auctions
 
-From March 2009 through October 2024, the NBG bought dollars at 159 auctions and sold them at 187. Only four purchase auctions took place after 2019, all in 2022 (National Bank of Georgia 2024b, table FXA). I exclude all dates with a listed cash auction from the comparison group. The NBG may still have traded outside auctions on comparison dates.
+The lari appreciated less in the week after a purchase auction than in the week after a matched date. Excluding weeks with another auction reverses the comparison and more than doubles the gap in prior appreciation (Table B1).
 
-Let $E_t$ denote the official rate in lari per dollar valid on calendar day $t$, including rates carried forward over nontrading days. For each purchase date $t$ and horizon $h$ in calendar days, I consider comparison dates $c$ on the same weekday in the same year, 14–91 days earlier, with $c+h<t$. For each date $s$, I calculate $100\ln(E_s/E_{s-j})$ for $j=7,28$. I choose the comparison date that minimizes the Euclidean distance between these two returns at $t$ and their counterparts at $c$. I break ties in favor of the more recent date and allow reuse. The return gap for each pair, in log percentage points, is
+From March 2009 through October 2024, the NBG bought dollars at 159 auctions and sold them at 187. Only four purchase auctions occurred after 2019, all in 2022 (National Bank of Georgia 2024b, table FXA).
+
+*Matching.* For each purchase date $t$ and horizon $h$ in calendar days, I consider dates $c$ on the same weekday in the same year, 14–91 days earlier, with $c+h<t$. I exclude any $c$ with a listed cash auction. The NBG could still have traded outside auctions on comparison dates.
+
+Let $E_s$ denote the official rate in lari per dollar in effect on day $s$, including rates carried forward over nontrading days. I match on the two returns $100\ln(E_s/E_{s-j})$ for $j=7,28$. I minimize the Euclidean distance between the return vectors at $t$ and $c$, favor the more recent date in a tie, and allow reuse. The subsequent return gap in log percentage points is
 
 $$
 \text{(B1)}\qquad
@@ -703,7 +707,7 @@ g_h(t,c)=100\ln\!\left(\frac{E_{t+h}}{E_t}\right)
 -100\ln\!\left(\frac{E_{c+h}}{E_c}\right).
 $$
 
-A positive gap means the lari depreciated more or appreciated less after the purchase. Over seven days, the lari price of a dollar fell by an average of 0.029 log percentage points after purchases and 0.189 after comparison dates, giving a gap of 0.160 (Table B1).
+A positive gap means the lari depreciated more or appreciated less after the purchase. Across 155 seven-day pairs, the dollar fell by an average of 0.029 log percentage points after purchases and 0.189 after comparison dates, giving a gap of +0.160.
 
 **Table B1. Matched exchange-rate changes following NBG purchase auctions, 2009–24**
 
@@ -714,29 +718,29 @@ A positive gap means the lari depreciated more or appreciated less after the pur
 | 28 | 150 | 1.114 | 0.754 | 0.340 | 8 | 2.937 |
 | 84 | 121 | 2.384 | 3.432 | 2.424 | 0 | — |
 
-*Notes.* Each pair receives equal weight. The last two columns exclude pairs with a purchase or sale auction in $(t,t+h]$ or $(c,c+h]$. A dash indicates an empty sample. Log pp denotes log percentage points.
+*Notes.* Each pair has equal weight. Distance measures the difference in prior returns. The last two columns exclude pairs with an auction in $(t,t+h]$ or $(c,c+h]$. A dash indicates an empty sample. Log pp denotes log percentage points.
 
 *Sources.* I match dated auction results (National Bank of Georgia 2024b, table FXA) to daily official rates (2025b, table ExRD).[^auction-matches]
 
 [^auction-matches]: The [pair records](../reports/r3_fx_response/auction_pairs.csv) include unmatched purchases. The 155 seven-day pairs use 136 distinct comparison dates. The [summary statistics](../reports/r3_fx_response/auction_comparison.csv) also report results separately for 2009–19 and 2020–24.
 
-Excluding later auctions reverses the sign of the seven-day gap and more than doubles the difference in prior appreciation. Across all 155 pairs, the lari appreciated 0.314 log percentage points more in the week before purchases than in the corresponding comparison weeks. The difference widens to 0.802 points among the 26 retained pairs. The exclusion conditions on subsequent policy decisions that may themselves respond to exchange-rate pressure.
+*Selection on later auctions.* Excluding pairs with another auction in either week leaves 26 pairs and a mean gap of −0.128 log percentage points. The difference in the preceding week’s appreciation widens from 0.314 points in the full sample to 0.802 in this subset. In both samples the lari strengthened more before purchases. Excluding later auctions selects on a policy decision that can itself respond to exchange-rate pressure.
 
-Under the NBG’s published convention, the official rate takes effect the day after calculation (National Bank of Georgia n.d.). An auction on the final day thus occurs after the NBG has set that day’s rate. If I exclude pairs only for auctions on days 1–6 of either week, 39 pairs remain and the mean gap is −0.024 log percentage points.
+*Timing.* The official rate takes effect the day after calculation (National Bank of Georgia n.d.). Under this convention, an auction on day seven comes too late to affect that day’s rate. Excluding auctions only on days one through six of either week leaves 39 pairs and a mean gap of −0.024 log percentage points.
 
-In 68 of the original 155 pairs, the comparison return overlaps the 28-day history used to select the match. I repeat the matching with the comparison week ending by the start of that history ($c+7\leq t-28$). With no restriction on later auctions, the mean gap falls to 0.078 log percentage points across 150 pairs.[^auction-timing]
+For 68 of the 155 pairs, part of the comparison return enters the 28-day history used to select the match. Requiring $c+7\leq t-28$ removes this overlap. Rematching without excluding later auctions gives a mean gap of +0.078 log percentage points across 150 pairs.[^auction-timing]
 
 [^auction-timing]: I added the two [timing checks](../reports/r3_fx_response/audit_diagnostics.json) after estimation. The [original design](../research/R3_FX_RESPONSE_DESIGN.md) also compares returns from day −28 to day −7. Each such return is the difference between the two matching variables, so this comparison supplies no independent test of parallel trends.
 
-At 84 days, only a comparison date exactly 91 days before the purchase can qualify. Every pair includes another auction. The larger mean gap at this horizon therefore cannot establish how long a purchase effect lasts. The comparison leaves private order flow unobserved and gives each purchase the same weight regardless of size. It cannot identify the exchange-rate response per dollar purchased outside auctions in 2025–26.
+At 84 days, only a date exactly 91 days before the purchase can qualify. Every pair includes another auction. The larger gap at this horizon cannot establish persistence. I weight auctions equally regardless of size and cannot observe private order flow. The comparison cannot identify the exchange-rate response per dollar purchased outside auctions in 2025–26.
 
-#### B.2 Monthly exchange-rate regressions
+#### B.2 Monthly net purchases and exchange-rate changes
 
-I combine the NBG’s auction and nonauction trades from November 2015 through December 2024, excluding options and swaps. Let $q_t$ denote net purchases in month $t$ in units of USD 100 million. I enter net buying $q_t^+=\max(q_t,0)$ and net selling $q_t^-=\max(-q_t,0)$ separately. A month with equal purchases and sales enters with both variables equal to zero.[^monthly-timing]
+I combine the NBG’s auction and nonauction trades from November 2015 through December 2024, excluding options and swaps. Let $q_t$ denote monthly net purchases in units of USD 100 million. I allow separate slopes for net buying $q_t^+=\max(q_t,0)$ and net selling $q_t^-=\max(-q_t,0)$. Both equal zero when purchases and sales balance.[^monthly-timing]
 
-[^monthly-timing]: Three auctions appear in the banks’ monthly totals one month after their auction dates (National Bank of Georgia 2024b, table FXA, rows 272, 328, and 335, and 2026e, table FEX). In a supplementary check, assigning these trades to their auction months changes the contemporaneous purchase coefficient in the full sample from −0.59 to −0.68 (standard error 0.52). The [monthly reconciliation](../reports/r3_fx_response/auction_reconciliation.csv) identifies the offsets. Individual settlement dates remain unverified.
+[^monthly-timing]: Assigning three auctions to the following month reconciles dated results with the banks’ monthly totals (National Bank of Georgia 2024b, table FXA, rows 272, 328, and 335, and 2026e, table FEX). Using auction dates changes the full-sample purchase coefficient at $h=0$ from −0.59 to −0.68 (standard error 0.52). The [monthly offsets](../reports/r3_fx_response/auction_reconciliation.csv) leave individual settlement dates unverified.
 
-Let $e_t$ equal 100 times the log of the official GEL-per-dollar rate valid on the last calendar day of month $t$. For each horizon $h\geq 0$ in Table B2, I estimate by ordinary least squares
+Let $e_t$ equal 100 times the log of the official rate in lari per dollar on the last calendar day of month $t$, with $\Delta e_t=e_t-e_{t-1}$. For each horizon $h\geq 0$ in Table B2, I estimate by ordinary least squares
 
 $$
 \text{(B2)}\qquad
@@ -745,7 +749,7 @@ e_{t+h}-e_{t-1}
 +\phi_h \Delta e_{t-1}+u_{t,h}.
 $$
 
-The slopes $\beta_h$ and $\gamma_h$ relate net buying and net selling, respectively, to cumulative depreciation over $h+1$ months. At $h=12$, the change includes the purchase month and the following twelve months. Each regression includes an intercept $\alpha_h$ and controls for the previous month’s signed flow and return, $\Delta e_{t-1}=e_{t-1}-e_{t-2}$. To check whether purchases followed appreciation, I use that return as the outcome in a separate regression and drop it from the controls.
+The slopes $\beta_h$ and $\gamma_h$ relate net buying and net selling to cumulative depreciation over $h+1$ months. At $h=12$, this includes the purchase month and the next twelve months. I control for the previous month’s signed net purchases and exchange-rate change. To test whether appreciation preceded purchases, I use $\Delta e_{t-1}$ as the outcome in a separate regression and drop it from the controls.
 
 **Table B2. Cumulative changes in GEL per dollar associated with net purchases, 2016–24 (log percentage points per USD 100 million)**
 
@@ -759,23 +763,25 @@ The slopes $\beta_h$ and $\gamma_h$ relate net buying and net selling, respectiv
 | 12 | −1.43 (2.05) | 96 | 1.97 (2.49) | 48 | 1.98 (1.67) | 47 |
 | 18 | −2.16 (3.05) | 90 | 4.09 (3.07) | 42 | 4.26 (1.93) | 41 |
 
-*Notes.* Dates indicate the first month $t$ in each sample. $N$ counts months $t$ for which the return ends by December 2024. Positive coefficients indicate greater depreciation or less appreciation. The last specification adds 100 times the log change in the monthly mean of the nominal broad dollar index and the monthly mean closing value of the Cboe Volatility Index (VIX), both for month $t$. Standard errors in parentheses allow for heteroskedasticity and serial correlation. I use Bartlett weights through lag $h+1$ (one lag for the prior month) and multiply the covariance matrix by $N/(N-k)$ for $k$ fitted coefficients.
+*Notes.* Positive purchase coefficients indicate greater depreciation or less appreciation. Dates indicate the first month $t$ in each sample. I form lags before selecting the sample. $N$ counts months $t$ with returns ending by December 2024. The last specification adds 100 times the log change in the monthly mean nominal broad dollar index and the monthly mean closing level of the Cboe Volatility Index (VIX), both for month $t$. Standard errors in parentheses allow for heteroskedasticity and serial correlation. I use Bartlett weights through lag $h+1$ (one lag for the prior month) and scale the covariance matrix by $N/(N-k)$ for $k$ fitted coefficients.
 
 *Sources.* National Bank of Georgia (2025b, table ExRD, and 2026e, table FEX), Board of Governors of the Federal Reserve System (2026, H.10), and Cboe Global Markets (2026). The [regression results](../reports/r3_fx_response/monthly_projections.csv) include both slopes and counts of net buying and selling months.
 
-The negative coefficient for the prior month is consistent with purchases following appreciation, although the estimate is imprecise. In the full sample, the contemporaneous slope is −0.59 for net buying and 0.93 for net selling (standard error 0.70). Both signs could arise if the NBG bought dollars when private inflows strengthened the lari and sold dollars when outflows weakened it, provided the bank offset only part of the pressure.
+*Contemporaneous flows.* In the full sample, the slopes at $h=0$ are −0.59 (0.52) for buying and +0.93 (0.70) for selling. Private inflows can strengthen the lari and prompt purchases. Outflows can weaken it and prompt sales. Both signs can arise if the NBG absorbs only part of the pressure. The prior-month estimate of −0.87 (0.50) also points to appreciation before purchases.
 
-To assess sensitivity to unobserved flows at $h=0$, I follow Cinelli and Hazlett (2020, sec. 4.3.1) and consider a single omitted factor with equal partial $R^2$ values for net buying and the exchange-rate change. In the full sample, a factor that raises purchases and strengthens the lari could account for the entire negative coefficient if it explained 9.7 percent of the residual variation in each variable. The threshold falls to 1.5 percent in the specification with global controls. The data leave the actual contribution of private inflows unknown.[^monthly-selection]
+How strong would an omitted factor have to be to explain the purchase coefficient at $h=0$? Following Cinelli and Hazlett (2020, sec. 4.3.1), I assume equal partial $R^2$ values for net buying and the exchange-rate change. A factor that raises purchases and strengthens the lari could reduce the coefficient to zero by explaining 9.7 percent of the residual variation in each variable. With global controls in the shorter sample, that threshold falls to 1.5 percent. The data leave the strength of private inflows unmeasured.[^monthly-selection]
 
-[^monthly-selection]: I residualize net buying on all other regressors and the exchange-rate change on all regressors, including net buying.
+[^monthly-selection]: Let $v$ be the residual from regressing net buying on the other regressors and $u$ the residual from (B2) at $h=0$. The common partial $R^2$, denoted by $r$, solves $r/\sqrt{1-r}=|\hat\beta_0|\,\lVert v\rVert/\lVert u\rVert$.
 
-At $h=18$, the coefficient with global controls is 4.26, compared with −2.16 in the full sample. Only 17 of the 41 months in the shorter sample recorded net buying. I omit each calendar year from 2020 through 2023 in turn, dropping observations by the year of $t$ and keeping the original return windows. The [four estimates](../reports/r3_fx_response/audit_diagnostics.json) range from 2.24 to 4.81. The returns overlap and include subsequent interventions. Neither the sign nor the persistence of the causal response follows from these estimates.
+*Longer horizons.* At $h=18$, changing the sample start from January 2016 to January 2020 moves the coefficient from −2.16 to +4.09. With global controls and a February 2020 start, it is +4.26. Only 17 of those 41 months recorded net buying.
 
-#### B.3 Model validation and rejected specifications
+I refit the specification with global controls four times, dropping each year from 2020 through 2023 in turn. I exclude observations by the year of $t$ and keep the original return windows. The [four estimates](../reports/r3_fx_response/audit_diagnostics.json) remain positive, ranging from +2.24 to +4.81. The windows overlap and include later interventions, so the estimates cannot isolate the persistence of the initial purchase effect.
 
-Models with opposite assumptions about the effect of purchases passed the same prediction test. The primary model failed a separate stability test. I set the [criteria](../research/R3_REOPEN_DESIGN_2026_11_16.md) after examining historical outcomes but before fitting this model.
+#### B.3 Why I rejected the fitted policy rules
 
-*Joint model.* Let $i_t$ denote the month-end policy rate in percent and $f_t$ net purchases as a percentage of annual dollar GDP, with the denominator fixed at its 2024 value from 2025 onward (World Bank 2026). Let $z_t$ contain a constant and the global controls in Appendix B.2. Using the scaled log exchange rate $e_t$ defined there, set $x_t=(z_t',i_{t-1},\Delta e_{t-1},f_{t-1})'$ and $w_t=(z_t',i_t,i_{t-1})'$. With innovations denoted by $u_t^i$, $u_t^e$, and $u_t^f$, the unrestricted system is
+The primary model puts the September 2026 rate under suspension at 1.8503 GEL per dollar. Reversing the assumed purchase effect and refitting the model gives 3.2710. Both models pass the same prediction test (Table B3). The primary model fails the separate requirement that at least 90 percent of refits be stable and keep reserve balances nonnegative. I set the [criteria](../research/R3_REOPEN_DESIGN_2026_11_16.md) after examining historical outcomes but before fitting the model.
+
+*Joint model.* Let $i_t$ denote the month-end policy rate in percent and $f_t$ net purchases as a percentage of annual dollar GDP. I fix the denominator at its 2024 value from 2025 onward (World Bank 2026). Let $z_t$ contain a constant and the two global controls in Appendix B.2. Using the same scaled log exchange rate $e_t$, define $x_t=(z_t',i_{t-1},\Delta e_{t-1},f_{t-1})'$ and $w_t=(z_t',i_t,i_{t-1})'$. With innovations $u_t^i$, $u_t^e$, and $u_t^f$, the unrestricted system is
 
 $$
 \text{(B3)}\qquad
@@ -786,13 +792,15 @@ f_t &= d'x_t+\lambda i_t+\theta\Delta e_t+u_t^f.
 \end{aligned}
 $$
 
-The exchange rate and intervention are jointly determined. I treat the policy rate as predetermined relative to the exchange-rate innovation. For the primary specification, I adopt the estimates of Adler, Lisack, and Mano (2015, table A11, column 4). Expressing depreciation as positive gives $\rho=0.971$ and $(b_0,b_1,b_2,b_3)=(1.913,-0.119,0.026,-0.154)$. I estimate the remaining coefficients over April 2020–December 2024. The estimate $\hat\theta=-0.079$ relies on an assumed zero partial correlation between the exchange-rate and intervention innovations.[^joint-fit]
+Intervention and the exchange rate adjust simultaneously. I treat the policy rate as predetermined relative to the exchange-rate innovation. For the primary specification, I take the persistence and intervention coefficients from Adler, Lisack, and Mano (2015, table A11, column 4). With depreciation positive, $\rho=0.971$ and $(b_0,b_1,b_2,b_3)=(1.913,-0.119,0.026,-0.154)$.
 
-[^joint-fit]: After estimating $a$ and $c$ by least squares, I partial out $x_t$ and $i_t$ from the exchange-rate residual, $f_t$, and $\Delta e_t$. Denoting the resulting residuals by tildes, $\hat\theta=\sum_t\tilde u_t^e\tilde f_t/\sum_t\tilde u_t^e\widetilde{\Delta e}_t$. I then regress $f_t-\hat\theta\Delta e_t$ on $x_t$ and $i_t$. [Coefficient estimates](../reports/r3_reopen_2026_11_16/coefficients.csv) · [Residual diagnostics](../reports/r3_reopen_2026_11_16/residual_diagnostics.csv)
+I estimate the other coefficients over April 2020–December 2024. The fitted rule reduces net buying by 0.079 percent of annual GDP per log percentage point of depreciation, holding other inputs fixed. This estimate ($\hat\theta=-0.079$) assumes zero partial correlation between the exchange-rate and intervention innovations.[^joint-fit]
 
-*Prediction and suspension.* For each month of 2023–24, I refit the system through the preceding month, use realized global conditions, and set innovations to zero. The primary specification’s root mean squared error (RMSE) was 1.836 log percentage points, against 1.782 for an unchanged rate. All seven specifications did worse than no change, yet all fell within the prespecified tolerance of 1.20 times the benchmark error (Table B3).
+[^joint-fit]: I estimate $a$ and $c$ by least squares, then partial out $x_t$ and $i_t$ from the exchange-rate residual, $f_t$, and $\Delta e_t$. With tildes denoting residuals, I obtain $\hat\theta=\sum_t\tilde u_t^e\tilde f_t/\sum_t\tilde u_t^e\widetilde{\Delta e}_t$. I then regress $f_t-\hat\theta\Delta e_t$ on $x_t$ and $i_t$. [Coefficient estimates](../reports/r3_reopen_2026_11_16/coefficients.csv) · [Residual diagnostics](../reports/r3_reopen_2026_11_16/residual_diagnostics.csv)
 
-For January 2025–September 2026, I recover innovations from observed outcomes, so reproducing the observed path provides no independent test. I treat positive monthly net purchases as the entire purchase leg. Under suspension I retain those innovations and allow sales and policy rates to adjust. Whenever the rule calls for a purchase, I set $f_t=0$ and recompute the exchange rate. The primary simulation yields March 2026 sales of USD 60.40 million against observed net sales of USD 16.20 million.
+*Prediction.* For each month of 2023–24, I refit through the preceding month, use realized global controls, and set innovations to zero. The primary model’s root mean squared error (RMSE) is 1.836 log percentage points, against 1.782 for an unchanged rate. All seven specifications perform worse than no change but stay within the prespecified tolerance of 1.20 times the benchmark error.
+
+*Suspension.* I recover the innovations from observed outcomes in January 2025–September 2026. Reproducing that path is therefore an arithmetic check. I treat positive net purchases as the entire purchase leg. Under suspension I keep the innovations and global conditions fixed, allowing rates and sales to adjust. If the rule calls for a purchase, I set $f_t=0$ and recompute the exchange rate. The primary model implies March 2026 sales of USD 60.40 million. The simulations in Figure 1 retain the observed net sale of USD 16.20 million.
 
 **Table B3. Prediction errors and simulated exchange rates under the rejected model**
 
@@ -806,25 +814,29 @@ For January 2025–September 2026, I recover innovations from observed outcomes,
 | Zero direct effect | 1.0338 | 2.4807 |
 | Reversed direct effect | 1.0804 | 3.2710 |
 
-*Notes.* The RMSE ratio uses 24 one-month predictions. The alternative GDP scale applies only to the simulation. The last two rows set all four $b_j$ to zero or reverse their signs, retain $\rho$, and refit the other coefficients. Lagged intervention still enters the policy-rate rule. The simulated rates fall on both sides of the observed September rate of 2.6051 GEL per dollar.
+*Notes.* The ratio divides the model’s RMSE for 24 one-month predictions by the RMSE for an unchanged rate. Only the simulation uses the alternative GDP scale. The final two rows set the four $b_j$ to zero or reverse their signs, hold $\rho$ fixed, and refit the other coefficients. Lagged intervention still enters the policy-rate rule. The observed September 2026 rate was 2.6051 GEL per dollar.
 
 *Sources.* Column numbers refer to Adler, Lisack, and Mano (2015, table A11). The alternative denominator is USD 38.1 billion (International Monetary Fund 2026b, table 1). The [predictions](../reports/r3_reopen_2026_11_16/hindcasts.csv) and [simulations](../reports/r3_reopen_2026_11_16/candidate_paths.csv) use the series in Table B2, annual GDP (World Bank 2026), and NBG rates and transactions (National Bank of Georgia 2026c, 2026e, 2026j).
 
-*Stability and reserves.* I resample the 57 monthly observations by drawing overlapping six-month blocks with replacement, preserving each row’s original lags and holding the external coefficients fixed. I require the largest absolute eigenvalue of the unrestricted transition matrix to be below one and reserves excluding gold and special drawing rights to remain nonnegative throughout the simulation. The original fit satisfies both conditions (0.983 and a minimum of USD 639.80 million).[^reserve-test]
+*Stability and reserves.* I require the largest absolute eigenvalue of the unrestricted transition matrix to be below one and reserves excluding gold and special drawing rights to remain nonnegative throughout suspension. The original fit passes both tests, with a largest absolute eigenvalue of 0.983 and a minimum balance of USD 639.80 million.[^reserve-test]
 
 [^reserve-test]: I adjust reported reserves (National Bank of Georgia 2026d, table OIR) by the cumulative difference in net purchases, suspension less observed, with the opening difference earning the monthly mean secured overnight financing rate (Federal Reserve Bank of New York 2026).
 
-For this experiment alone, I required at least 90 percent of the [199 refits](../reports/r3_reopen_2026_11_16/bootstrap.csv) to pass. Only 157 were stable, fewer than the 180 required. Eight of those violated the reserve constraint, leaving 149 (74.9 percent). Percentiles from those 149 would exclude the failed refits and ignore uncertainty about the external coefficients. I exclude all seven paths from Figure 1 and the welfare calculations.
+I resample the 57 observations in overlapping six-month blocks drawn with replacement. Each observation retains its original lags, and the external coefficients stay fixed. Of the [199 refits](../reports/r3_reopen_2026_11_16/bootstrap.csv), 157 were stable and eight of those failed the reserve test. Only 149 passed both (74.9 percent), short of the 180 required.
 
-*Separate policy-rate test.* Using 56 meetings in 2018–24, I regress the announced rate change on a constant, the prior rate, actual and forecast inflation relative to the 3 percent target, and forecast real GDP growth (National Bank of Georgia 2018–24, 2026j).[^meeting-vintages] I fit the rule through 2022 (40 meetings) and update it after each decision. For the 16 decisions in 2023–24 the RMSE was 0.288 percentage points, against 0.306 for no change and 0.280 for repeating the last change.
+Percentiles based on those 149 refits would omit the failures and uncertainty in the external coefficients. I exclude all seven paths from Figure 1 and the welfare calculations.
+
+*Separate policy-rate test.* For 56 meetings in 2018–24, I regress the announced rate change on a constant, the prior rate, actual and forecast inflation relative to the 3 percent target, and forecast real GDP growth (National Bank of Georgia 2018–24, 2026j).[^meeting-vintages] I fit the rule through 2022 (40 meetings) and update it after each decision. For the 16 decisions in 2023–24, the RMSE was 0.288 percentage points, against 0.306 for no change and 0.280 for repeating the previous change.
 
 [^meeting-vintages]: I use the latest report dated one to four months before each meeting. I read annual inflation for the last completed quarter and the central projection four quarters ahead from the report’s chart. Growth refers to the report’s calendar year. [Test criteria](../research/R3_RATE_RULE_DESIGN.md) · [Meeting data](../reports/r3_rate_rule/meetings.csv) · [Prediction errors](../reports/r3_rate_rule/scores.csv) · [Coefficient estimates](../reports/r3_rate_rule/coefficients.csv)
 
-The implied coefficient on the lagged policy rate in levels was 1.036 through 2022, above the stability threshold of one. Omitting 2021 from the full sample changed the coefficient on forecast inflation from 0.037 to −0.007. I required stability and a positive inflation response across samples. The rule failed both criteria. Section 3.2 therefore uses a calibrated policy response.
+I required stable dynamics and a positive response to forecast inflation across samples. The rule failed both tests. Through 2022 the implied coefficient on the lagged rate in levels was 1.036, above the stability threshold of one. The response to forecast inflation changed sign, from +0.037 in the full sample to −0.007 when I omitted 2021. Section 3.2 therefore uses a calibrated policy response.
 
-#### B.4 Calibration of intervention effects
+#### B.4 Purchase size, timing, and the direct exchange-rate effect
 
-I hold the policy rate on its observed path to isolate the direct exchange-rate response assumed in Section 3.2. Let $E_t$ and $E_t^S$ denote the observed and simulated month-end rates in GEL per dollar, respectively, with suspension beginning in January 2025 ($t=1$). Let $P_t^{\min}$ denote minimum gross purchases from equation (A1) and $G$ nominal GDP in 2024, both in millions of US dollars. I assume that a purchase of 1 percent of $G$ depreciates the lari by $\beta$ log percentage points on impact. With a half-life of $H$ months, the response at lag $h$ is $w_h=\beta\,2^{-h/H}$. The two rates coincide in December 2024. For each subsequent month, the simulated gap in log percentage points is
+To isolate the direct effect of purchases, I hold sales and the policy rate on their observed paths. Let $E_t$ and $E_t^S$ be month-end rates in lari per dollar on the observed path and under suspension. They coincide in December 2024. From January 2025 ($t=1$), suspension removes the minimum purchases $P_t^{\min}$ in (A1).
+
+I measure purchases and 2024 nominal GDP, $G$, in millions of US dollars. I assume a purchase of 1 percent of $G$ depreciates the lari by $\beta$ log percentage points on impact. With a half-life of $H$ months, the response at lag $h$ is $w_h=\beta\,2^{-h/H}$. Removing purchases gives the log gap
 
 $$
 \text{(B4)}\qquad
@@ -832,7 +844,7 @@ d_t=100\ln\!\left(\frac{E_t^S}{E_t}\right)
 =-\sum_{h=0}^{t-1}w_h\,\frac{100P_{t-h}^{\min}}{G}.
 $$
 
-Positive weights imply a stronger lari under suspension whenever the sum includes a purchase. In March 2026 the minimum purchase is zero and both policies retain the sale. The gap narrows solely because earlier effects decay. Purchases in May–August 2026 account for 39.34 percent of minimum purchases over the episode but 51.72 percent of the September 2026 log gap under the central calibration.
+With positive weights, removing purchases strengthens the lari. Recent purchases carry more weight because less of their effect has dissipated. Purchases in May–August 2026 account for 39.34 percent of the episode’s minimum purchases but 51.72 percent of the central September log gap. In March 2026, when both policies retain the sale and $P_t^{\min}=0$, the gap narrows solely as earlier effects decay.
 
 **Table B4. Simulated September 2026 exchange rates under suspension with no policy-rate response**
 
@@ -845,54 +857,62 @@ Positive weights imply a stronger lari under suspension whenever the sum include
 | Central, 2025 GDP | 0.9565 | 10 | −9.322 | 2.3732 | 9.77 |
 | Published lag coefficients | 1.913 | — | −23.479 | 2.0600 | 26.46 |
 
-*Notes.* Impact measures depreciation in log percentage points (log pp) per purchase of 1 percent of annual GDP. The log gap is suspension less observed. The gain in dollars per lari is $100[\exp(-d_t/100)-1]$ relative to the observed rate of 2.6051. The last row uses the distributed lags in equation (B3). The dash indicates that no half-life is imposed. Figure 1 allows the policy rate to respond.
+*Notes.* Impact measures depreciation in log percentage points (log pp) per purchase of 1 percent of annual GDP. The gap is suspension less observed. Relative to the observed rate of 2.6051 GEL per dollar, the gain in dollars per lari is $100[\exp(-d_t/100)-1]$. The final row uses the distributed lags in (B3) with no imposed half-life. Figure 1 allows the policy rate to respond.
 
 *Sources.* I use NBG transactions and exchange rates (National Bank of Georgia 2026e, table FEX, and 2025b, 2026c, table ExRD). The denominator is USD 34.19 billion (World Bank 2026), except in the fifth row, which uses USD 38.1 billion (International Monetary Fund 2026b, table 1). [Monthly calculations](../reports/r3_fixed_rate/monthly.csv) · [Alternative paths](../reports/r3_fixed_rate/sensitivities.csv) · [September results](../reports/r3_fixed_rate/endpoints.csv)
 
-The aggressive calibration in Table B4 transfers the impact and half-life reported by Adler, Lisack, and Mano (2015, p. 5 and table A11, column 4). Their intervention proxy is the change in central bank net foreign assets divided by trend dollar GDP. For Georgia I scale monthly transactions by a fixed annual denominator. I assume smaller impacts and shorter half-lives in the first two rows. The Georgian regressions in Appendix B.2 do not identify either adjustment.
+*Calibration.* Adler, Lisack, and Mano (2015, p. 5 and table A11, column 4) scale changes in central bank net foreign assets by trend dollar GDP. I scale Georgian transactions by fixed annual GDP. The aggressive case uses their estimated impact of 1.913 log percentage points and reported 20-month half-life. I halve both for the central case and assume one-quarter of the impact and a three-month half-life for the conservative case.
 
-At the same initial impact, the geometric approximation implies slower decay over the first three months. Three months after a purchase of 1 percent of GDP, the aggressive response is 1.724 log percentage points, compared with 1.510 using the published lags.[^direct-lags] The corresponding September gains in Table B4 are 29.17 and 26.46 percent. This comparison uses only the exchange-rate coefficients from (B3). Sales and interest rates remain common to both paths.
+*Decay.* At the same initial impact, the published lag coefficients imply faster decay over the first three months. A purchase of 1 percent of GDP leaves a depreciation of 1.510 log percentage points at month three, compared with 1.724 under the aggressive calibration.[^direct-lags] Replacing the geometric weights with those implied by the exchange-rate equation in (B3) lowers the September gain from 29.17 to 26.46 percent.
 
 [^direct-lags]: Using the rounded coefficients in (B3), I set $w_0=b_0$ and $w_h=\rho w_{h-1}+b_h$ for $h\geq1$, with $b_h=0$ after month three. Counting the purchase month as lag zero, the [resulting weights](../reports/r3_reopen_2026_11_16/external_kernels.csv) first fall below half the initial response at lag 19. The aggressive calibration uses the authors’ reported 20 months.
 
-The largest [monthly net purchase](../data/derived/r3_fx_response/monthly.csv) relative to annual GDP in 2020–24 was 1.05 percent in April 2023. Seven episode months exceeded that share on the 2024 denominator, reaching 1.85 percent in May 2026. The cross-country proxy reached 3.77 percent (Adler, Lisack, and Mano 2015, table 1). That maximum cannot establish whether the marginal effect of a purchase remains constant after several months of large purchases in Georgia.
+*Scale.* The largest [monthly net purchase](../data/derived/r3_fx_response/monthly.csv) in 2020–24 was 1.05 percent of annual GDP in April 2023. Seven episode months exceeded that share on the 2024 denominator, peaking at 1.85 percent in May 2026. The cross-country proxy reached 3.77 percent (Adler, Lisack, and Mano 2015, table 1). A single monthly maximum cannot establish whether the marginal effect remains constant after repeated large purchases.
 
-#### B.5 Inflation and monetary policy feedback
+#### B.5 How expected monetary easing offsets appreciation
 
-When appreciation lowers forecast inflation, the prospect of monetary easing offsets part of the appreciation. Let $\tilde d_t$ denote the gap in log GEL per dollar when policy responds, in log percentage points. Let $r_t$ and $\pi_t$ denote the gaps in the annual policy rate and twelve-month headline inflation, in percentage points. Gaps are zero through December 2024. I subtract the observed path from the simulated path under suspension. For future months I compare the two conditional forecasts.
+Appreciation lowers forecast inflation in the central case. The prospect of lower interest rates on lari assets then offsets part of the appreciation.
 
-I use one-year interest parity to translate expected rate differences into an adjustment to the direct effect $d_t$ in (B4). Holding the foreign rate, terminal currency value and additional risk premium common gives
+Let $\tilde d_t$ be the gap in log GEL per dollar with monetary feedback, in log percentage points. Let $r_t$ and $\pi_t$ denote gaps in the annual policy rate and twelve-month headline inflation, in percentage points. Gaps are zero through December 2024. Through September 2026 I subtract the observed path from the simulated path under suspension. Thereafter I compare conditional forecasts.
+
+*Exchange rate.* I use one-year interest parity to adjust $d_t$ in (B4), holding the foreign rate, terminal currency value, and additional risk premium common. With $\mathbb E_t$ denoting month-end expectations, the adjusted gap is
 
 $$
 \text{(B5)}\qquad
 \tilde d_t=d_t-\frac{1}{12}\sum_{j=0}^{11}\mathbb E_t r_{t+j}.
 $$
 
-A rate gap of −1 percentage point for six months and zero thereafter raises the quote by 0.5 log percentage points relative to (B4). Market expectations $\mathbb E_t$ incorporate purchases through month-end.
+A rate gap of −1 percentage point for six months and zero thereafter raises the lari price of a dollar by 0.5 log percentage points relative to (B4).
 
-For any monthly series $z$, let $A_W(z)_t=W^{-2}\sum_{a=1}^{W}\sum_{b=0}^{W-1}z_{t-a-b}$. These triangular weights imply a mean lag of $W$ months. I assume mean lags of 21 months for exchange-rate pass-through and 18 months for the effect of interest rates through domestic demand. With coefficients $\kappa$ and $\eta$, respectively, the inflation gap is
+*Inflation.* For a monthly series $z$, define $A_W(z)_t=W^{-2}\sum_{a=1}^{W}\sum_{b=0}^{W-1}z_{t-a-b}$. The triangular weights cover lags 1 through $2W-1$ with mean $W$. I assume mean lags of 21 months for exchange-rate pass-through and 18 for domestic demand. With coefficients $\kappa$ and $\eta$, respectively, the inflation gap is
 
 $$
 \text{(B6)}\qquad
 \pi_t=\kappa\left[A_{21}(\tilde d)_t-A_{21}(\tilde d)_{t-12}\right]-\eta A_{18}(r)_t.
 $$
 
-Even a permanent appreciation ceases to affect annual inflation once both price levels in the twelve-month comparison fully reflect it.
+Even a permanent appreciation stops lowering annual inflation once prices in both months of the twelve-month comparison fully reflect it. Lower rates raise inflation through domestic demand.
 
-I adapt the NBG’s forecast rule (National Bank of Georgia 2021, pp. 18–19), holding the inflation target, neutral rate, output gap and discretionary shocks common. Let $\phi$ denote the assumed long-run response to forecast inflation. At a meeting $m$ months after the previous decision, the rule places weight $a_m=0.75^{m/3}$ on the previous rate gap, so that
+*Policy decisions.* I adapt the NBG’s forecast rule (National Bank of Georgia 2021, pp. 18–19), holding the inflation target, neutral rate, output gap, and discretionary shocks common. Let $\phi$ denote the long-run response to forecast inflation. At a meeting $m$ months after the previous decision, the rule puts weight $a_m=0.75^{m/3}$ on the previous rate gap, so that
 
 $$
 \text{(B7)}\qquad
 r_t=a_m r_{t-1}+(1-a_m)\phi\,\mathbb E_{t-1}\pi_{t+12}.
 $$
 
-I assume the committee observes purchases through the preceding month. Between meetings $r_t=r_{t-1}$. I solve (B5)–(B7) jointly as each month’s purchases become known, allowing past effects to decay and setting future purchase surprises to zero.[^feedback-calendar]
+Between meetings $r_t=r_{t-1}$. I assume the committee uses purchases through the preceding month and markets incorporate current purchases by month-end. The March 2025 purchase thus affects the March exchange rate, while the policy rate in the central case first responds in May.
 
-[^feedback-calendar]: I use the 14 meeting dates in the episode (National Bank of Georgia 2026j). After September 2026 I assume meetings in February, March, May, June, July, September, October and December. Extending each projection from 180 to 300 months changes no reported digit.
+I solve (B5)–(B7) jointly as each month’s purchases become known. Each forecast lets past effects decay and sets future purchase surprises to zero.[^feedback-calendar]
 
-Abel (2024, para. 10 and figure 11) estimates that a tightening of 100 basis points lowers Georgian inflation by about 0.8 percentage points at its peak around the eighth quarter. He attributes roughly half the decline to the exchange rate. I impose the same initial tightening in January 2025 and multiply the rate gap by $a_m$ at each subsequent meeting. Setting $\eta=0.97396$ then yields a decline of 0.4 percentage points through domestic demand alone at month 24. When I instead allow later decisions to respond to inflation, the total decline in the central simulation peaks at 0.294 percentage points in month 21, well below Abel’s estimate.
+[^feedback-calendar]: I use the 14 meeting dates in the episode (National Bank of Georgia 2026j). After September 2026 I assume meetings in February, March, May, June, July, September, October, and December. Extending each projection from 180 to 300 months changes no reported digit.
 
-Abel, Huang, Kolasa, and Linde (2025, para. 19, n. 2 and figure 13) estimate pass-through from a depreciation driven by risk sentiment. The NBG reports weaker pass-through from appreciation (National Bank of Georgia 2021, para. 117). Neither source identifies pass-through under suspension. I scale an isolated January 2025 shock to raise dollars per lari by 10 percent on impact, including the policy response. The direct effect decays at the half-life in Table B4. I choose $\kappa$ to match each assumed two-year inflation response in Table B5 and retain it when holding rates fixed.
+*Domestic demand.* Abel (2024, para. 10 and figure 11) estimates that a 100-basis-point tightening lowers Georgian inflation by about 0.8 percentage points at its peak around the eighth quarter. He attributes roughly half the decline to the exchange rate.
+
+To calibrate the other half, I raise the rate one percentage point in January 2025 and multiply the gap by $a_m$ at each later meeting. With $\eta=0.97396$, domestic demand alone lowers inflation by 0.4 points at month 24. When later decisions respond to inflation, the total decline in the central model peaks at 0.294 percentage points in month 21, well below Abel’s estimate.
+
+*Exchange-rate pass-through.* Abel, Huang, Kolasa, and Linde (2025, para. 19, n. 2 and figure 13) estimate that a 10 percent depreciation driven by risk sentiment raises inflation by about 0.5 percentage points after two years. The NBG reports weaker pass-through from appreciation (National Bank of Georgia 2021, para. 117).
+
+I scale an isolated January 2025 shock to raise dollars per lari by 10 percent on impact, including monetary feedback. The direct effect decays at the half-life in Table B4. I choose $\kappa$ to match each assumed two-year inflation response in Table B5 and retain it when holding rates fixed.
 
 **Table B5. Calibration and simulated September 2026 outcomes under suspension**
 
@@ -906,28 +926,34 @@ Abel, Huang, Kolasa, and Linde (2025, para. 19, n. 2 and figure 13) estimate pas
 | Effect of expected rates $\tilde d_t-d_t$ (log pp) | 0.000 | 0.328 | 1.715 |
 | Month-end GEL per dollar | 2.5367 | 2.3558 | 2.0517 |
 
-*Notes.* The last four rows simulate suspension of minimum purchases with sales unchanged and lari liquidity supplied at the simulated rate. The observed policy rate was 8.25 percent and the quote was 2.6051. Compounding twelve monthly price relatives gives annual inflation of 5.57 percent.
+*Notes.* The first row refers to the isolated appreciation, with January 2025 as month zero. The last four rows simulate suspension with sales unchanged and lari liquidity supplied at the simulated rate. The observed policy rate was 8.25 percent and the quote was 2.6051 GEL per dollar. Compounding twelve monthly price relatives gives annual inflation of 5.57 percent.
 
 *Sources.* National Bank of Georgia (2026c, table ExRD, 2026e, table FEX, and 2026j) and National Statistics Office of Georgia (2026, Georgia worksheet, row 5). [Calibration](../reports/r3_policy_feedback/calibration.csv) · [Monthly forecasts and outcomes](../reports/r3_policy_feedback/monthly.csv) · [Impulse responses](../reports/r3_policy_feedback/impulses.csv)
 
-At the September 9, 2026 meeting, the central forecast of inflation twelve months ahead is 0.358 percentage points below baseline. With $m=2$ since the July decision, (B7) gives a rate gap of −0.275 percentage points. By month-end, expected easing raises the simulated quote from 2.3481 to 2.3558. The simulated September inflation gap of −0.166 percentage points combines a contribution of −0.190 from appreciation and +0.024 from domestic demand. Appendix D.3 derives the corresponding price-level difference.
+*September 2026.* At the September 9 meeting the committee uses purchases through August. In the central simulation, its forecast of inflation twelve months ahead is 0.358 percentage points below baseline. Two months after the July decision, (B7) widens the rate gap from −0.219 to −0.275 points.
 
-#### B.6 Sensitivity and reversal conditions
+The month-end quote also incorporates September purchases. Expected easing adds 0.328 log percentage points to the direct gap of −10.388, raising the simulated rate from 2.3481 to 2.3558 GEL per dollar. Appreciation lowers annual inflation by 0.190 percentage points and domestic demand adds back 0.024, leaving a decline of 0.166 points. Appendix D.3 derives the price-level difference.
 
-Under the central assumptions about persistence and monetary transmission, the sign of the September gain follows from the assumed sign of the purchase effect. Equations (B4)–(B7) are linear in the gaps. Multiplying the central impact $\beta$ by $c$ therefore scales the log exchange-rate gap, inflation gap and policy-rate gap by $c$ in every month.
+#### B.6 Which assumptions can reverse the September result?
 
-Let $T$ denote September 2026 and $D=-\tilde d_T=10.0601$ the central appreciation in log percentage points. To isolate the reversal threshold, I add a depreciation of $u$ log percentage points to the simulated quote at the September close, holding the policy path for each $c$ fixed. The percentage gain in dollars per lari relative to the observed quote is
+Shortening the assumed half-life from ten months to three cuts the September gain in dollars per lari from 10.58 to 5.32 percent. Across ten alternative assumptions about price adjustment and monetary transmission that leave the direct response intact, the gain ranges from 10.37 to 10.95 percent (Table B6).
+
+*Impact and reversal.* At the central values for persistence and monetary transmission, equations (B4)–(B7) are linear in the gaps. Multiplying the impact $\beta$ by $c$ scales $\tilde d_t$, $\pi_t$, and $r_t$ by $c$ in every month.
+
+Let $T$ denote September 2026 and $D=-\tilde d_T=10.0601$ the central appreciation in log percentage points. For each $c$, I hold the simulated policy path fixed and add a depreciation of $u$ log percentage points at the September close. The percentage gain in dollars per lari is
 
 $$
 \text{(B8)}\qquad
 g_T(c,u)=100\left[\exp\!\left(\frac{cD-u}{100}\right)-1\right].
 $$
 
-The gain vanishes at $u=cD$ and becomes negative above that threshold. With $u=0$, halving and doubling the impact alone give gains of 5.16 and 22.29 percent, respectively. Reversing the sign ($c=-1$) reverses the log gap exactly. Converting back to percentages turns the central gain of 10.58 percent into a loss of 9.57 percent. An anticipated change in the currency premium could also affect earlier exchange rates and policy decisions. Its size remains unidentified.
+The gain vanishes at $u=cD$ and reverses above it. An unanticipated depreciation of 10.0601 log percentage points would therefore erase the central gain. An anticipated increase in the premium for holding lari could also affect earlier exchange rates and decisions. Its size remains unknown.
 
-*Diminishing marginal effects.* I also allow the marginal effect of purchases to fall as net buying accumulates. Let $N_t^j$ denote net purchases on the observed path ($j=O$) or under suspension ($j=S$). I measure purchases and nominal GDP $G_t$ in millions of dollars, using each year’s GDP through 2024 and 2024 GDP thereafter. Starting from zero in December 2019, I accumulate net purchases as $s_t^j=2^{-1/10}s_{t-1}^j+100N_t^j/G_t$. The two paths coincide through December 2024.
+With $u=0$, halving or doubling the impact alone gives gains of 5.16 or 22.29 percent. Reversing the sign ($c=-1$) reverses the log gap exactly. The exponential conversion turns a gain of 10.58 percent into a loss of 9.57 percent.
 
-The largest absolute value of $s_t^O$ in 2020–24 was $K=4.66$ percent of GDP, attained during net selling in January 2021. I impose the same threshold on purchases and sales. The direct gap becomes
+*Diminishing marginal effects.* Let $N_t^j$ denote net purchases on the observed path ($j=O$) or under suspension ($j=S$). I measure purchases and annual GDP $G_t$ in millions of dollars, using each year’s GDP through 2024 and 2024 GDP thereafter. Starting from zero in December 2019, I accumulate net purchases with a ten-month half-life, $s_t^j=2^{-1/10}s_{t-1}^j+100N_t^j/G_t$. The paths coincide through December 2024.
+
+The largest absolute value of $s_t^O$ in 2020–24 occurred during net selling in January 2021. I use its magnitude, $K=4.66$ percent of GDP, as a common threshold for purchases and sales. The direct gap becomes
 
 $$
 \text{(B9)}\qquad
@@ -939,9 +965,9 @@ s & |s|\le K,\\
 \end{cases}
 $$
 
-Beyond $K$ the marginal effect falls to $K/|s|$ of its initial value. The weighted sum of observed net purchases first exceeds $K$ in December 2025. By September 2026, $s_T^O=10.81$, so the marginal effect is 43 percent of its initial value under (B9). Historical transactions determine $K$. I assume the rate at which the marginal effect declines beyond it.
+Beyond $K$, I assume the marginal effect falls to $K/|s|$ of its initial value. The observed weighted sum first exceeds $K$ in December 2025 and reaches 10.81 percent of GDP in September 2026. The marginal effect then stands at 43 percent of its initial value.
 
-Table B6 varies the direct effect of purchases in the first four alternatives. The remaining ten retain the central direct effect and vary price adjustment or monetary transmission. Across these ten alternatives the September gain ranges from 10.37 to 10.95 percent.
+In each forecast, I let the two weighted sums decay separately before applying $f$. With diminishing effects the September gain falls to 8.29 percent.
 
 **Table B6. Sensitivity of the simulated lari, inflation and policy rate under suspension**
 
@@ -963,11 +989,13 @@ Table B6 varies the direct effect of purchases in the first four alternatives. T
 | Policy response $\phi=1.1$ | 2.3543 | 10.65 | 4.73 | −0.173 | −0.218 |
 | Policy response $\phi=2.0$ | 2.3572 | 10.52 | 4.67 | −0.159 | −0.335 |
 
-*Notes.* All columns refer to September 2026 except the mean gain, which weights the 21 month-ends equally. Gains are relative to observed dollars per lari at each date. The last two columns give suspension less observed, in percentage points. Each row removes minimum purchases, retains sales and sets $u=0$. Expectations and liquidity provision follow Appendix B.5. The parity horizon changes the number of expected rates in (B5), keeping the divisor at twelve. Faster pass-through reduces the mean exchange-rate lag in (B6) from 21 to 15 months. Recalibrating $\kappa$ from 0.15528 to 0.23808 preserves the two-year inflation response in Table B5.
+*Notes.* Each row removes minimum purchases, retains sales, and sets $u=0$. All columns refer to September 2026 except the mean gain, which weights the 21 month-ends equally. Gains are relative to observed dollars per lari at each date. The last two columns give suspension less observed in percentage points. Expectations and liquidity provision follow Appendix B.5. Changing the parity horizon varies the number of expected rates in (B5) while keeping the divisor at twelve. Faster pass-through reduces the mean exchange-rate lag in (B6) from 21 to 15 months. Recalibrating $\kappa$ from 0.15528 to 0.23808 preserves the two-year inflation response in Table B5.
 
 *Sources.* National Bank of Georgia (2025b and 2026c, table ExRD, 2026e, table FEX, and 2026j) and World Bank (2026, series NY.GDP.MKTP.CD). [Net purchases and GDP](../reports/r3_reopen_2026_11_16/model_panel.csv) · [Central results](../reports/r3_policy_feedback/endpoints.csv) · [Alternative assumptions](../reports/r3_policy_feedback/sensitivities.csv) · [Reversal thresholds](../reports/r7_synthesis/fx_reversals.csv)
 
-Two distinct restrictions produce the same September quote of 2.3481. Without pass-through to prices, the inflation forecast and the policy rate remain unchanged. When I omit only the parity term in (B5), the committee sets the rate 0.284 percentage points below the observed rate, but expected easing no longer affects the quote.
+Two restrictions give the same September rate of 2.3481 GEL per dollar. Without pass-through to prices, forecast inflation and the policy rate remain unchanged. When I omit only the interest parity term, the policy rate is 0.284 percentage points below the observed rate, but expected easing no longer affects the quote.
+
+The difference between Tables B3 and B6 is clearest when purchases have no direct effect. In the rejected model, past intervention still enters the policy rule, giving 2.4807 GEL per dollar under suspension. In (B4)–(B7), purchases affect policy only through the exchange rate and inflation. Setting $\beta=0$ therefore restores the observed rate of 2.6051.
 
 ### Appendix C. Reserve liquidity and financing
 
