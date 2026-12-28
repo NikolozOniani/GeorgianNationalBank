@@ -515,37 +515,43 @@ World Bank and International Monetary Fund. 2026. *Quarterly External Debt Stati
 
 ### Appendix A. Measurement and the IMF comparison
 
-#### A.1 Data sources, definitions, and measurement conventions
+#### A.1 From monthly net flows to gross purchases and sales
 
-I match the NBG’s US dollar worksheets by calendar month. For February 2025, the worksheet for commercial banks’ purchases lists February 28 and the worksheet for their sales lists February 1 (National Bank of Georgia 2026e, table FEX, row 118). Neither date identifies when a trade occurred or settled.
+I measure the NBG’s net dollar purchases outside auctions, $n_t$, by reversing the sign of the commercial banks’ net purchases from the NBG (National Bank of Georgia 2026e, table FEX, purchase worksheet, column D, rows 117–137). Flows are in millions of US dollars. Months run from January 2025 ($t=1$) to September 2026 ($t=T=21$).
 
-Let $P_t$ and $S_t$ denote the NBG’s gross purchases and sales outside auctions in month $t$, in millions of US dollars. I obtain the NBG’s net purchases $n_t=P_t-S_t$ by reversing the sign of the banks’ reported net purchases from the NBG outside auctions (National Bank of Georgia 2026e, table FEX, purchase worksheet, column D, rows 117–137). Let $h_t$ denote the smaller of the two gross flows. The pairs consistent with $n_t$ are
+The worksheet dates identify reporting months. For February 2025, the banks’ purchase worksheet lists February 28 and the sales worksheet lists February 1 (National Bank of Georgia 2026e, table FEX, row 118). I match the series by calendar month. Neither date establishes when trades occurred or settled.
+
+Let $P_t$ and $S_t$ denote the NBG’s gross purchases and sales outside auctions. The disclosure fixes the difference $n_t=P_t-S_t$. Let $h_t=\min\{P_t,S_t\}$ denote the amount traded in both directions. Every pair consistent with the disclosure satisfies
 
 $$
 \text{(A1)}\qquad
 P_t=\max\{n_t,0\}+h_t,\qquad S_t=\max\{-n_t,0\}+h_t,\qquad h_t\geq 0.
 $$
 
-The net flow leaves $h_t$ unidentified. For example, the zero net flows in January and February 2025 permit equal positive purchases and sales in either month. The reference simulation sets $h_t=0$ throughout. Table 1, panel A, sums the monthly minima because netting across months would offset the March 2026 sale against purchases in other months.
+The smallest possible purchase is $P_t^{\min}=\max\{n_t,0\}$. Adding the same amount to purchases and sales leaves $n_t$ unchanged. The zero balances in January and February 2025, for instance, permit equal purchases and sales of any size.
 
-I use the official rate in lari per dollar valid on each month’s last calendar day, starting December 31, 2024 (National Bank of Georgia 2025b, 2026c, table ExRD). This observed rate serves as a proxy for the undisclosed execution prices.
+The reference simulation sets $h_t=0$ in every month. Summing the monthly minima gives USD 5,819.35 million in purchases and USD 16.20 million in sales (Table 1, panel A). Netting across months would obscure the March 2026 sale that continues under suspension.
 
-I convert month-end gross reserves from thousands to millions of US dollars (National Bank of Georgia 2026d, table OIR). For each quarter through June 2026, I measure the stock change between successive quarter-ends and sum monthly net purchases. In the balance of payments, a positive entry for reserve assets denotes a net acquisition (National Bank of Georgia 2026b, table BOP-6, row 39).
+*Valuation and liquidity.* I proxy execution prices with the official exchange rate in lari per dollar on the last calendar day of each month, starting December 31, 2024 (National Bank of Georgia 2025b, 2026c, table ExRD).
 
-The IMF comparison uses gross reserves. For the baseline payment test in Section 4, I add currency, deposits, and securities at reported values (National Bank of Georgia 2026f, table RT, sec. I.A). A negative balance on other reserve assets reduces this sum. A positive balance adds nothing. The test assumes conversion into the payment currency by the due date.
+The IMF comparison uses gross reserves. The baseline payment test in Section 4 counts currency, deposits, and securities at reported values, assuming conversion into the required currency by each due date. I deduct negative balances on other reserve assets and exclude positive balances (National Bank of Georgia 2026f, table RT, sec. I.A).
 
-*Offsetting purchases and sales.* Suppose $h_t=h$ in (A1) each month. Observed net purchases are unchanged. Complete suspension now removes an extra $h$ million dollars per month while all sales continue. Let $A_t^S$ be usable assets at month-end $t$ under the reference suspension, in millions of dollars. With the common dollar yields in (C4), each dollar removed in month $j$ would be worth $f_j/f_t$ at the end of month $t\geq j$. The largest constant $h$ consistent with nonnegative usable balances at all month-ends is
+*Offsetting trades under suspension.* Set $h_t=h$ in (A1). Under suspension, the additional sales reduce usable assets by $h$ million dollars each month plus forgone earnings. Let $A_t^S$ be usable assets at month-end $t$ under the reference suspension, in millions of dollars. With the yields in (C4), a dollar bought in month $j$ is worth $f_j$ in September 2026 and $f_j/f_t$ at month-end $t\geq j$.
+
+With a zero operating floor and no outside financing, the NBG can sustain all sales if $h\sum_{j=1}^{t}(f_j/f_t)\leq A_t^S$ at every month-end. The largest such $h$ is
 
 $$
 \text{(A1a)}\qquad
 h_{\max}=\min_{1\leq t\leq T}\frac{A_t^S f_t}{\sum_{j=1}^{t} f_j}.
 $$
 
-At $h=25$, suspension removes USD 6,344.35 million in purchases over 21 months. Usable assets in September fall from USD 684.78 million to USD 142.75 million. September sets the limit at approximately USD 31.58 million of additional purchases and the same amount of sales each month. This limit applies to the ability to continue sales under suspension with a zero operating floor and no outside financing. Actual two-way turnover remains unobserved. [Monthly balances and limits on offsetting trades](../reports/r7_synthesis/monthly_accounts.csv)
+September 2026 sets the limit at about USD 31.58 million a month in each direction. At $h=25$, suspension removes USD 6,344.35 million in purchases over 21 months and leaves USD 142.75 million usable in September, down from USD 684.78 million. The limit applies to financing the retained sales under suspension. The disclosures themselves place no ceiling on two-way trading. [Monthly balances and limits on offsetting trades](../reports/r7_synthesis/monthly_accounts.csv)
 
-#### A.2 Stock–flow reconciliation and residual discrepancies
+#### A.2 Reconciling market purchases with reserve growth
 
-In the first quarter of 2025, the NBG bought USD 101.70 million net in the domestic market while gross reserves fell by USD 137.77 million (Table A1). For quarter $q$, let $M_q$ denote net market purchases, $T_q$ net acquisitions of reserve assets in the balance of payments, and $\Delta R_q$ the change in gross reserves, all in millions of US dollars. I decompose the gap between reserve growth and net purchases as
+In 2025Q1, the NBG bought USD 101.70 million net in the domestic market while gross reserves fell by USD 137.77 million (Table A1). Reconciling the two requires a separate measure of reserve transactions.
+
+For quarter $q$, let $M_q$ be the sum of monthly net market purchases. I convert gross reserves from thousands to millions of US dollars and calculate $\Delta R_q$ as the change between successive quarter-ends. Let $T_q$ denote reserve transactions in the balance of payments, positive for net acquisitions. In millions of US dollars, the gap between reserve growth and market purchases is
 
 $$
 \text{(A2)}\qquad
@@ -554,7 +560,7 @@ $$
 +\underbrace{(\Delta R_q-T_q)}_{\text{stock–flow residual}}.
 $$
 
-The first residual includes government flows and any differences in timing or coverage between the two transaction series. The second combines valuation effects, other changes in volume, and revisions. In 2025Q1, the negative transaction residual more than offset both market purchases and the positive stock–flow residual.
+The first residual captures government flows and any differences in timing or coverage between the transaction series. The second combines valuation effects, other volume changes, and revisions. In 2025Q1, reserve transactions fell USD 385.16 million short of market purchases. The positive stock–flow residual of USD 145.70 million offset only part of that difference.
 
 **Table A1. Net market purchases and changes in gross reserves, 2025Q1–2026Q3**
 
@@ -568,32 +574,38 @@ The first residual includes government flows and any differences in timing or co
 | 2026Q2 | 1,578.73 | 969.33 | 806.31 | −609.40 | −163.01 |
 | 2026Q3 | 1,292.27 | — | 1,044.02 | — | — |
 
-*Notes.* Differences use unrounded amounts. In 2026Q3, reserve growth fell short of net purchases by USD 248.25 million. Dashes mark entries that cannot be determined without that quarter’s balance of payments.
+*Notes.* Differences use unrounded amounts. Net purchases exceeded reserve growth by USD 248.25 million in 2026Q3. The available balance of payments ends in June 2026, leaving the three entries marked with dashes undetermined.
 
 *Sources.* Market purchases come from National Bank of Georgia (2026e, table FEX), reserve transactions from the balance of payments (2026b, table BOP-6, row 39), and stocks from the official reserve assets series (2026d, table OIR).[^quarterly-reserves]
 
 [^quarterly-reserves]: The [quarterly reconciliation](../reports/r1_2026_11_10/reserve_flow_bridge.csv) runs through June 2026. The [monthly stock changes and net purchases](../reports/r1_2026_11_10/monthly_reserve_bridge.csv) extend through September.
 
-For 2025, reserve transactions fell short of market purchases by USD 1,224.73 million. The NBG’s approximate government flows imply a net outflow of USD 1,270.7 million (National Bank of Georgia 2026a, p. 48). The spending figure is too imprecise to establish the sign of the remainder in Table 1. Holding other entries fixed, spending of about USD 1.554 billion would eliminate the USD 46 million remainder and still round to the reported USD 1.6 billion.
+*Government flows.* In 2025, reserve transactions fell USD 1,224.73 million short of market purchases. Government inflows of about USD 329.3 million and spending of about USD 1.6 billion imply a net outflow of USD 1,270.7 million (National Bank of Georgia 2026a, p. 48). Holding other flows fixed, spending of about USD 1.554 billion would eliminate the USD 46 million remainder in Table 1 and still round to USD 1.6 billion. The reported precision leaves the sign of the remainder unresolved.
 
-The balance of payments separately reports USD 153.30 million of interest on reserve assets as primary income in 2025 (National Bank of Georgia 2026b, detailed presentation, rows 377–379). This portfolio total does not identify earnings on that year’s purchases.
+*Reserve income.* The USD 153.30 million of interest on reserve assets recorded as primary income in 2025 covers the whole portfolio (National Bank of Georgia 2026b, detailed presentation, rows 377–379, cell EA379). Appendix C.5 values the income on new purchases separately.
 
-For monetary gold, the balance of payments reports zero net transactions in each quarter of 2025 (National Bank of Georgia 2026b, detailed presentation, row 838). I therefore subtract the rise in the statistical gold stock, USD 403.583 million, from the USD 502.957 million stock–flow residual. The accounts do not identify how much of the remaining USD 99.374 million reflects exchange-rate movements. Using the audited increase instead would raise the remainder by USD 0.402 million because the two sources value the opening stock differently (National Bank of Georgia 2026a, financial statements, note 8, and 2026d, table OIR).
+*Monetary gold.* The balance of payments records zero net gold transactions in each quarter of 2025 (National Bank of Georgia 2026b, detailed presentation, row 838, cells DW838–DZ838). The NBG’s reserve statistics show a USD 403.583 million rise in the value of gold holdings. The entire increase enters the USD 502.957 million stock–flow residual. The accounts do not isolate the share of the remaining USD 99.374 million due to exchange-rate movements.
 
-In 2026Q2, net acquisitions of monetary gold totaled USD 100.00 million while the value of the NBG’s gold holdings fell by USD 43.52 million (National Bank of Georgia 2026b, detailed presentation, row 838, and 2026d, table OIR, rows 370 and 373). Gold thus accounted for USD 143.52 million of the USD 163.01 million by which reserve transactions exceeded reserve growth.
+Using the audited increase in gold instead would raise the remainder by USD 0.402 million. The two sources value the opening stock differently (National Bank of Georgia 2026a, financial statements, note 8, and 2026d, table OIR).
 
-#### A.3 Reconstruction of the IMF reserve-adequacy denominators
+In 2026Q2, the NBG acquired USD 100.00 million of gold net while its holdings fell in value by USD 43.52 million (National Bank of Georgia 2026b, detailed presentation, row 838, cell EC838, and 2026d, table OIR, rows 370 and 373). Gold therefore accounts for USD 143.52 million of the USD 163.01 million by which reserve transactions exceeded reserve growth.
 
-The two reconstructions in Table A2 differ only in the definition of broad money. Let $X$ denote exports of goods and services during 2025, $B$ broad money, $L$ portfolio and other investment liabilities, and $D$ principal due within one year on those liabilities. I measure stocks at December 31, 2025, and express all amounts in millions of US dollars. I apply the IMF’s weights for floating exchange rates (International Monetary Fund 2016, para. 19) to obtain the denominator
+#### A.3 Reconstructing Georgia’s reserve coverage at end-2025
+
+Georgia held USD 6,159.28 million in gross reserves on December 31, 2025 (National Bank of Georgia 2026d, table OIR). Against the reconstructed ARA metric, that stock provides 96.70 percent coverage with lari broad money (M2). Including foreign-currency deposits (M3) raises the denominator by USD 422.59 million and lowers coverage by 6.02 percentage points to 90.68 percent (Table A2).
+
+*Weights and maturities.* Let $X$ denote 2025 exports of goods and services, $B$ broad money, $L$ portfolio and other investment liabilities, and $D$ principal on those liabilities due within one year. I measure stocks at year-end and express all amounts in millions of US dollars. Applying the IMF’s weights for floating exchange rates (International Monetary Fund 2016, para. 19) gives
 
 $$
 \text{(A3)}\qquad
 A(B)=0.05X+0.05B+0.30D+0.15(L-D).
 $$
 
-Subtracting $D$ from $L$ prevents the same principal from receiving both weights. At fixed $L$, moving USD 100 million of principal inside the one-year horizon raises the denominator by USD 15 million.
+Subtracting $D$ from $L$ assigns each dollar of principal a single weight. At fixed $L$, shifting USD 100 million inside the one-year horizon raises its weight from 15 to 30 percent and adds USD 15 million to the denominator.
 
-I use scheduled principal payments to approximate short-term debt by remaining maturity. For 2025Q4, the supplementary maturity series records zero for Georgia, while the sector schedules sum to USD 7,811.56 million, matching the published total due within a year (World Bank and International Monetary Fund 2026, table 4 and supplementary series). Excluding USD 375.15 million of intercompany lending classified as direct investment leaves USD 7,436.41 million in $D$. Portfolio liabilities were USD 2,968.74 million and other investment liabilities USD 21,675.29 million (National Bank of Georgia 2026i, table IIP-6, rows 211 and 254). The 15 percent weight therefore applies to USD 17,207.62 million.
+I use scheduled principal payments to approximate short-term debt by remaining maturity. For 2025Q4, the supplementary maturity series reports zero for Georgia. The sector schedules sum to USD 7,811.56 million, matching the published total due within a year (World Bank and International Monetary Fund 2026, table 4 and supplementary series). Excluding USD 375.15 million of intercompany lending classified as direct investment leaves $D$ at USD 7,436.41 million.
+
+Portfolio liabilities totaled USD 2,968.74 million and other investment liabilities USD 21,675.29 million (National Bank of Georgia 2026i, table IIP-6, rows 211 and 254). After subtracting $D$, USD 17,207.62 million receives the 15 percent weight.
 
 **Table A2. Contributions to Georgia’s reserve-adequacy denominator at end-2025**
 
@@ -606,36 +618,40 @@ I use scheduled principal payments to approximate short-term debt by remaining m
 | Remaining liabilities | 17,207.62 | 15 | 2,581.14 | 2,581.14 |
 | **Denominator** | | | **6,369.80** | **6,792.38** |
 
-*Notes.* A dash marks the excluded monetary aggregate. I convert M2 (GEL 34,902.00 million) and M3 (GEL 57,680.22 million) at the closing rate of 2.6951 lari per dollar. Totals and differences use unrounded inputs.
+*Notes.* I convert M2 (GEL 34,902.00 million) and M3 (GEL 57,680.22 million) at the closing rate of 2.6951 GEL per dollar. Dashes mark the excluded aggregate. Totals and differences use unrounded inputs.
 
 *Sources.* Exports come from National Bank of Georgia (2026b, table BOP-6, row 8), monetary aggregates from its monetary statistics (2026h, table M2.1, row 366), and the exchange rate from its daily series (2025b, table ExRD). I combine the NBG’s international investment position (2026i, table IIP-6) with the debt schedule from the World Bank and International Monetary Fund (2026, table 4).[^ara-schedule]
 
 [^ara-schedule]: The [sector schedules](../reports/r2_2026_11_11/one_year_principal.csv) and [weighted components](../reports/r2_2026_11_11/ara_components.csv) give the inputs to Table A2.
 
-Dividing gross reserves of USD 6,159.28 million (National Bank of Georgia 2026d, table OIR) by $A(B)$ gives coverage of 96.70 percent with M2 and 90.68 percent with M3. Including foreign-currency deposits raises the denominator by USD 422.59 million and lowers coverage by 6.02 percentage points.
+*Published ratios.* The IMF’s April 2026 DataMapper figure of 94.85 percent lies between the two reconstructions (International Monetary Fund 2026a). Both reconstructions fall below the IMF staff estimate of 100 percent (International Monetary Fund 2026b, table 1) and the NBG’s 104.8 percent (National Bank of Georgia 2026a, p. 47).
 
-The April 2026 IMF DataMapper figure of 94.85 percent lies between the two reconstructions (International Monetary Fund 2026a). The IMF staff report gives 100 percent (International Monetary Fund 2026b, table 1), and the NBG reports 104.8 percent (National Bank of Georgia 2026a, p. 47). Holding gross reserves fixed, the latter two ratios imply denominators about USD 211 million and USD 493 million below the M2 denominator, respectively. The choice between M2 and M3 alone cannot account for either figure.
+At the same reserve stock, the staff and NBG ratios imply denominators about USD 211 million and USD 493 million below the M2 denominator, respectively. Switching to M3 widens both gaps. The choice between M2 and M3 alone cannot explain either figure.
 
-The treatment of banks’ own liquidity can move coverage across 100 percent. At end-2025, banks held USD 2,499.01 million in short-term external assets comprising currency, deposits, and debt securities, against USD 3,875.57 million in short-term external deposit liabilities (National Bank of Georgia 2026i, table IIP-6, rows 48, 80, and 261). In a sensitivity test, I deduct the amount banks can use to meet these liabilities from the exposure weighted at 30 percent and leave the other components unchanged. At the same level of gross reserves, M3 coverage would rise to 95.98 percent if banks could use half those assets and to 101.93 percent if they could use all of them.[^ara-banks]
+*Banks’ own liquidity.* Banks held USD 2,499.01 million in short-term external assets comprising currency, deposits, and debt securities, against USD 3,875.57 million in short-term external deposit liabilities (National Bank of Georgia 2026i, table IIP-6, rows 48, 80, and 261).
+
+In a sensitivity test, I reduce the exposure weighted at 30 percent by the amount banks can use to meet these liabilities. Each dollar available to banks reduces the denominator by 30 cents. I hold the NBG’s gross reserves and all other components fixed. With M3, coverage rises to 95.98 percent if banks can use half the assets and to 101.93 percent if they can use all of them.[^ara-banks]
 
 [^ara-banks]: The [published ratios](../reports/r2_2026_11_11/ara_vintage_concordance.csv) do not establish whether either institution applied the adjustment in this [sensitivity calculation](../reports/r2_2026_11_11/bank_buffer_sensitivity.csv).
 
-#### A.4 Checks on the published reserve optimization equations
+#### A.4 What the published equations imply for optimal reserves
 
-At a 10 percent probability of a sudden stop, Cangul and Abel (2026, paras. 3 and 13) report optimal reserves of about 130 percent of ARA in the baseline model and 145–150 percent in the extended model. I normalize output to one and express rates as fractions.
+At a 10 percent probability of a sudden stop, Cangul and Abel (2026, paras. 3 and 13) report optimal reserves of about 130 percent of ARA in their baseline model and 145–150 percent in their extended model. I examine the marginal costs and benefits implied by their equations, normalizing output to one and expressing rates as fractions.
 
-*Baseline.* I measure reserves $x$, private external debt $b$, and the crisis loss before reserve use $g$ as shares of GDP. Let $\pi$ denote the crisis probability, $\tau$ the term premium on debt issued to finance reserves, and $\sigma$ the coefficient of relative risk aversion. Using the price factor in footnote 2, I interpret the baseline reserve ratio $x_0$ in Cangul and Abel (2026, para. 3) as
+*Baseline.* Let $x$ denote reserves, $b$ private external debt, and $g$ the output loss before reserve use, all as shares of GDP. Let $\pi$ be the probability of a sudden stop, $\tau$ the term premium on debt issued to finance reserves, and $\sigma$ relative risk aversion. Using the price factor in footnote 2, I interpret the baseline reserve ratio $x_0$ in Cangul and Abel (2026, para. 3) as
 
 $$
 \text{(A4)}\qquad
 x_0=b+g-1+\left[1+\frac{\tau}{\pi(1-\tau-\pi)}\right]^{-1/\sigma}.
 $$
 
-The baseline reserve ratio rises one for one with private external debt. The principal schedule in Table A2 cannot substitute for $b$ because it includes public debt and covers only the next twelve months. Reproducing the baseline requires the authors’ joint calibration of $b$, $g$, $\tau$, and $\sigma$ and the ARA denominator used to convert $x_0$ into coverage.
+I use $0<\pi<1$, $0\leq\tau<1-\pi$, and $\sigma>0$, so the price factor is positive. With no term premium, $x_0=b+g$. A positive premium reduces the desired stock. At any given premium, the reserve ratio rises one for one with private external debt.
 
-*Borrowing costs.* Write the sovereign spread as $s(x)=s_0-k\ln(1+x)$, where $s_0$ is the spread at zero reserves. Consistent with the authors’ numerical example, I express the coefficient of 5.75 percentage points as $k=0.0575$ (Cangul and Abel 2026, Annex I, pp. 10–11 and n. 1). An increase in reserves from 10 to 20 percent of GDP then lowers the model spread by $575\ln(1.20/1.10)\simeq 50.03$ basis points. The bond calculation in Section 5.5 uses this slope.
+The principal schedule in Table A2 includes public debt and covers only the next twelve months. It cannot supply $b$. Reproducing the baseline requires the joint calibration of $b$, $g$, $\tau$, and $\sigma$ for Georgia and the ARA denominator used to convert $x_0$ into coverage.
 
-In the borrowing cost model (Cangul and Abel 2026, Annex I, p. 10), the crisis loss is fixed. Consumption is $c_N=1-xs(x)$ in normal times and $c_C=1-g+x$ in a crisis. With positive consumption in both states and marginal utility $u'(c)=c^{-\sigma}$, differentiating expected utility $(1-\pi)u(c_N)+\pi u(c_C)$ gives the interior condition
+*Borrowing costs.* Write the sovereign spread as $s(x)=s_0-k\ln(1+x)$, with $s_0$ the spread at zero reserves. I use $k=0.0575$ for the authors’ coefficient of 5.75 percentage points (Cangul and Abel 2026, Annex I, pp. 10–11 and n. 1). Raising reserves from 10 to 20 percent of GDP then lowers the spread by $575\ln(1.20/1.10)\simeq 50.03$ basis points, consistent with their example. Section 5.5 uses this slope to estimate how suspension would have affected Georgia’s Eurobond proceeds.
+
+With a fixed crisis loss, consumption is $c_N=1-xs(x)$ in normal times and $c_C=1-g+x$ in a crisis (Cangul and Abel 2026, Annex I, p. 10). For positive consumption in both states and marginal utility $u'(c)=c^{-\sigma}$, differentiating expected utility $(1-\pi)u(c_N)+\pi u(c_C)$ gives the interior condition
 
 $$
 \text{(A5)}\qquad
@@ -643,9 +659,9 @@ $$
 =s(x)-\frac{kx}{1+x}.
 $$
 
-The last term captures the reduction in the cost of financing existing reserves. If reserves are unbounded and the spread has no floor, $s(x)$ eventually becomes negative and consumption grows without bound in both states. The objective then has no finite maximizer. The bounds used in the numerical exercise are unknown.
+The next dollar costs the spread $s(x)$ to finance and saves $kx/(1+x)$ on the existing stock. If reserves have no upper bound and the spread has no floor, $s(x)$ eventually turns negative. Consumption then grows without bound in both states. Under those assumptions, no finite reserve stock maximizes welfare. The bounds used in the numerical exercise remain unknown.
 
-*The numerical condition.* Cangul and Abel (2026, Annex I, p. 11) use $m/x$ in place of the marginal utility ratio in (A5), where $m$ is a fixed consumption loss relative to GDP. They also introduce a constant $\rho$ in marginal cost. For $x>0$, the cost intercept required to solve that equation is
+*Numerical condition.* Cangul and Abel (2026, Annex I, p. 11) replace the marginal utility ratio in (A5) with $m/x$, where $m$ is a fixed consumption loss as a share of GDP. They also add a constant $\rho$ to marginal cost. For $x>0$, the cost intercept that satisfies their numerical condition is
 
 $$
 \text{(A6)}\qquad
@@ -653,11 +669,13 @@ $$
 +k\left[\ln(1+x)+\frac{x}{1+x}\right].
 $$
 
-The substitution changes the marginal benefit of reserves. As $x$ approaches zero, $m/x$ diverges for $m>0$, while the marginal utility ratio stays finite for $g<1$. For illustration, I hold the consumption loss at 10 percent of GDP ($m=0.10$) and set $\pi=0.10$. The minimum of $H$ is 635.52 basis points at reserves of 39.66 percent of GDP.[^ara-minimum] Equation (A6) has no positive solution below this cost intercept, one at the threshold, and two above it. Solving (A6) alone cannot establish a welfare maximum.
+The substitution changes the value of the first dollars of reserves. As $x$ approaches zero, $m/x$ diverges for $m>0$, while the marginal utility ratio stays finite for $g<1$.
+
+For illustration, set $\pi=m=0.10$. The required intercept $H(x)$ reaches its minimum of 635.52 basis points at reserves of 39.66 percent of GDP.[^ara-minimum] Equation (A6) has no positive solution below that intercept, one at the minimum, and two above it. A welfare ranking requires an objective and a feasible range for reserves.
 
 [^ara-minimum]: For $x>0$, $x^2H'(x)=kx^2(2+x)/(1+x)^2-\pi m/(1-\pi)$ increases strictly from a negative value to infinity. Hence $H$ has a unique minimum. Equation (A6) gives $H(x)\to\infty$ both as $x\downarrow 0$ and as $x\to\infty$.
 
-*Dollarization.* Cangul and Abel (2026, Annex I, p. 12) specify the private dollarization share $d(x)$ and the crisis loss relative to GDP $\ell(x)$ as
+*Dollarization.* In the extended model, higher reserves reduce crisis losses by lowering private dollarization. Cangul and Abel (2026, Annex I, p. 12) specify the dollarization share $d(x)$ and the crisis loss relative to GDP $\ell(x)$ as
 
 $$
 \text{(A7)}\qquad
@@ -665,11 +683,11 @@ d(x)=0.60-0.10\ln(1+x),\qquad
 \ell(x)=0.10[1+0.50d(x)].
 $$
 
-In this model, higher reserves reduce the crisis loss through lower dollarization. Dividing the end-2025 reserves in Appendix A.3 by nominal GDP of USD 38.1 billion (International Monetary Fund 2026b, table 1) gives $x=0.1617$ after rounding. Using the unrounded ratio, I obtain implied private dollarization of 58.50 percent and a crisis loss of 12.93 percent of GDP.
+Dividing the end-2025 reserves in Appendix A.3 by nominal GDP of USD 38.1 billion (International Monetary Fund 2026b, table 1) gives $x=0.1617$ after rounding. At the unrounded ratio, (A7) implies private dollarization of 58.50 percent and a crisis loss of 12.93 percent of GDP.
 
-Since $\ell'(x)=-0.005/(1+x)$, the marginal reduction in expected losses would offset a normal-state carrying rate of $-\pi\ell'(x)/(1-\pi)$ over the same horizon. At $\pi=0.10$ this benefit alone amounts to 4.78 basis points. The combined condition adds this positive term to marginal cost, although the authors describe a cost reduction (Cangul and Abel 2026, Annex I, p. 12). I cannot determine which sign the authors used in their calculations.
+Since $\ell'(x)=-0.005/(1+x)$, lower expected crisis losses would offset a normal-state carrying rate of $-\pi\ell'(x)/(1-\pi)$ over the same horizon. At $\pi=0.10$, this benefit alone is worth 4.78 basis points. The printed condition subtracts the negative derivative on the cost side. This raises marginal cost by the same amount, although the authors describe a reduction (Cangul and Abel 2026, Annex I, p. 12). The paper does not specify which sign the simulations use.
 
-*Combined optimum.* The authors compare reserve drawdowns with and without intervention in 10,000 simulations over twenty years (Cangul and Abel 2026, paras. 10–13). Shocks that prompt intervention may also trigger crisis withdrawals. Reproducing the combined range requires the implemented objective and bounds, the simulated drawdowns, and the treatment of overlapping shocks. I could not independently reproduce the baseline or the extended optimum.
+*Combined optimum.* Cangul and Abel (2026, paras. 10–13) compare reserve drawdowns with and without intervention in 10,000 simulations over twenty years. The same shock can prompt both intervention and crisis withdrawals. Reproducing the combined range requires the implemented objective and bounds, simulated drawdowns, and treatment of overlapping shocks. The published inputs allow me to check individual equations. They are insufficient to reproduce either reported optimum independently.
 
 ### Appendix B. Exchange-rate and monetary transmission
 
