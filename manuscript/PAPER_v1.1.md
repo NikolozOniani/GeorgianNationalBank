@@ -1001,13 +1001,15 @@ The difference between Tables B3 and B6 is clearest when purchases have no direc
 
 **Part I. Reserve liquidity**
 
-#### C.1 Payment obligations and liquidity requirements
+#### C.1 The opening balance needed to meet payments
 
-The public payment schedule aggregates foreign currency obligations across payers (National Bank of Georgia 2026f, sec. II.1). I assume the NBG meets its own commitments and covers any Treasury shortfall. A Treasury payment from an account abroad requires no draw on reserves. For a payment from a Treasury deposit at the NBG, I charge reserves once, at settlement. The account used for each payment is unknown.
+Under suspension, the NBG would have held USD 684.78 million in usable reserves on September 30, 2026. Without outside financing, that balance covers the next three months of scheduled public payments but leaves USD 188.60 million uncovered over twelve months (Table C1).
 
-I measure all amounts in millions of US dollars. Let $u_m$ denote net payments from reserves in month $m$ after the opening date, with outflows positive. Outside financing offsets a payment only to the extent available in the required currency by the due date. In the stress tests, I add discretionary net sales and any eligible bank claims that those sales leave uncovered.
+I assume the NBG meets its own obligations and covers any Treasury shortfall. A Treasury payment from an account abroad leaves reserves intact. A payment from a Treasury deposit at the NBG draws on reserves once, at settlement. The published schedule combines payers and omits the settlement accounts (National Bank of Georgia 2026f, sec. II.1).
 
-Let $A$ denote the value of opening assets that can be converted into the required currencies in time for settlement. Write cumulative net payments as $C_k=\sum_{m=1}^{k}u_m$, with $C_0=0$. With a zero operating floor, the minimum opening balance $L_H$ and shortfall $S_H$ over $H$ months are
+Let $u_m$ denote the net call on reserves in month $m$ after the opening date, in millions of US dollars, with outflows positive. I deduct outside financing available in the required currency by the due date. In the stress tests I add discretionary net sales and any eligible bank claims those sales leave uncovered.
+
+Let $A$ be the opening value of assets convertible into the required currencies in time for settlement. Cumulative net payments through month $k$ are $C_k=\sum_{m=1}^{k}u_m$, with $C_0=0$. At a zero operating floor, the minimum opening balance $L_H$ and the shortfall $S_H$ over $H$ months are
 
 $$
 \text{(C1)}\qquad
@@ -1015,9 +1017,9 @@ L_H=\max_{0\leq k\leq H} C_k,\qquad
 S_H=\max\{0,L_H-A\},\qquad H\in\{1,3,12\}.
 $$
 
-A later receipt cannot cover an earlier payment. The first shortfall occurs in the earliest month with $C_k>A$. Netting within a maturity interval can conceal a larger need before the interval ends.
+A receipt in a later month cannot cover an earlier payment. The first shortfall occurs in the earliest month with $C_k>A$. Netting within a maturity interval can still conceal a larger need before the interval ends.
 
-At end-September 2026, currency, deposits and securities totaled USD 6,642.53 million. After deducting USD 0.023 million for the negative balance on other reserve assets, I obtain USD 6,642.51 million. I exclude gold, special drawing rights and the IMF reserve position. Minimum purchases and reinvested interest together account for USD 5,957.73 million under the assumptions in Section 2.3, leaving USD 684.78 million under suspension (Table C1).
+Currency, deposits, and securities totaled USD 6,642.53 million on September 30, 2026. A negative balance of USD 0.023 million on other reserve assets reduces usable funds to USD 6,642.51 million. I exclude gold, special drawing rights, and the IMF reserve position. Suspension removes USD 5,957.73 million in minimum purchases and reinvested interest (Section 2.3), leaving USD 684.78 million.
 
 **Table C1. Scheduled public payments and simulated balances under suspension as of September 30, 2026 (USD million)**
 
@@ -1027,19 +1029,19 @@ At end-September 2026, currency, deposits and securities totaled USD 6,642.53 mi
 | Over 1 to 3 months | 137.65 | 31.90 | 169.55 | 233.05 | 451.73 |
 | Over 3 to 12 months | 428.61 | 211.73 | 640.33 | 873.38 | −188.60 |
 
-*Notes.* I reverse the sign of reported outflows and assign each interval’s net payment to its last month. Principal and interest are components of the payment. The last column gives $A-C_k$ with no outside financing, sales or bank support. A negative entry denotes a shortfall. Calculations use unrounded values.
+*Notes.* I reverse the sign of reported outflows and assign each interval’s net payment to its last month. Principal and interest sum to the net payment before rounding. The final column gives $A-C_k$ without outside financing, market sales, or bank support. A negative balance indicates a shortfall.
 
 *Sources.* National Bank of Georgia (2026f, table RT, September 2026, sec. I.A, cells D23, D25 and D35, and sec. II.1, cells E54–G56). [Reported cells](../data/derived/episode_2026_11_09/reserve_liquidity_cells.csv) · [Cumulative schedules](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Simulated holdings](../reports/r7_synthesis/monthly_accounts.csv)
 
-With the import-scaled sales in Section 4.2, the first simulated shortfall under suspension is USD 148.69 million in February 2027. Moving public payments from months 1, 3 and 12 to months 1, 2 and 4 brings the first shortfall forward to January 2027 and raises it to USD 639.51 million. Cumulative net payments rise throughout the year under both calendars, so each requires the same [opening balance for twelve months](../reports/r7_synthesis/reserve_stresses.csv) of USD 3,316.61 million.
+*Payment dates.* With the import-scaled sales in Section 4.2, the first shortfall under suspension occurs in February 2027 and amounts to USD 148.69 million. Moving public payments from months 1, 3, and 12 to months 1, 2, and 4 brings the first shortfall forward to January 2027 and raises it to USD 639.51 million. Cumulative payments rise under both calendars, so the [twelve-month requirement](../reports/r7_synthesis/reserve_stresses.csv) stays at USD 3,316.61 million. With USD 1,524.41 million excluded from the usable balance, the corresponding gross requirement is USD 4,841.02 million.
 
-#### C.2 Historical validation of payment schedules
+#### C.2 What historical payment schedules predicted
 
-I test whether allowing for receipts in (C1) reduces the opening balance needed to repay IMF principal. I selected seven quarters before calculating the errors, including 2018Q3 as a comparison quarter. I use the IMF’s expectations-based schedule for Georgia as of each preceding quarter-end because the obligations-based series returned no observations. Each schedule extends beyond twelve months. The dates when the IMF first published these versions are unknown, so the comparison is retrospective.[^historical-sample]
+Scheduled IMF principal matched actual repayments in all seven quarters I examined (Table C2). I selected the quarters before calculating errors and included 2018Q3 as a comparison. I use the IMF’s expectations-based schedule for Georgia at each preceding quarter-end because the obligations-based series returned no observations. All seven schedules extend beyond twelve months. The exercise is retrospective because their original publication dates are unknown.[^historical-sample]
 
-[^historical-sample]: The [selection criteria](../research/HISTORICAL_BUFFER_VALIDATION.md) exclude the 2008, 2009 and 2020 episodes used to develop the payment tests. The [schedule coverage](../reports/buffer_validation/schedule_coverage.csv) distinguishes periods with no principal due from missing schedules.
+[^historical-sample]: The [selection criteria](../research/HISTORICAL_BUFFER_VALIDATION.md) exclude the 2008, 2009, and 2020 episodes used to develop the payment tests. The [schedule coverage](../reports/buffer_validation/schedule_coverage.csv) distinguishes periods with no principal due from missing schedules.
 
-I apply (C1) on transaction dates in special drawing rights (SDR), assuming zero initial cash outside reserves. At each quarter-end I count only receipts already approved for Georgia, usable for repayment and documented to arrive on a specified date. None met all three conditions. The rule therefore required the same opening balance as holding gross scheduled principal in every quarter (Table C2).
+I compare two rules. The first sets aside all scheduled principal. The second applies (C1) to dated payments in special drawing rights (SDR), assuming no opening cash outside reserves. It credits a receipt only if, at the opening date, Georgia already had approval to draw the funds, could use them for repayment, and had a documented receipt date. No receipt met all three conditions. The two rules therefore called for identical opening balances.
 
 **Table C2. Three-month IMF principal payments and conditional liquidity requirements (SDR million)**
 
@@ -1053,37 +1055,41 @@ I apply (C1) on transaction dates in special drawing rights (SDR), assuming zero
 | 2021Q2 | 0.0000 | 0.0000 | 78.0 | 0.0000 |
 | 2022Q1 | 0.0000 | 0.0000 | 0.0 | 0.0000 |
 
-*Notes.* Principal excludes interest and charges. The final column gives the largest cumulative excess of repayments over drawings, floored at zero, assuming each drawing was fully usable upon receipt. With no access to drawings, the required balance equals principal repaid.
+*Notes.* Principal excludes interest and charges. The last column uses actual drawing dates and assumes immediate access to the proceeds. It gives the largest cumulative excess of repayments over drawings, floored at zero. Without access to drawings the peak equals principal repaid.
 
 *Sources.* International Monetary Fund (n.d., Georgia, projected payments and transactions with the Fund). [Dated payments and drawings](../reports/buffer_validation/imf_events.csv) · [Financing available at each opening](../reports/buffer_validation/origins.csv) · [Comparisons at all horizons](../reports/buffer_validation/imf_scores.csv)
 
-Only in 2010Q1 did the timing of receipts lower the three-month requirement. The IMF authorized immediate access to SDR 47.3 million in December 2009 without specifying a payment date (International Monetary Fund 2009, para. 2). Georgia repaid SDR 0.90 million on January 22 and SDR 2.25 million on January 25 before drawing the funds on January 28. A second drawing of SDR 97.3 million followed the final repayment of SDR 0.90 million on March 22 (International Monetary Fund n.d., 2010 transactions). If the January drawing was available for the March payment, the requirement peaked in January at SDR 3.15 million. Both rules placed the peak two months later and overstated it by SDR 0.90 million.[^historical-errors]
+*2010Q1.* This was the only quarter in which access to drawings on receipt would have reduced the three-month requirement. In December 2009 the IMF authorized immediate access to SDR 47.3 million without specifying a transfer date (International Monetary Fund 2009, para. 2). Georgia repaid SDR 0.90 million on January 22 and SDR 2.25 million on January 25. It drew the funds on January 28.
 
-[^historical-errors]: Scheduled and paid principal totals agree over one, three and twelve months at all seven openings. These horizons overlap. Omitting any one quarter leaves the two rules [tied on uncovered payments and excess balances](../reports/buffer_validation/leave_one_out.csv).
+That drawing came in time to cover only the remaining SDR 0.90 million due on March 22. The second drawing of SDR 97.3 million arrived on March 23 (International Monetary Fund n.d., 2010 transactions). With the January proceeds available for repayment, the need peaked at SDR 3.15 million on January 25. Both rules put the peak on March 22 and overstated it by SDR 0.90 million.[^historical-errors]
 
-A separate check uses Georgia’s dollar bond due April 12, 2021. The USD 500 million principal and final semiannual coupon at an annual rate of 6.875 percent imply a payment of USD 517.1875 million (Ministry of Finance of Georgia 2011, conditions 4–5). The Ministry reported USD 517.2 million in external securities debt service for 2021Q2 (Ministry of Finance of Georgia 2021, table 6). The amounts agree at the reported precision. The quarterly total identifies neither the settlement account nor the amount the NBG supplied.
+[^historical-errors]: Scheduled and paid principal totals agree over one, three, and twelve months at all seven openings. These horizons overlap. Omitting any one quarter leaves the two rules [tied on uncovered payments and excess balances](../reports/buffer_validation/leave_one_out.csv).
 
-#### C.3 Asset accessibility and simultaneous claims
+*The Eurobond maturing in April 2021.* The USD 500 million principal and the final semiannual coupon at an annual rate of 6.875 percent put the April 12 payment at USD 517.1875 million (Ministry of Finance of Georgia 2011, conditions 4–5). This rounds to the USD 517.2 million the Ministry reported for external securities debt service in 2021Q2 (Ministry of Finance of Georgia 2021, table 6). The quarterly total leaves the settlement account and the NBG’s contribution unknown.
 
-The NBG’s reported gross reserves at September 30, 2026, were $R_1=8{,}166.92$ million US dollars. Holdings of currency, deposits and securities totaled $F=6{,}642.53$ million. The securities share was $s=0.7981$ (National Bank of Georgia 2026f, sec. I.A). The data do not trace individual purchases to assets. For each dollar by which gross reserves $R$ fall below $R_1$, I subtract $s$ dollars from securities and $1-s$ from currency and deposits. The lower bound under simulated suspension is $R_0=2{,}209.19$ million (Appendix C.1).
+#### C.3 Asset access and competing claims on reserves
 
-Let $h$ denote the fraction of the reported value of securities unavailable for settlement and $G$ the proceeds from gold conversion. I set $G$ to zero or, if the entire stock can be converted at its reported value by the first payment date, to USD 1,051.84 million. I retain the signed balance on other reserve assets, $O=-0.023$, and exclude SDRs and the IMF reserve position. The usable opening balance is
+A 5 percent discount on securities reduces the margin on a USD 5 billion portfolio from USD 158.98 million to USD 20.29 million (Table C3). The size of the reduction depends on how much of the portfolio the NBG holds in securities.
+
+On September 30, 2026, gross reserves were $R_1=8{,}166.92$ million US dollars. Currency, deposits, and securities totaled $F=6{,}642.53$ million, with a securities share of $s=0.7981$ (National Bank of Georgia 2026f, sec. I.A). The data do not link purchases to individual assets. I therefore hold this mix fixed as gross reserves $R$ vary from $R_0=2{,}209.19$ million under suspension to $R_1$ under full purchases.
+
+Let $h$ denote the fraction of the reported value of securities unavailable for settlement. I set gold proceeds $G$ to zero in the reference case and to USD 1,051.84 million if the NBG can convert the entire stock at its reported value by the first payment date. I retain the signed balance on other reserve assets, $O=-0.023$ million, and exclude SDRs and the IMF reserve position. In millions of US dollars, usable assets are
 
 $$
 \text{(C2)}\qquad
 A(R)=(1-hs)\bigl[F-(R_1-R)\bigr]+G+O.
 $$
 
-Each additional dollar of gross reserves supplies $1-hs$ dollars for settlement. If $A(R_1)<L_{12}$, even full purchases cannot cover the payments in (C1). Otherwise, the smallest gross stock that covers them is
+Each additional dollar of gross reserves supplies $1-hs$ dollars for settlement. If $A(R_1)<L_{12}$, no portfolio in the range covers the payments. Otherwise the smallest gross stock that covers them is
 
 $$
 \text{(C3)}\qquad
 R^*=\max\left\{R_0,\ R_1+\frac{L_{12}-A(R_1)}{1-hs}\right\}.
 $$
 
-Access to gold raises the opening balance. Timely external financing reduces the amount due from reserves. In Table C3, I apply the financing share to each positive net public payment when due. A Treasury deposit at the NBG provides no such relief.
+Gold conversion increases $A(R)$. External financing reduces $L_{12}$. In Table C3 it covers half of each positive net public payment when due. A Treasury deposit at the NBG provides no such relief.
 
-I add claims due in the same month before testing coverage. For each solvent bank, I count only the part of a payment left uncovered by its own liquid foreign currency, replacement funding and dollars bought at NBG auctions for that payment. Support cannot exceed the realizable value of eligible collateral. The USD 100 million claim in month one is illustrative. Aggregate data do not identify how much banks could draw.
+*Bank claims.* I add claims due in the same month before testing coverage. A solvent bank first uses its liquid foreign currency, replacement funding, and any dollars bought at NBG auctions for that payment. I count the remaining need up to the realizable value of eligible collateral. The USD 100 million claim in month one is illustrative. Aggregate data leave the size of eligible claims unknown.
 
 **Table C3. Conditional twelve-month reserve requirements at September 30, 2026 (USD million)**
 
@@ -1097,17 +1103,19 @@ I add claims due in the same month before testing coverage. For each solvent ban
 | Both discount and bank claim | 3,416.61 | 3,336.90 | −79.71 | 5,083.03 |
 | Only currency and deposits accessible | 3,316.61 | 701.74 | −2,614.87 | — |
 
-*Notes.* All cases combine the public schedule in Table C1 with import-scaled sales (Section 4.2), assuming no further purchases and a zero operating floor. Unless indicated, securities settle at reported value and there is no gold conversion, outside financing or bank support. The middle two columns evaluate a simulated USD 5 billion portfolio. A negative difference denotes a shortfall. The dash indicates that no stock in the purchase range suffices.
+*Notes.* All rows combine the public schedule in Table C1 with import-scaled sales (Section 4.2), no further purchases, and a zero operating floor. The reference case values securities at their reported amounts and excludes gold conversion, outside financing, and bank support. The middle columns show usable funds and the balance after covering the peak requirement at USD 5 billion in gross reserves. A negative balance denotes a shortfall. A dash means even full purchases fall short.
 
 *Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, September 2026, sec. I.A, cells D21, D23, D25, D33 and D35, and sec. II.1, cells E54–G54, and 2026g, table FTC). [Opening assets](../reports/reserve_buffer_policy/opening_assets.csv) · [Public payments](../reports/reserve_buffer_policy/scheduled_calls.csv) · [Monthly sales](../reports/minimum_reserve_buffer/scenario_events.csv) · [Gross thresholds](../reports/r7_frontier/coverage_thresholds.csv) · [Joint stress](../reports/study_audit_2026_11_25/checks.json)
 
-Under the joint stress, USD 671.26 million remains after month eleven. The final public payment of USD 640.33 million and the last month’s sales of USD 110.64 million together exceed this balance by USD 79.71 million. Since $1-hs$ is approximately 0.9601, closing the gap requires USD 83.03 million in additional gross reserves.
+*Joint stress.* With both the 5 percent discount and the USD 100 million bank claim in month one, the USD 5 billion portfolio covers all payments through month eleven, leaving USD 671.26 million. The final public payment of USD 640.33 million and sales of USD 110.64 million exceed that balance by USD 79.71 million. At $1-hs\simeq 0.9601$, closing the gap requires USD 83.03 million of additional gross reserves.
 
-#### C.4 Reserve accumulation paths and acquisition timing
+#### C.4 Why the timing of purchases matters
 
-The schedules in Table 2 all retain the March 2026 sale and end September 2026 with USD 5 billion in gross reserves. Let $x_t$ denote purchases in millions of US dollars in month $t$, from January 2025 ($t=1$) through September 2026 ($t=T$). I restrict purchases to $0\leq x_t\leq P_t^{\min}$. This restriction uses the lower bound on actual gross purchases in (A1) as a cap on simulated purchases. The NBG’s maximum feasible purchases remain unidentified.
+Among schedules that reach USD 5 billion in September 2026, buying as early as the monthly limits allow minimizes the shortfall at all 21 starting dates simultaneously.
 
-Let $y_t$ denote the monthly mean Secured Overnight Financing Rate, expressed as an annual percentage. Write $f_t$ for the September value of one dollar bought in month $t$ and $V_t$ for the September value of buying the full amount allowed each month through $t$. Interest accrues from the month after purchase, so
+Let $x_t$ denote purchases in millions of US dollars from January 2025 ($t=1$) through September 2026 ($t=T$). Every schedule retains the March 2026 sale. I impose $0\leq x_t\leq P_t^{\min}$, using the lower bound on historical purchases in (A1) as a cap on simulated purchases. Actual market capacity is unknown.
+
+*Valuing purchases at a common date.* Let $y_t$ be the monthly mean Secured Overnight Financing Rate, expressed as an annual percentage. One dollar bought in month $t$ grows to $f_t$ dollars in September 2026. Let $V_t$ be the September value, in millions of dollars, of buying the full amount allowed each month through $t$. Interest starts the month after purchase, so
 
 $$
 \text{(C4)}\qquad
@@ -1115,9 +1123,9 @@ f_t=\prod_{j=t+1}^{T}(1+y_j/1200),\qquad
 V_t=\sum_{j=1}^{t} f_j P_j^{\min}.
 $$
 
-A September purchase earns no interest before the measurement date, so $f_T=1$. Subtracting the September stock under suspension from the target gives the required value of purchases and reinvested interest, $K=5{,}000-R_0=2{,}790.81$ million. Since $V_T=5{,}957.73$ million, the proportional schedule retains a fraction $K/V_T$ of each month’s limit, or 46.84 percent.
+A September purchase earns no interest before the measurement date, so $f_T=1$. The target requires purchases and reinvested interest of $K=5{,}000-R_0=2{,}790.81$ million. Full purchases deliver $V_T=5{,}957.73$ million. The proportional schedule therefore buys the same fraction $K/V_T$ of each month’s limit, or 46.84 percent.
 
-Let $B_t$ be the balance of purchases and accrued interest at the end of month $t$. Later purchases can contribute at most $V_T-V_t$ toward the target. Hence
+*Bounds at each date.* Let $B_t$ be the month-end balance of purchases and reinvested interest. Later purchases can supply at most $V_T-V_t$ toward the target. The NBG must already hold any amount the remaining months cannot supply. The September value of its balance cannot exceed either the target increment or the value of all purchases allowed so far. Thus
 
 $$
 \text{(C5)}\qquad
@@ -1126,9 +1134,9 @@ $$
 \leq\min\{K,V_t\}.
 $$
 
-The latest schedule attains the lower bound at every date. It buys USD 231.43 million in April 2026 and the full amount thereafter. The earliest schedule attains the upper bound by buying the full amount through January 2026 and USD 162.35 million in February.
+The earliest schedule attains the upper bound by buying up to the limit through January 2026 and USD 162.35 million in February. The latest attains the lower bound by waiting until April 2026, buying USD 231.43 million that month, and filling every subsequent monthly limit.
 
-For each month-end test in Section 4.4, I add $B_t$ to usable assets under suspension. Since $f_t>0$, the earliest schedule minimizes the shortfall at every opening and the latest maximizes it. With these purchase limits and yields, every schedule reaching the target produces shortfalls in at least four and at most eighteen of the 21 tests (Table 2). The largest shortfall occurs at a different opening under each schedule (Table C4).
+Since $f_t>0$, the bounds also rank the balances available at each opening. I add $B_t$ to usable assets under suspension and apply (C1) separately at each month-end (Section 4.4). Every admissible schedule reaching USD 5 billion falls short in at least four and at most eighteen of the 21 tests (Table 2). The largest shortfall occurs at a different opening for each schedule in Table C4.
 
 **Table C4. Simulated accumulation and largest twelve-month shortfall for schedules reaching USD 5 billion in September 2026**
 
@@ -1138,13 +1146,13 @@ For each month-end test in Section 4.4, I add $B_t$ to usable assets under suspe
 | Proportional | 2,725.99 | 64.82 | 534.97 | June 2025 |
 | Latest | 2,769.13 | 21.68 | 1,363.25 | December 2025 |
 
-*Notes.* Purchases and interest sum to $K$ before rounding. Each test covers scheduled public payments and import-scaled sales under the assumptions in Section 4.4. The last column dates the start of the test with the largest shortfall.
+*Notes.* Purchases and reinvested interest sum to $K$ before rounding. Each test covers scheduled public payments and import-scaled sales under the assumptions in Section 4.4. The final column identifies the opening that produces the largest shortfall.
 
 *Sources.* National Bank of Georgia (2026e, table FEX, 2026f, table RT, secs. I.A and II.1, and 2026g, table FTC) and Federal Reserve Bank of New York (2026, daily rates). [Monthly purchase limits](../reports/r1_2026_11_10/gross_flow_accounting_bounds.csv) · [Dollar earnings and balances](../reports/r7_synthesis/monthly_accounts.csv) · [Payment requirements](../reports/r7_synthesis/reserve_stresses.csv) · [Schedule comparisons](../reports/study_audit_2026_11_25/checks.json)
 
-The four shortfalls under the earliest schedule arise in tests starting in February, April, May and June 2025. At all four openings the NBG would still have held the same assets as under full purchases. Both schedules cover the remaining seventeen tests. Under the joint stress in Table C3, however, the September 2026 shortfall would be USD 79.71 million under the earliest schedule and zero under full purchases.
+The earliest schedule and full purchases leave identical shortfalls in the tests starting in February, April, May, and June 2025. The two portfolios still coincide at those dates. Both cover the other seventeen tests. Under the joint stress in Table C3, however, the earliest schedule leaves USD 79.71 million uncovered in the September 2026 test. Full purchases cover it.
 
-*The smallest stock that matches full purchases.* Let $\ell_t$ be the twelve-month requirement in (C1) for the test starting at month-end $t$. Let $A_t^S$ denote usable assets under suspension as in (A1a). The reference test treats each extra dollar as usable. To match the shortfall under full purchases, a schedule must cover the part of $\ell_t$ that exceeds $A_t^S$, up to the balance $V_t/f_t$ provided by full purchases. Expressed in September dollars, the minimum terminal stock across all admissible schedules is
+*The smallest stock that matches full purchases.* Let $\ell_t$ be the twelve-month requirement at opening $t$ and $A_t^S$ usable assets under suspension, as in (A1a). Each additional dollar is fully usable in the reference test. If full purchases cover the requirement, a schedule need only close the shortfall under suspension. If full purchases fall short, matching their shortfall requires the entire additional balance $V_t/f_t$. Valuing these amounts in September dollars and taking the maximum across dates gives the minimum gross stock
 
 $$
 \text{(C5a)}\qquad
@@ -1152,22 +1160,28 @@ R_{\mathrm{match}}=R_0+\max_{1\leq t\leq T}
 \min\left\{V_t,\ f_t\max\{0,\ell_t-A_t^S\}\right\}.
 $$
 
-For any target $R_0+K$, (C5) bounds the September value of the balance at date $t$ by $\min\{K,V_t\}$. A smaller $K$ than the maximum in (C5a) fails at a date attaining that maximum. Buying as early as possible attains the upper bound at every date simultaneously. This proves that the stated minimum is attainable. September 2026 binds at a gross stock of approximately USD 4,841.02 million. The next highest requirement, for August 2026, is USD 4,802.62 million in September terms. The two earliest schedules differ only in February 2026, their last purchase month. The USD 5 billion schedule buys USD 162.35 million that month. The minimum matching schedule buys USD 6.71 million. Both amounts are rounded after solving for the respective targets. The minimum preserves the four shortfalls under full purchases. It does not eliminate them.
+For any feasible target $R_0+K$, (C5) bounds the September value of the balance at date $t$ by $\min\{K,V_t\}$. Any $K$ below the maximum in (C5a) is insufficient at a date attaining that maximum. Taking $K$ equal to the maximum suffices because the earliest schedule attains the upper bound at every date.
 
-*Larger emergency sales.* Multiply the sales sequence at every opening by the same factor $\lambda\geq1$. Hold the public schedule, asset values, and funding assumptions fixed. All monthly net drains in this test are nonnegative, so the twelve-month requirement is $U_t+\lambda X_t$, where $U_t$ and $X_t$ are scheduled net public payments and reference sales. Write $A_t^E$ and $A_t^F$ for usable assets under the earliest USD 5 billion schedule and full purchases. At openings with equal assets the shortfalls coincide for any sales volume. At the other openings both policies cover the reference requirement. The largest multiplier preserving equality at all openings is therefore
+September 2026 sets the minimum at approximately USD 4,841.02 million. August comes next at USD 4,802.62 million in September terms. The earliest schedules for this minimum and for USD 5 billion differ only in February 2026. The former buys USD 6.71 million that month and the latter USD 162.35 million, rounded after allocation. Both leave the same four shortfalls as full purchases.
+
+*Larger emergency sales.* I multiply the sales sequence at every opening by the same factor $\lambda\geq1$, keeping public payments, asset values, and financing fixed. Since monthly net drains are nonnegative, the twelve-month requirement is $U_t+\lambda X_t$, where $U_t$ denotes total net public payments and $X_t$ total reference sales.
+
+Let $A_t^E$ and $A_t^F$ be usable assets under the earliest USD 5 billion schedule and full purchases. When these balances coincide, the shortfalls match at any sales volume. Otherwise both policies cover the reference requirement, and their shortfalls diverge as soon as total payments exceed the smaller balance. The largest multiplier that preserves equality at all openings is
 
 $$
 \text{(C5b)}\qquad
 \lambda^*=\min_{t:\,A_t^E<A_t^F}\frac{A_t^E-U_t}{X_t}.
 $$
 
-At the binding September opening, the earliest USD 5 billion portfolio has USD 158.98 million left after covering the public schedule and USD 2,443.23 million of sales. That margin permits an increase of approximately 6.51 percent in sales. At a 10 percent increase, the earliest schedule has eight shortfalls and full purchases have six. In September the respective shortfalls are USD 85.34 million and zero. This exercise changes only emergency sales. Table C3 separately varies asset access and bank claims. [Monthly reserve balances](../reports/r7_synthesis/monthly_accounts.csv) · [Payment schedules and assumed sales](../reports/r7_synthesis/reserve_stresses.csv)
+September 2026 again binds. After public payments and USD 2,443.23 million of sales, the earliest USD 5 billion schedule has USD 158.98 million left. That margin permits an increase of approximately 6.51 percent in sales. A 10 percent increase produces eight shortfalls under early buying and six under full purchases. In the September test, early buying leaves USD 85.34 million uncovered while full purchases cover the larger call. Table C3 separately varies asset access and bank claims. [Monthly reserve balances](../reports/r7_synthesis/monthly_accounts.csv) · [Payment schedules and assumed sales](../reports/r7_synthesis/reserve_stresses.csv)
 
 **Part II. Financing and welfare calculations**
 
-#### C.5 Lari financing, reserve income and revaluation
+#### C.5 What the purchases cost the NBG
 
-Panel A of Table 3 compares full purchases with suspension. The March 2026 sale cancels in the comparison. Let $B_t$ be the dollar balance in Appendix C.4 with $x_t=P_t^{\min}$ and $D_t$ the cumulative lari cost of acquiring those dollars. Both start at zero and are measured in millions. With $E_t$ the observed month-end exchange rate in lari per dollar and $y_t$ the assumed annual dollar yield in percent,
+The NBG earns interest on the dollars it buys, pays or forgoes interest on the lari it issues, and revalues its dollar holdings as the exchange rate changes. Table 3, panel A, reports the difference in interest flows between full purchases and suspension. Both policies retain the March 2026 sale.
+
+Set $x_t=P_t^{\min}$ in Appendix C.4. Let $B_t$ be the resulting dollar balance and $D_t$ the cumulative lari cost of acquiring the dollars. Both start at zero and are measured in millions. With $E_t$ the observed month-end rate in lari per dollar and $y_t$ the assumed annual dollar yield in percent,
 
 $$
 \text{(C6)}\qquad
@@ -1175,7 +1189,7 @@ B_t=(1+y_t/1200)B_{t-1}+x_t,\qquad
 D_t=D_{t-1}+E_tx_t.
 $$
 
-Interest accrues on opening balances. I reinvest dollar earnings and hold lari principal at acquisition cost. Let $I$ denote interest on the acquired dollars valued at each accrual date, and $F(i)$ the cost of financing the entire lari principal at annual rates $i_t$ in percent. In millions of nominal lari,
+Interest accrues on opening balances. I reinvest dollar earnings and carry lari principal at acquisition cost. Let $I$ denote interest income converted into lari at each accrual date and $F(i)$ the expense of financing all lari principal at annual rates $i_t$ in percent. In millions of nominal lari,
 
 $$
 \text{(C7)}\qquad
@@ -1183,9 +1197,9 @@ I=\sum_{t=1}^{T}E_t B_{t-1}\frac{y_t}{1200},\qquad
 F(i)=\sum_{t=1}^{T}D_{t-1}\frac{i_t}{1200}.
 $$
 
-I assume a constant share $a$ of the lari either earns the observed policy rate or displaces NBG loans to banks. In the latter case, $i_t$ is the simulated policy rate under suspension (Appendix B.5). The remaining balances earn zero. Net interest expense $aF(i)-I$ vanishes at $a=I/F(i)$. The actual share is unknown.[^certificate-interest]
+*Interest.* I assume a constant share $a$ of the lari either earns the observed policy rate or displaces NBG lending to banks. For displaced loans, $i_t$ is the rate the NBG would have earned under suspension (Appendix B.5). The remaining balances earn zero. Net interest expense $aF(i)-I$ is zero at $a=I/F(i)$. The actual share is unknown.[^certificate-interest]
 
-Only dollars held at the start of a month are subject to that month’s exchange-rate change. Summing (C6) in lari gives the cumulative revaluation $M$,
+*Revaluation.* Only the opening dollar balance faces the month’s exchange-rate change. Summing (C6) in lari gives the cumulative revaluation
 
 $$
 \text{(C8)}\qquad
@@ -1193,7 +1207,7 @@ M=\sum_{t=1}^{T} B_{t-1}(E_t-E_{t-1})
 =E_TB_T-D_T-I.
 $$
 
-At the September 2026 close, the USD 5,957.73 million balance is worth GEL 15,520.49 million, including reinvested interest. The revaluation loss of GEL 424.58 million exceeds reserve income of GEL 368.49 million. The difference of GEL 56.09 million equals the shortfall relative to the acquisition cost of GEL 15,576.58 million. The NBG’s cost including revaluation is therefore $D_T+aF(i)-E_TB_T$ (Table C5).
+At the September 2026 close, the USD 5,957.73 million balance, including reinvested interest, is worth GEL 15,520.49 million. The revaluation loss of GEL 424.58 million exceeds interest income of GEL 368.49 million by GEL 56.09 million. Even with interest-free funding, the NBG ends the period that much below its acquisition cost of GEL 15,576.58 million. With financing expense included, the cost is $D_T+aF(i)-E_TB_T$ (Table C5).
 
 **Table C5. Conditional NBG financing costs and break-even values, January 2025–September 2026**
 
@@ -1204,13 +1218,13 @@ At the September 2026 close, the USD 5,957.73 million balance is worth GEL 15,52
 | Displaced lending, central | 47.29 | 21.14 | 445.72 | 2.6799 |
 | Displaced lending, aggressive | 51.18 | −8.52 | 416.05 | 2.6749 |
 
-*Notes.* The last three columns set $a=0.5$. Costs are undiscounted. A negative cost denotes income. The closing rate that equates asset value to principal plus financing expense is $[D_T+aF(i)]/B_T$, holding purchase prices, interest accruals and policy rates fixed.
+*Notes.* The final three columns assume $a=0.5$. I calculate costs from unrounded amounts without discounting. A negative cost denotes income. The break-even closing rate $[D_T+aF(i)]/B_T$ equates the value of the dollar balance to principal plus financing expense, holding purchase prices, interest accruals, and policy rates fixed.
 
 *Sources.* National Bank of Georgia (2025b and 2026c, table ExRD, 2026e, table FEX, and 2026j) and Federal Reserve Bank of New York (2026, daily rates). [Simulated policy rates](../reports/r3_policy_feedback/monthly.csv) · [Monthly balances and accruals](../reports/r7_synthesis/monthly_accounts.csv) · [Financing and revaluation](../reports/r7_synthesis/funding_accounts.csv)
 
-Under the aggressive calibration, lower policy rates under suspension reduce forgone lending income. Displacing loans with half the lari then yields net interest income of GEL 8.52 million. Even in this case the observed closing rate of 2.6051 is below the break-even rate of 2.6749. The NBG’s valuation loss alone cannot establish a national resource cost.
+The aggressive calibration illustrates why the two break-even tests differ. Lower policy rates under suspension reduce forgone lending income. If half the lari displace loans, the NBG earns GEL 8.52 million in net interest income. The observed closing rate of 2.6051 remains below the break-even rate of 2.6749, leaving a loss of GEL 416.05 million after revaluation.
 
-*Financing early and late purchases.* For each schedule in Table 2 I replace $x_t$, $E_t$, and $i_t$ in (C6)–(C7) with that schedule’s purchases, simulated exchange rates, and simulated policy rates. Write $F_E,I_E$ for full remuneration expense and dollar interest income in lari under the earliest schedule, and $F_L,I_L$ for the corresponding amounts under the latest. Varying the common remunerated share $a$ leaves each schedule and its policy path fixed. The difference in cumulative net interest expense, in millions of nominal lari, is
+*Early versus late purchases.* To compare schedules that reach USD 5 billion, I use each schedule’s purchases, simulated exchange rates, and simulated policy rates in (C6)–(C7). Subscripts $E$ and $L$ denote the earliest and latest schedules. I vary the same remunerated share $a$ for both while holding their paths fixed. The difference in net interest expense, earliest less latest, in millions of nominal lari is
 
 $$
 \text{(C8a)}\qquad
@@ -1218,15 +1232,17 @@ $$
 \simeq 500.6404a-231.3764.
 $$
 
-The extra dollar income offsets the extra lari expense at $a=(I_E-I_L)/(F_E-F_L)$, or 46.22 percent. At 40 percent the earliest schedule costs GEL 31.12 million less than the latest. At 50 percent it costs GEL 18.94 million more, using unrounded entries. The 46.39 percent in Table C5 instead solves $aF(i)=I$ for the full purchase path at observed policy rates. [Schedule construction and interest calculations](../replication/package/code/reserves.py) · [Monthly purchase amounts and yields](../reports/r7_synthesis/monthly_accounts.csv)
+Earlier purchases earn more dollar interest but require longer lari financing. The two effects offset at $a=(I_E-I_L)/(F_E-F_L)$, or 46.22 percent. At 40 percent, buying early saves GEL 31.12 million. At 50 percent, it costs an extra GEL 18.94 million, using unrounded values. The 46.39 percent threshold in Table C5 compares full purchases with suspension at observed policy rates. [Schedule construction and interest calculations](../replication/package/code/reserves.py) · [Monthly purchase amounts and yields](../reports/r7_synthesis/monthly_accounts.csv)
 
-[^certificate-interest]: I accrue the discount on each listed certificate of deposit at a constant effective rate from issue through the day before maturity (National Bank of Georgia 2026k, table CDA). For 2025, the [reconstructed interest](../reports/r4_2026_11_12/cd_reconciliation.csv) rounds to the audited GEL 4.772 million. The reconstructed year-end carrying amount of GEL 59.361 million exceeds the reported GEL 59.350 million by GEL 0.011 million (National Bank of Georgia 2026a, financial statements, notes 23 and 27). The discrepancy remains unexplained.
+[^certificate-interest]: I accrue the discount on each listed certificate of deposit at a constant effective rate from issue through the day before maturity (National Bank of Georgia 2026k, table CDA). The [reconstructed interest](../reports/r4_2026_11_12/cd_reconciliation.csv) for 2025 rounds to the audited GEL 4.772 million. The reconstructed year-end balance of GEL 59.361 million exceeds the reported GEL 59.350 million by GEL 0.011 million (National Bank of Georgia 2026a, financial statements, notes 23 and 27). The difference remains unexplained.
 
-#### C.6 The national opportunity cost of reserve accumulation
+#### C.6 The return Georgia forgoes by holding reserves
 
-Let $\sigma$ denote the annual return on an alternative foreign investment less the reserve yield, net of differences in risk and maturity. Whether Georgia could have earned a positive spread on the amounts purchased is unknown. I apply the assumed spread to the difference in dollar holdings between policies. Interest paid to residents and the revaluation of existing assets in Appendix C.5 do not enter this external return.
+Interest paid to resident banks transfers income within Georgia. Revaluation changes the lari value of the NBG’s dollars without changing the dollar balance. I measure the national opportunity cost by the additional return Georgia could earn on an alternative foreign investment.
 
-I value each policy at the exchange rate $E_t^S$ in lari per dollar and the consumer price index $J_t^S$ under suspension. The exchange rate incorporates monetary feedback (Appendix B.5). The index follows observed prices through December 2024, when it equals one. Let $\pi_t^O$ denote observed twelve-month inflation in percent and $\pi_t$ the simulated gap in percentage points from (B6). Write $Q_t$ for the December 2024 value in lari of a dollar received in month $t$. With an annual real discount rate $d$,
+Let $\sigma$ be the annual return on that investment less the reserve yield, net of differences in risk and maturity. I apply this spread to the difference in dollar holdings between policies. Whether Georgia could earn a positive spread at this scale is unknown.
+
+*Common prices.* I value all policies at the exchange rate $E_t^S$ in lari per dollar and the consumer price index $J_t^S$ under suspension. The exchange rate includes monetary feedback (Appendix B.5). The index follows observed prices through December 2024, when it equals one. Let $\pi_t^O$ be observed twelve-month inflation in percent and $\pi_t$ the simulated gap in percentage points from (B6). At an annual real discount rate $d$, the December 2024 value in lari of a dollar received in month $t$ is $Q_t$, where
 
 $$
 \text{(C9)}\qquad
@@ -1234,9 +1250,9 @@ J_t^S=J_{t-12}^S\left(1+\frac{\pi_t^O+\pi_t}{100}\right),\qquad
 Q_t=\frac{E_t^S}{J_t^S(1+d)^{t/12}}.
 $$
 
-Under the central calibration, the simulated September 2026 exchange rate of 2.3558 lari per dollar and price index of 1.0865 imply $Q_T=2.0589$ at a 3 percent discount rate.
+In the central simulation, a September 2026 exchange rate of 2.3558 lari per dollar and a price index of 1.0865 give $Q_T=2.0589$ at a 3 percent real discount rate.
 
-Let $b_t$ denote additional holdings in millions of dollars at the end of month $t$, including reinvested reserve income. For full purchases relative to suspension, $b_t=B_t$ in (C6). From January 2025 ($t=1$) through September 2026 ($T=21$), I value the forgone return on opening balances at each month-end. I then hold the balance difference, exchange rate and price level fixed and count the annual return each September for $n$ years. With $\sigma$ and $d$ in decimals, the present value in millions of December 2024 lari is
+*Acquisition and subsequent holdings.* Let $b_t$ denote the additional dollars held at month-end $t$, in millions, including reinvested earnings. For full purchases relative to suspension, $b_t=B_t$ in (C6). From January 2025 ($t=1$) through September 2026 ($T=21$), I value forgone returns on opening balances at each month-end. I then hold the balance difference, exchange rate, and price level fixed for $n$ years and value each annual return in September. With $\sigma$ and $d$ expressed as decimals, the present value in millions of December 2024 lari is
 
 $$
 \text{(C10)}\qquad
@@ -1245,7 +1261,7 @@ $$
 +\sigma Q_T b_T\sum_{j=1}^{n}(1+d)^{-j}.
 $$
 
-The five years after acquisition account for 87.2 percent of the reference cost (Table C6). I assign no residual gain or loss to the principal at the end of the comparison. If the alternative earns the reserve yield, both terms vanish.
+Holding the additional dollars for five years after September 2026 accounts for GEL 561.76 million of the GEL 644.18 million reference cost, or 87.2 percent (Table C6). I assign no terminal gain or loss to principal. Both terms in (C10) vanish if the alternative earns the reserve yield.
 
 **Table C6. Forgone external returns under full purchases relative to suspension (millions of December 2024 lari)**
 
@@ -1260,26 +1276,28 @@ The five years after acquisition account for 87.2 percent of the reference cost 
 | Hold through September 2029 | 82.42 | 346.97 | 429.39 |
 | Hold through September 2036 | 82.42 | 1,046.34 | 1,128.76 |
 
-*Notes.* All rows assume an annual return spread of one percentage point. The reference case uses the central calibration, a 3 percent real discount rate and five years of additional holdings through September 2031. Other rows vary the calibration, discount rate or holding period as indicated. Totals use unrounded amounts.
+*Notes.* All rows assume an annual return one percentage point above the reserve yield. The reference case uses the central calibration, a 3 percent real discount rate, and five years of additional holdings through September 2031. Each subsequent row changes one assumption. Totals use unrounded amounts.
 
 *Sources.* National Statistics Office of Georgia (2026, national all-items index), National Bank of Georgia (2025b and 2026c, table ExRD, and 2026e, table FEX) and Federal Reserve Bank of New York (2026, daily rates). [Monthly balances, exchange rates and prices](../reports/r7_synthesis/monthly_accounts.csv) · [Present values by calibration and horizon](../reports/r7_synthesis/resource_frontier.csv) · [Costs by purchase policy](../reports/r7_frontier/insurance_hurdles.csv)
 
-The proportional USD 5 billion policy retains the same fraction $\theta=K/V_T$ of purchases each month (Appendix C.4). The dollars acquired under this policy, including reinvested interest, therefore total $\theta B_t$ at every date. At common prices, the cost of moving from that policy to full purchases is $(1-\theta)\mathcal{C}(B)$, or GEL 342.42 million in the reference case.
+*The additional cost above USD 5 billion.* The proportional policy retains the same fraction $\theta=K/V_T$ of each month’s purchases and therefore holds $\theta B_t$ above suspension at every date (Appendix C.4). Moving from this policy to full purchases costs $(1-\theta)\mathcal{C}(B)$ at common prices, or GEL 342.42 million in the reference case.
 
-The earliest and latest schedules in Table C4 also reach USD 5 billion. Only the acquisition term in (C10) differs between them. The earliest schedule holds more dollars during acquisition, leaving a smaller difference from full purchases. The incremental cost of full purchases is GEL 315.27 million relative to the earliest schedule and GEL 368.68 million relative to the latest.
+The earliest and latest schedules end with the same USD 5 billion, so only the acquisition term in (C10) differs. Buying early keeps holdings closer to full purchases during acquisition. Full purchases cost GEL 315.27 million more than the earliest schedule and GEL 368.68 million more than the latest.
 
-#### C.7 First-crisis losses and break-even probabilities
+#### C.7 How much must crisis risk fall to cover the cost?
 
-Let $p$ denote the annual probability of a crisis conditional on no earlier crisis since September 30, 2026. I hold $p$ constant within each policy. The probability that the first crisis occurs in year $j$ is $p(1-p)^{j-1}$. I assign both policies the same loss $\ell$ in millions of September 2026 dollars. The loss includes later consequences of the crisis and any net cost of replenishing reserves. I count the loss once, at the end of year $j$. Using $Q_T$ from (C9), its expected present value over $n$ years in millions of December 2024 lari is
+I assign no insurance benefit during acquisition and count only the first crisis after September 30, 2026. Let $p$ denote the annual probability of a crisis conditional on no earlier crisis since that date. With $p$ constant within each policy, the first crisis falls in year $j$ with probability $p(1-p)^{j-1}$.
+
+The loss $\ell$, in millions of September 2026 dollars, is the same under both policies. It includes later consequences of the crisis and any net cost of replenishing reserves. I charge it once, at the end of year $j$. Using $Q_T$ from (C9), the expected loss over $n$ years in millions of December 2024 lari is
 
 $$
 \text{(C11)}\qquad
 \mathcal{L}_n(p)=Q_T\ell\sum_{j=1}^{n}\frac{p(1-p)^{j-1}}{(1+d)^j}.
 $$
 
-At $d=0$, the sum in (C11) equals the probability of at least one crisis, $1-(1-p)^n$. An annual risk of 10 percent implies a five-year risk of 40.95 percent.
+At $d=0$, the sum in (C11) is the probability of at least one crisis, $1-(1-p)^n$. A 10 percent annual risk thus implies a 40.95 percent chance of at least one crisis in five years.
 
-Let $p_0$ denote annual risk under the comparison policy. Full purchases break even at the annual probability $p^*$ for which the reduction in expected loss equals the additional opportunity cost in (C10).
+Let $p_0$ be annual risk under the comparison policy. Full purchases break even at the annual risk $p^*$ for which the decrease in expected loss covers the additional cost in (C10).
 
 $$
 \text{(C12)}\qquad
@@ -1287,7 +1305,7 @@ $$
 \qquad 0\leq p^*\leq p_0.
 $$
 
-Higher annual risk raises the probability of a first crisis by every date. For a positive loss and a nonnegative discount rate, expected discounted loss therefore increases strictly with $p$. The solution is unique if $0\leq\mathcal{C}(b)\leq\mathcal{L}_n(p_0)$. Setting $p^*=0$ gives the maximum insurance benefit. Under the reference assumptions, this benefit falls short of GEL 644.18 million if annual risk under suspension is below about 1.86 percent.
+*When a solution exists.* A higher $p$ raises the probability of a first crisis by any given date. With $\ell>0$ and $d\geq0$, expected discounted loss therefore rises strictly with $p$. Equation (C12) has a unique solution if $0\leq\mathcal{C}(b)\leq\mathcal{L}_n(p_0)$. Setting $p^*=0$ gives the largest possible benefit. With a loss of USD 3.81 billion and annual risk under suspension below about 1.86 percent, even eliminating that risk would save less than the reference cost of GEL 644.18 million.
 
 **Table C7. Break-even reductions in annual crisis probability under full purchases (percentage points)**
 
@@ -1300,23 +1318,23 @@ Higher annual risk raises the probability of a first crisis by every date. For a
 | Proportional USD 5 billion | 10 | 2.70 | 1.39 | 0.71 |
 | Proportional USD 5 billion | 20 | 4.08 | 2.14 | 1.09 |
 
-*Notes.* Entries are $100(p_0-p^*)$. Each row assigns $p_0$ to the indicated policy. I use the central calibration, a one-percentage-point annual return spread, a 3 percent real discount rate and five years through September 2031. The loss shares use a fixed 2025 GDP benchmark. Starting risks and loss shares are assumptions.
+*Notes.* Entries give $100(p_0-p^*)$ in percentage points. Each row assigns the starting risk to the indicated comparison policy. I use the central calibration, a one-percentage-point annual return spread, a 3 percent real discount rate, and five years through September 2031. Starting risks and losses are assumed. The GDP benchmark is fixed at its 2025 value.
 
 *Sources.* International Monetary Fund (2026b, table 1, p. 24) reports 2025 nominal GDP of USD 38.1 billion. [Risk and loss assumptions](../research/r6_assumptions.json) · [Full purchase costs and insurance benefits](../reports/r7_synthesis/resource_frontier.csv) · [Incremental costs by policy](../reports/r7_frontier/insurance_hurdles.csv)
 
-With a starting annual risk of 10 percent and a loss of USD 3.81 billion, full purchases would have to lower five-year risk from 40.95 to 32.09 percent relative to suspension. Relative to the proportional policy, a decline from 40.95 to 36.25 percent would cover the smaller cost of GEL 342.42 million. I calculate these probabilities before rounding the annual thresholds in Table C7. The actual risk reduction remains unidentified.
+*Annual and five-year risk.* At a starting annual risk of 10 percent and a loss of USD 3.81 billion, full purchases must reduce annual risk by 2.55 percentage points relative to suspension (Table C7). This implies a fall in five-year risk from 40.95 to 32.09 percent. Starting instead from 10 percent under proportional buying, a 1.39-point annual reduction covers GEL 342.42 million. Five-year risk then falls from 40.95 to 36.25 percent. I use unrounded annual probabilities for both comparisons. The actual risk reduction remains unknown.
 
-For a fixed annual reduction $\delta$, the decline in cumulative risk through year $j$ is $(1-p_0+\delta)^j-(1-p_0)^j$. For $j>1$, this difference shrinks as $p_0$ rises. A higher starting risk thus requires a larger annual reduction to avert the same expected loss.
+*Starting risk.* A fixed annual reduction $\delta$ cuts cumulative risk through year $j$ by $(1-p_0+\delta)^j-(1-p_0)^j$. For $j>1$, this difference shrinks as $p_0$ rises. Higher starting risk therefore requires a larger annual reduction to avert the same expected loss.
 
-At the reference risk and loss, the required annual reduction relative to suspension is 2.54 percentage points under the conservative calibration, 2.55 under the central calibration and 2.57 under the aggressive calibration. Dividing (C12) by $Q_T$ cancels the common conversion factor on crisis losses and returns after September 2026. Only the acquisition term depends on the relative values $Q_t/Q_T$.
+*Exchange rates.* At the reference risk and loss, the required annual reduction relative to suspension is 2.54 percentage points under the conservative calibration, 2.55 under the central calibration, and 2.57 under the aggressive calibration. Dividing (C12) by $Q_T$ explains the narrow range. Both the crisis loss and returns after September 2026 use the same conversion factor. Only returns during acquisition depend on $Q_t/Q_T$.
 
-#### C.8 Sovereign bond pricing and the financing channel
+#### C.8 Reserve holdings and the January 2026 Eurobond
 
-On January 22, 2026, Georgia priced its five-year Eurobond at a spread of 151.9 basis points over a benchmark yield of 3.856 percent. Relative to the April 2021 issue, the benchmark rose 305.5 basis points and the spread narrowed 55.5 basis points, raising the reoffer yield by 250 basis points to 5.375 percent (Ministry of Finance of Georgia 2026a, pp. 3–4). The two issues cannot isolate the effect of reserves on the spread from changes in fiscal prospects or investors’ appetite for risk.
+Georgia priced its five-year Eurobond on January 22, 2026, at 5.375 percent, a spread of 151.9 basis points over a 3.856 percent benchmark (Ministry of Finance of Georgia 2026a, pp. 3–4). Compared with the bond Georgia issued in April 2021, the new bond carried a benchmark yield 305.5 basis points higher and a spread 55.5 basis points narrower. The reoffer yield therefore rose 250 basis points. The two issues cannot isolate the effect of reserves on the spread from changes in fiscal prospects or investors’ appetite for risk.
 
-I use the last month-end before pricing because the timing of January purchases is unknown. In USD millions, observed gross reserves at end-December 2025 were $R^O=6{,}159.28$. The simulated balance under suspension was $R^S=3{,}691.34$. The difference comprises USD 2,432.50 million in minimum purchases and USD 35.44 million in reinvested interest under (C6).
+*Reserves at pricing.* January trade dates are unknown, so I use the last month-end before pricing. Gross reserves at end-December 2025 were $R^O=6{,}159.28$ million US dollars. Under suspension the simulated stock was $R^S=3{,}691.34$ million. The difference comprises USD 2,432.50 million in minimum purchases and USD 35.44 million in reinvested interest from (C6).
 
-Let $\lambda$ denote the fraction of the calibrated slope $k$ in Appendix A.4 that applies to this issue. I scale reserves by 2025 nominal GDP $Y$ in USD millions. With the benchmark and other determinants of the spread fixed, adding the implied spread change to the observed yield $y^O$ gives the yield under suspension $y_\lambda^S$. Both yields are annual rates in decimals.
+I apply a fraction $\lambda$ of the spread sensitivity $k$ in Appendix A.4 to this issue and scale reserves by 2025 nominal GDP $Y$ in millions of US dollars. Let $y^O$ and $y_\lambda^S$ be the observed yield and the yield under suspension, both annual rates in decimals. Holding the benchmark and other determinants of the spread fixed gives
 
 $$
 \text{(C13)}\qquad
@@ -1324,9 +1342,9 @@ y_\lambda^S=y^O+\lambda k\ln\!\left(\frac{Y+R^O}{Y+R^S}\right),
 \qquad y^O=0.05375,\quad k=0.0575,\quad Y=38{,}100.
 $$
 
-A positive value of $\lambda$ therefore implies a higher yield under suspension.
+At the full slope ($\lambda=1$), the lower reserve stock under suspension raises the simulated yield by 32.99 basis points. At $\lambda=0$ the yields coincide.
 
-The bond settled on January 28, 2026. The 5.125 percent annual coupon on USD 500 million implies ten semiannual payments of USD 12.8125 million, with principal due on January 28, 2031 (Ministry of Finance of Georgia 2026b, cover and “Overview”). Let $j$ count half-years from settlement. Discounting the payments at yield $y$ gives gross proceeds $P(y)$. The gain $\Delta P_\lambda$ measures additional proceeds relative to suspension, in USD millions.
+*Proceeds at settlement.* The bond settled on January 28, 2026. The 5.125 percent annual coupon on USD 500 million implies ten semiannual payments of USD 12.8125 million, with principal due on January 28, 2031 (Ministry of Finance of Georgia 2026b, cover and “Overview”). Let $j$ count half-years from settlement. Gross proceeds $P(y)$ at yield $y$ and the gain $\Delta P_\lambda$ relative to suspension, in millions of US dollars, are
 
 $$
 \text{(C14)}\qquad
@@ -1334,16 +1352,18 @@ P(y)=\sum_{j=1}^{10}\frac{12.8125}{(1+y/2)^j}+\frac{500}{(1+y/2)^{10}},
 \qquad \Delta P_\lambda=P(y^O)-P(y_\lambda^S).
 $$
 
-At the reported yield, (C14) gives 98.916516 per USD 100 of principal, which rounds to the quoted price of 98.917. I use (C14) for both prices. Any gain accrues once at settlement. Coupon payments and the terms of outstanding debt remain unchanged.
+At the observed yield, (C14) gives 98.916516 per USD 100 of principal, which rounds to the quoted 98.917. I use unrounded prices for both policies. The gain accrues once at settlement. The coupon and principal payments stay fixed.
 
-For the financing comparison, I assume that lari liabilities fund the entire December reserve difference. I hold both balances and the exchange rate fixed for five years from settlement. Reserves earn the Secured Overnight Financing Rate of December 31, 2025 ($u=0.0387$). A share $a$ of funding pays the December 18 auction rate on 91-day NBG certificates of deposit ($f=0.0809$). The remainder pays no interest. I hold both rates fixed and discount net interest at the end of each year $t$ at the observed bond yield. The break-even funding share $a_\lambda^*$ equates the present value of net payments to the proceeds gain.
+*Financing the reserve difference.* I assume lari liabilities fund the entire December difference and hold both balances and the exchange rate fixed for five years from settlement. Reserves earn the December 31, 2025 Secured Overnight Financing Rate ($u=0.0387$). A share $a$ of funding pays the December 18, 2025 auction rate on 91-day NBG certificates of deposit ($f=0.0809$). The rest pays zero.
+
+I hold both rates fixed and discount annual net interest at the observed bond yield. At the break-even share $a_\lambda^*$, the present value of those payments equals the gain in proceeds.
 
 $$
 \text{(C15)}\qquad
 (R^O-R^S)(a_\lambda^* f-u)\sum_{t=1}^{5}(1+y^O/2)^{-2t}=\Delta P_\lambda.
 $$
 
-At zero sensitivity, the break-even share is simply $u/f$. Even the full slope raises that share by only 0.82 percentage points (Table C8).
+At zero sensitivity, reserve income covers interest on a share $u/f$ of the funding, or 47.84 percent. Applying the full slope raises the break-even share to 48.66 percent, an increase of 0.82 percentage points (Table C8).
 
 **Table C8. Conditional proceeds from the January 2026 issue and break-even funding shares**
 
@@ -1353,11 +1373,13 @@ At zero sensitivity, the break-even share is simply $u/f$. Even the full slope r
 | 50 | 16.50 | 5.540 | 491.05 | 3.54 | 48.25 |
 | 100 | 32.99 | 5.705 | 487.54 | 7.04 | 48.66 |
 
-*Notes.* Each row assumes a fraction of the calibrated slope. Yields and gross proceeds refer to suspension. Yield increases are relative to the observed yield. Gains use unrounded proceeds before fees. The actual share of funding remunerated at the certificate rate is unknown.
+*Notes.* The first column gives $100\lambda$. Yields and gross proceeds refer to suspension. Yield increases are relative to the observed yield. Gains use unrounded proceeds before fees. The actual share of funding remunerated at the certificate rate is unknown.
 
 *Sources.* National Bank of Georgia (2026d, table OIR, 2026e, table FEX, and 2026k, table CDA), Federal Reserve Bank of New York (2026, daily rates), International Monetary Fund (2026b, table 1, p. 24) and Cangul and Abel (2026, Annex I, pp. 10–11). [Issue terms](../research/r6_bond_terms.json) · [Monthly reserve paths](../reports/r7_synthesis/monthly_accounts.csv) · [Interest rates](../reports/r4_2026_11_12/conditional_carry.csv) · [Issue proceeds and funding shares](../reports/r7_synthesis/bond_channel.csv)
 
-If half the funding paid the certificate rate, the present value of interest expense less reserve income would be USD 18.47 million. Even at the full calibrated slope, the issue would leave USD 11.43 million uncovered. This financing shortfall is distinct from the forgone external returns in Appendix C.6. I exclude the proceeds gain from the insurance calculation in Appendix C.7 because the spread may already reflect the protection that reserves provide.
+If half the funding pays the certificate rate, the present value of interest expense less reserve income is USD 18.47 million. Even at the full slope, the USD 7.04 million gain leaves USD 11.43 million uncovered.
+
+I credit the proceeds gain on this one issue against the cost of financing the entire December reserve difference. Appendix C.6 measures the external return Georgia forgoes. I exclude the proceeds gain from the insurance calculation in Appendix C.7 because the spread may already reflect the protection that reserves provide against repayment risk.
 
 ### Appendix D. Household exposure
 
